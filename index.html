@@ -1,0 +1,2237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>樱落千缘 · Galgame 盲盒集卡社 v7 · 典藏看板 & 56阶奖杯</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-grad: radial-gradient(circle at 14% 8%, rgba(255, 212, 230, 0.58) 0%, transparent 44%),
+                 radial-gradient(circle at 86% 16%, rgba(254, 232, 206, 0.48) 0%, transparent 42%),
+                 linear-gradient(160deg, #fff9fb 0%, #fdeef4 100%);
+      --ink-deep: #3d1c2e;
+      --ink-muted: #7f5368;
+      --glass-bg: rgba(255, 252, 254, 0.84);
+      --glass-border: rgba(212, 148, 166, 0.4);
+      --dock-bg: rgba(255, 251, 253, 0.86);
+      --dock-border: rgba(226, 173, 188, 0.65);
+      --dock-pill-bg: linear-gradient(135deg, rgba(244, 114, 182, 0.24), rgba(217, 160, 91, 0.24));
+      --dock-pill-border: rgba(228, 134, 167, 0.5);
+      --dock-active-ink: #a62658;
+      --single-btn-bg: linear-gradient(135deg, #e06d94 0%, #d494a6 55%, #d9a05b 100%);
+      --single-btn-shadow: 0 8px 20px -6px rgba(212, 118, 150, 0.46);
+      --ten-btn-bg: linear-gradient(125deg, #e2538a 0%, #f08ab1 30%, #9b6cf6 65%, #38bdf8 100%);
+      --ten-btn-shadow: 0 10px 24px -6px rgba(226, 83, 138, 0.44);
+      /* 3D Collector Frame Metallic Tokens */
+      --frame-metal: linear-gradient(135deg, #fff5e1 0%, #e5b884 22%, #c98b78 48%, #f8dcc4 72%, #b5735d 100%);
+      --frame-inner: linear-gradient(145deg, #522036 0%, #2a0d1c 100%);
+      --frame-filigree: #f7d9b0;
+      --frame-plaque-bg: linear-gradient(180deg, #fff6e6 0%, #e8c494 52%, #c7935b 100%);
+      --frame-plaque-ink: #4a2112;
+      --frame-glow: rgba(232, 145, 178, 0.34);
+    }
+
+    /* ==================== 6 MR UNLOCKABLE UI THEMES ==================== */
+    body[data-theme="meguru"] {
+      --bg-grad: radial-gradient(circle at 15% 10%, rgba(254, 240, 138, 0.65) 0%, transparent 45%),
+                 radial-gradient(circle at 85% 20%, rgba(103, 232, 249, 0.5) 0%, transparent 45%),
+                 linear-gradient(155deg, #fffef0 0%, #ecfeff 52%, #fdf2f8 100%);
+      --ink-deep: #1e293b; --ink-muted: #0e7490;
+      --glass-bg: rgba(255, 255, 255, 0.86); --glass-border: rgba(56, 189, 248, 0.45);
+      --dock-bg: rgba(255, 253, 240, 0.92); --dock-border: #38bdf8;
+      --dock-pill-bg: linear-gradient(135deg, #fef08a 0%, #67e8f9 100%);
+      --dock-pill-border: #f472b6; --dock-active-ink: #be185d;
+      --single-btn-bg: linear-gradient(135deg, #facc15 0%, #fb923c 55%, #f472b6 100%);
+      --single-btn-shadow: 0 8px 20px -4px rgba(250, 204, 21, 0.55);
+      --ten-btn-bg: linear-gradient(125deg, #06b6d4 0%, #38bdf8 35%, #f472b6 70%, #facc15 100%);
+      --ten-btn-shadow: 0 10px 24px -4px rgba(6, 182, 212, 0.5);
+      --frame-metal: linear-gradient(135deg, #fef9c3 0%, #facc15 28%, #38bdf8 64%, #f472b6 100%);
+      --frame-inner: linear-gradient(145deg, #164e63 0%, #0f172a 100%);
+      --frame-filigree: #fef08a; --frame-plaque-bg: linear-gradient(180deg, #fef9c3 0%, #facc15 100%);
+      --frame-plaque-ink: #713f12; --frame-glow: rgba(56, 189, 248, 0.42);
+    }
+    body[data-theme="mayuri"] {
+      --bg-grad: radial-gradient(circle at 20% 15%, rgba(186, 230, 253, 0.65) 0%, transparent 48%),
+                 radial-gradient(circle at 80% 80%, rgba(253, 230, 138, 0.48) 0%, transparent 45%),
+                 linear-gradient(160deg, #f0f9ff 0%, #fffbeb 100%);
+      --ink-deep: #1e3a5f; --ink-muted: #64748b;
+      --glass-bg: rgba(255, 253, 245, 0.88); --glass-border: rgba(180, 138, 72, 0.45);
+      --dock-bg: rgba(254, 250, 238, 0.94); --dock-border: #c59b52;
+      --dock-pill-bg: linear-gradient(135deg, rgba(125, 211, 252, 0.35), rgba(251, 191, 36, 0.3));
+      --dock-pill-border: #b48a48; --dock-active-ink: #0369a1;
+      --single-btn-bg: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+      --ten-btn-bg: linear-gradient(135deg, #0284c7 0%, #38bdf8 45%, #d97706 100%);
+      --frame-metal: linear-gradient(135deg, #fef3c7 0%, #d97706 30%, #78350f 55%, #fcd34d 80%, #92400e 100%);
+      --frame-inner: linear-gradient(145deg, #0c4a6e 0%, #082f49 100%);
+      --frame-filigree: #fde68a; --frame-plaque-bg: linear-gradient(180deg, #fef3c7 0%, #d97706 100%);
+      --frame-plaque-ink: #451a03; --frame-glow: rgba(217, 119, 6, 0.35);
+    }
+    body[data-theme="atri"] {
+      --bg-grad: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.38) 0%, transparent 52%),
+                 linear-gradient(170deg, #061a2e 0%, #0a2e4d 55%, #071e36 100%);
+      --ink-deep: #e0f2fe; --ink-muted: #7dd3fc;
+      --glass-bg: rgba(9, 36, 62, 0.8); --glass-border: rgba(56, 189, 248, 0.45);
+      --dock-bg: rgba(7, 29, 52, 0.9); --dock-border: rgba(34, 211, 238, 0.65);
+      --dock-pill-bg: linear-gradient(135deg, rgba(34, 211, 238, 0.32), rgba(56, 189, 248, 0.2));
+      --dock-pill-border: #22d3ee; --dock-active-ink: #67e8f9;
+      --single-btn-bg: linear-gradient(135deg, #0284c7 0%, #06b6d4 100%);
+      --ten-btn-bg: linear-gradient(125deg, #0ea5e9 0%, #22d3ee 50%, #facc15 100%);
+      --frame-metal: linear-gradient(135deg, #cffafe 0%, #22d3ee 28%, #0369a1 58%, #67e8f9 85%, #0c4a6e 100%);
+      --frame-inner: linear-gradient(145deg, #041526 0%, #082f49 100%);
+      --frame-filigree: #67e8f9; --frame-plaque-bg: linear-gradient(180deg, #cffafe 0%, #06b6d4 100%);
+      --frame-plaque-ink: #083344; --frame-glow: rgba(34, 211, 238, 0.5);
+    }
+    body[data-theme="monika"] {
+      --bg-grad: repeating-linear-gradient(0deg, rgba(16, 185, 129, 0.03) 0px, rgba(16, 185, 129, 0.03) 2px, transparent 2px, transparent 6px),
+                 linear-gradient(155deg, #fff5f8 0%, #f0fdf4 55%, #ffe4ef 100%);
+      --ink-deep: #14532d; --ink-muted: #047857;
+      --glass-bg: rgba(255, 255, 255, 0.92); --glass-border: #f472b6;
+      --dock-bg: rgba(255, 255, 255, 0.95); --dock-border: #10b981;
+      --dock-pill-bg: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(244, 114, 182, 0.24));
+      --dock-pill-border: #10b981; --dock-active-ink: #047857;
+      --single-btn-bg: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+      --ten-btn-bg: linear-gradient(135deg, #10b981 0%, #059669 60%, #ec4899 100%);
+      --frame-metal: linear-gradient(135deg, #d1fae5 0%, #10b981 32%, #f472b6 68%, #047857 100%);
+      --frame-inner: linear-gradient(145deg, #064e3b 0%, #1f111c 100%);
+      --frame-filigree: #a7f3d0; --frame-plaque-bg: linear-gradient(180deg, #ecfdf5 0%, #34d399 100%);
+      --frame-plaque-ink: #064e3b; --frame-glow: rgba(16, 185, 129, 0.4);
+    }
+    body[data-theme="rika"] {
+      --bg-grad: radial-gradient(circle at 20% 15%, rgba(168, 85, 247, 0.35) 0%, transparent 45%),
+                 radial-gradient(circle at 80% 80%, rgba(225, 29, 72, 0.25) 0%, transparent 45%),
+                 linear-gradient(165deg, #170d2b 0%, #261447 55%, #190d2c 100%);
+      --ink-deep: #f3e8ff; --ink-muted: #d8b4fe;
+      --glass-bg: rgba(36, 20, 66, 0.82); --glass-border: rgba(192, 132, 252, 0.45);
+      --dock-bg: rgba(29, 15, 54, 0.92); --dock-border: #e11d48;
+      --dock-pill-bg: linear-gradient(135deg, rgba(168, 85, 247, 0.38), rgba(225, 29, 72, 0.35));
+      --dock-pill-border: #f43f5e; --dock-active-ink: #fda4af;
+      --single-btn-bg: linear-gradient(135deg, #7e22ce 0%, #be123c 100%);
+      --ten-btn-bg: linear-gradient(125deg, #4f46e5 0%, #9333ea 50%, #e11d48 100%);
+      --frame-metal: linear-gradient(135deg, #f3e8ff 0%, #a855f7 30%, #e11d48 65%, #581c87 100%);
+      --frame-inner: linear-gradient(145deg, #1e0b36 0%, #0f071f 100%);
+      --frame-filigree: #f9a8d4; --frame-plaque-bg: linear-gradient(180deg, #fae8ff 0%, #c084fc 100%);
+      --frame-plaque-ink: #3b0764; --frame-glow: rgba(168, 85, 247, 0.48);
+    }
+    body[data-theme="artoria"] {
+      --bg-grad: radial-gradient(circle at 50% 0%, rgba(250, 204, 21, 0.25) 0%, transparent 45%),
+                 linear-gradient(165deg, #0b1936 0%, #142c5c 52%, #0a1630 100%);
+      --ink-deep: #fefce8; --ink-muted: #bfdbfe;
+      --glass-bg: rgba(16, 36, 76, 0.84); --glass-border: rgba(250, 204, 21, 0.52);
+      --dock-bg: rgba(12, 28, 60, 0.92); --dock-border: #eab308;
+      --dock-pill-bg: linear-gradient(135deg, rgba(250, 204, 21, 0.3), rgba(59, 130, 246, 0.35));
+      --dock-pill-border: #fde047; --dock-active-ink: #fef08a;
+      --single-btn-bg: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+      --ten-btn-bg: linear-gradient(125deg, #1d4ed8 0%, #ca8a04 52%, #facc15 100%);
+      --frame-metal: linear-gradient(135deg, #fef9c3 0%, #facc15 26%, #a16207 52%, #fef08a 76%, #1d4ed8 100%);
+      --frame-inner: linear-gradient(145deg, #0b1936 0%, #172554 100%);
+      --frame-filigree: #fef08a; --frame-plaque-bg: linear-gradient(180deg, #fef9c3 0%, #eab308 100%);
+      --frame-plaque-ink: #422006; --frame-glow: rgba(250, 204, 21, 0.45);
+    }
+    body[data-theme="atri"] .text-theme-deep,
+    body[data-theme="rika"] .text-theme-deep,
+    body[data-theme="artoria"] .text-theme-deep { color: var(--ink-deep) !important; }
+    body[data-theme="atri"] .bg-theme-card,
+    body[data-theme="rika"] .bg-theme-card,
+    body[data-theme="artoria"] .bg-theme-card { background: rgba(15, 30, 58, 0.72) !important; color: var(--ink-deep) !important; }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0; font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-deep); background: var(--bg-grad); min-height: 100vh; overflow-x: hidden;
+      transition: background 0.5s ease, color 0.35s ease;
+    }
+    .font-serif-vn { font-family: 'Noto Serif SC', 'PingFang SC', serif; }
+
+    #sakuraCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+    #fxCanvas     { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 95; }
+
+    .vn-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px) saturate(150%);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 34px -14px rgba(0, 0, 0, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+    .vn-hairline { border: 1px solid var(--glass-border); }
+
+    /* ==================== 3D COLLECTOR'S EMBOSSED FRAME (典藏立体边框) ==================== */
+    .collector-stage { perspective: 1300px; }
+    .collector-frame-3d {
+      position: relative;
+      padding: 15px;
+      border-radius: 1.85rem;
+      background: var(--frame-metal);
+      box-shadow:
+        0 28px 60px -16px rgba(32, 10, 22, 0.52),
+        0 0 38px -4px var(--frame-glow),
+        inset 0 2px 3px rgba(255, 255, 255, 0.88),
+        inset 0 -3px 5px rgba(60, 24, 14, 0.45),
+        inset 2px 0 3px rgba(255, 255, 255, 0.55),
+        inset -2px 0 4px rgba(60, 24, 14, 0.38);
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, box-shadow 0.3s ease;
+      will-change: transform;
+    }
+    .collector-mat {
+      position: relative;
+      padding: 10px;
+      border-radius: 1.25rem;
+      background: var(--frame-inner);
+      box-shadow:
+        inset 0 8px 22px rgba(0, 0, 0, 0.72),
+        inset 0 0 0 1.5px rgba(255, 232, 198, 0.45),
+        0 1px 0 rgba(255, 255, 255, 0.55);
+    }
+    .collector-portrait-window {
+      position: relative;
+      border-radius: 0.9rem;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: #1a0b14;
+      box-shadow:
+        inset 0 0 0 1.5px rgba(255, 244, 224, 0.52),
+        0 8px 22px rgba(0, 0, 0, 0.55);
+    }
+    .collector-portrait-window img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block;
+    }
+    .collector-filigree {
+      position: absolute; width: 34px; height: 34px; pointer-events: none; z-index: 25;
+      color: var(--frame-filigree); filter: drop-shadow(0 2px 3px rgba(0,0,0,0.45));
+    }
+    .collector-crest {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%) translateZ(20px);
+      z-index: 30; padding: 3px 16px; border-radius: 999px; white-space: nowrap;
+      background: var(--frame-plaque-bg); color: var(--frame-plaque-ink);
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.32), inset 0 1px 0 rgba(255,255,255,0.9);
+      font-size: 11px; font-weight: 900; letter-spacing: 0.14em;
+    }
+    .collector-nameplate {
+      position: absolute; bottom: -16px; left: 50%; transform: translateX(-50%) translateZ(22px);
+      z-index: 30; min-width: 72%; max-width: 92%; padding: 5px 16px; border-radius: 0.75rem;
+      background: var(--frame-plaque-bg); color: var(--frame-plaque-ink);
+      border: 1.5px solid rgba(255, 255, 255, 0.88);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.36), inset 0 1px 0 rgba(255,255,255,0.92);
+      text-align: center;
+    }
+
+    /* ==================== FLOATING CAPSULE DOCK ==================== */
+    .dock-shell {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      z-index: 40; max-width: min(94vw, 490px); width: max-content;
+      padding: 5px; border-radius: 999px;
+      background: var(--dock-bg);
+      backdrop-filter: blur(20px) saturate(175%); -webkit-backdrop-filter: blur(20px) saturate(175%);
+      border: 1px solid var(--dock-border);
+      box-shadow: 0 14px 36px -8px rgba(0, 0, 0, 0.22);
+    }
+    .dock-track { position: relative; display: flex; align-items: center; gap: 2px; }
+    .dock-pill {
+      position: absolute; top: 0; bottom: 0; left: 0; border-radius: 999px;
+      background: var(--dock-pill-bg); border: 1px solid var(--dock-pill-border);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), width 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none; z-index: 0;
+    }
+    .dock-item {
+      position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px; padding: 7px 14px 6px; border-radius: 999px;
+      color: var(--ink-muted); cursor: pointer; transition: color 0.24s ease; user-select: none; min-width: 62px;
+    }
+    @media (min-width: 640px) { .dock-item { padding: 8px 20px 7px; min-width: 82px; } }
+    .dock-item svg { width: 20px; height: 20px; transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+    .dock-item span { font-size: 10px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.1; }
+    .dock-dot { width: 4px; height: 4px; border-radius: 999px; background: var(--dock-active-ink); opacity: 0; transform: scale(0.3); transition: all 0.24s ease; }
+    .dock-item.active { color: var(--dock-active-ink); }
+    .dock-item.active svg { transform: translateY(-2px); }
+    .dock-item.active .dock-dot { opacity: 1; transform: scale(1); }
+    .dock-badge-dot {
+      position: absolute; top: 5px; right: 14px; width: 8px; height: 8px;
+      border-radius: 999px; background: #ef4444; box-shadow: 0 0 0 2px #fff;
+      animation: pulseBadge 1.5s infinite;
+    }
+    @keyframes pulseBadge { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+
+    #btnSinglePull { background: var(--single-btn-bg); box-shadow: var(--single-btn-shadow); transition: transform 0.18s ease, filter 0.18s ease; }
+    #btnSinglePull:hover { filter: brightness(1.05); transform: translateY(-1.5px); }
+    #btnTenPull { background: var(--ten-btn-bg); background-size: 220% 220%; animation: prismFlow 4.5s ease infinite; box-shadow: var(--ten-btn-shadow); transition: transform 0.18s ease; }
+    #btnTenPull:hover { filter: brightness(1.05); transform: translateY(-1.5px); }
+
+    .btn-prism {
+      background: linear-gradient(125deg, #e2538a 0%, #f08ab1 30%, #9b6cf6 65%, #38bdf8 100%);
+      background-size: 220% 220%; animation: prismFlow 4.5s ease infinite;
+      box-shadow: 0 8px 20px -6px rgba(226, 83, 138, 0.44);
+    }
+    .btn-rosegold {
+      background: linear-gradient(135deg, #e06d94 0%, #d494a6 55%, #d9a05b 100%);
+      box-shadow: 0 8px 18px -6px rgba(212, 118, 150, 0.44);
+    }
+
+    @keyframes prismFlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    @keyframes slowFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .pack-float { animation: slowFloat 3.6s ease-in-out infinite; }
+    @keyframes spinCenter { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+    @keyframes diagSheen { 0% { transform: translateX(-140%) skewX(-22deg); } 45%, 100% { transform: translateX(220%) skewX(-22deg); } }
+    .pack-sheen-bar {
+      position: absolute; inset: 0; width: 44%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), rgba(255,224,238,0.25), transparent);
+      animation: diagSheen 4s ease-in-out infinite; pointer-events: none; z-index: 15;
+    }
+
+    /* Rarity Frames */
+    .mr-frame { position: relative; z-index: 1; }
+    .mr-frame::before { content: ""; position: absolute; inset: -3.5px; border-radius: inherit; background: linear-gradient(125deg, #fff7ad, #ff2a85, #00f5d4, #ffe600, #7b2cbf, #38bdf8, #fff7ad); background-size: 360% 360%; animation: prismFlow 2s linear infinite; z-index: -1; }
+    .holo-frame { position: relative; z-index: 1; }
+    .holo-frame::before { content: ""; position: absolute; inset: -2.5px; border-radius: inherit; background: linear-gradient(125deg, #ff2a85, #ff8800, #ffe600, #2be89a, #00d2ff, #6b5cff, #ff66d9); background-size: 320% 320%; animation: prismFlow 2.6s linear infinite; z-index: -1; }
+    .ssr-frame { position: relative; z-index: 1; }
+    .ssr-frame::before { content: ""; position: absolute; inset: -2.5px; border-radius: inherit; background: linear-gradient(135deg, #b4690e, #ffd700, #fff4b8, #ff9d00, #ffd700); background-size: 250% 250%; animation: prismFlow 3.2s linear infinite; z-index: -1; }
+    .sr-frame { box-shadow: 0 0 0 2px #b784f7, 0 6px 18px rgba(155, 108, 246, 0.3); }
+    .r-frame  { box-shadow: 0 0 0 1.5px #6ec7f7, 0 4px 14px rgba(56, 189, 248, 0.25); }
+    .n-frame  { box-shadow: 0 0 0 1px rgba(212, 148, 166, 0.45), 0 4px 12px rgba(100, 70, 85, 0.1); }
+
+    .card-3d-wrap { perspective: 1000px; }
+    .card-3d { transform-style: preserve-3d; transition: transform 0.14s ease-out; position: relative; overflow: hidden; will-change: transform; }
+    .holo-sheen {
+      position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: 0; transition: opacity 0.25s ease;
+      background:
+        radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 56%),
+        linear-gradient(115deg, transparent 18%, rgba(255, 42, 133, 0.3) 34%, rgba(255, 230, 0, 0.32) 46%, rgba(0, 210, 255, 0.32) 58%, rgba(107, 92, 255, 0.32) 70%, transparent 84%);
+      mix-blend-mode: color-dodge; z-index: 20;
+    }
+    .card-3d:hover .holo-sheen, .card-3d.always-sheen .holo-sheen, .collector-frame-3d:hover .holo-sheen { opacity: 0.82; }
+
+    .flip-scene { position: relative; perspective: 1200px; cursor: pointer; user-select: none; }
+    .flip-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; will-change: transform; }
+    .flip-face  { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 1rem; overflow: hidden; }
+    .flip-front { transform: rotateY(180deg); }
+    .aura-layer { position: absolute; left: 50%; top: 50%; width: 245%; height: 245%; transform: translate(-50%, -50%) scale(0.35); opacity: 0; pointer-events: none; z-index: -1; border-radius: 50%; }
+    .aura-gold-rays {
+      background: radial-gradient(circle, rgba(255,246,196,0.96) 0%, rgba(255,215,0,0.68) 26%, rgba(255,157,0,0.25) 54%, transparent 72%),
+                  repeating-conic-gradient(from 0deg, rgba(255,232,128,0.58) 0deg 10deg, transparent 10deg 26deg);
+      animation: spinCenter 4.8s linear infinite; filter: blur(4px);
+    }
+    .edge-glow { position: absolute; inset: -3px; border-radius: 1.1rem; pointer-events: none; opacity: 0; z-index: 30; }
+    #revealFlash { position: fixed; inset: 0; pointer-events: none; z-index: 92; opacity: 0; }
+
+    #theaterOverlay { position: fixed; inset: 0; z-index: 88; background: #030208; display: none; align-items: center; justify-content: center; overflow: hidden; opacity: 0; pointer-events: none; }
+    #theaterOverlay.active { display: flex; pointer-events: auto; }
+    .relic-halo-ring { position: absolute; left: 50%; top: 50%; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); }
+    .crt-scanlines { background: repeating-linear-gradient(0deg, rgba(0,0,0,0.28) 0px, rgba(0,0,0,0.28) 1px, transparent 1px, transparent 3px); }
+    @keyframes glitchShake {
+      0% { transform: translate(0, 0); filter: drop-shadow(-3px 0 #ff2a85) drop-shadow(3px 0 #00f5d4); }
+      50% { transform: translate(4px, -2px); filter: drop-shadow(-3px 0 #00f5d4) drop-shadow(3px 0 #10b981); }
+      100% { transform: translate(0, 0); filter: drop-shadow(-2px 0 #10b981) drop-shadow(2px 0 #ff2a85); }
+    }
+    .glitch-anim { animation: glitchShake 0.22s steps(2) infinite; }
+
+    @keyframes catchPop {
+      0%   { opacity: 0; transform: translate(-50%, 6px) scale(0.78); }
+      20%  { opacity: 1; transform: translate(-50%, -12px) scale(1.06); }
+      80%  { opacity: 1; transform: translate(-50%, -28px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -44px) scale(0.95); }
+    }
+    .catchphrase-pill {
+      position: fixed; z-index: 120; pointer-events: none; white-space: nowrap;
+      padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 800;
+      color: #ffffff; box-shadow: 0 8px 20px rgba(0,0,0,0.26);
+      animation: catchPop 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .pb-dock { padding-bottom: 6.5rem; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-thumb { background: rgba(212, 148, 166, 0.5); border-radius: 999px; }
+  </style>
+</head>
+<body data-theme="default" class="relative selection:bg-pink-200 selection:text-pink-900">
+
+  <canvas id="sakuraCanvas"></canvas>
+  <canvas id="fxCanvas"></canvas>
+  <div id="revealFlash"></div>
+
+  <!-- ==================== UR / MR CINEMATIC THEATER OVERLAY ==================== -->
+  <div id="theaterOverlay" aria-hidden="true">
+    <div id="thAmbient" class="absolute inset-0 pointer-events-none"></div>
+    <div id="thScanlines" class="absolute inset-0 pointer-events-none hidden crt-scanlines"></div>
+    <div id="thTerminal" class="absolute top-8 left-6 sm:left-10 font-mono text-xs sm:text-sm text-emerald-400/90 space-y-1 hidden pointer-events-none z-20"></div>
+    <div id="thHudBadge" class="absolute top-8 left-1/2 -translate-x-1/2 font-mono text-xs tracking-[0.25em] text-cyan-300 border border-cyan-400/50 bg-cyan-950/60 px-4 py-1 rounded hidden pointer-events-none z-20">
+      SYSTEM: HIGH PERFORMANCE 100%
+    </div>
+    <div id="thRingOuter" class="relic-halo-ring w-[310px] h-[310px] sm:w-[420px] sm:h-[420px] opacity-0" style="border: 1px dashed rgba(255,255,255,0.3); animation: spinCenter 14s linear infinite;"></div>
+    <div id="thRingInner" class="relic-halo-ring w-[230px] h-[230px] sm:w-[300px] sm:h-[300px] opacity-0" style="border: 1.5px solid rgba(255,255,255,0.24); animation: spinCenter 9s linear infinite reverse;"></div>
+    <div id="thPrismBurst" class="relic-halo-ring w-[350px] h-[350px] sm:w-[480px] sm:h-[480px] opacity-0" style="background: conic-gradient(from 0deg, #ff2a85, #ff8800, #ffe600, #2be89a, #00d2ff, #6b5cff, #ff66d9, #ff2a85); filter: blur(36px); animation: spinCenter 3s linear infinite;"></div>
+
+    <div class="relative z-10 flex flex-col items-center justify-center px-4 text-center">
+      <div id="thRelicBox" class="w-52 h-52 sm:w-64 sm:h-64 flex items-center justify-center"></div>
+      <div id="thCaptionBox" class="mt-4 max-w-lg">
+        <div id="thTierLabel" class="inline-flex items-center gap-2 text-[11px] tracking-[0.28em] text-white/75 uppercase mb-1.5"></div>
+        <h4 id="thTitle" class="font-serif-vn text-2xl sm:text-3xl font-black text-white tracking-wider drop-shadow-[0_0_20px_rgba(255,255,255,0.65)]"></h4>
+        <p id="thQuote" class="text-sm sm:text-base font-bold text-amber-200 mt-2 tracking-wide"></p>
+        <p id="thHint" class="text-xs text-white/75 mt-1.5 tracking-wider"></p>
+      </div>
+    </div>
+
+    <button id="skipTheaterBtn" class="absolute top-5 right-5 z-30 px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/25 border border-white/25 text-white/85 text-xs font-semibold tracking-wider backdrop-blur-md transition">
+      跳过演出 ▸
+    </button>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-30 vn-glass border-b border-pink-200/40">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-full bg-gradient-to-br from-rose-300 via-pink-400 to-amber-300 flex items-center justify-center shadow-sm border border-white/75 shrink-0">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 3c1.8 3.2 1.8 5.8 0 9-1.8-3.2-1.8-5.8 0-9Z"/><path d="M12 12c3.2-1.8 5.8-1.8 9 0-3.2 1.8-5.8 1.8-9 0Z"/>
+            <path d="M12 12c1.8 3.2 1.8 5.8 0 9-1.8-3.2-1.8-5.8 0-9Z"/><path d="M12 12c-3.2-1.8-5.8-1.8-9 0 3.2 1.8 5.8 1.8 9 0Z"/>
+          </svg>
+        </div>
+        <div class="leading-tight truncate">
+          <h1 class="font-serif-vn font-bold text-sm sm:text-lg tracking-wide text-theme-deep truncate">樱落千缘</h1>
+          <p id="hdrThemeTag" class="text-[10px] opacity-75 hidden sm:block tracking-wider">v7 典藏看板 · 2000卡大池 · 56阶奖杯</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 text-xs font-semibold shrink-0">
+        <button id="openThemeBtn" class="px-2.5 py-1.5 rounded-full bg-gradient-to-r from-pink-500/90 via-purple-500/90 to-sky-500/90 text-white text-[11px] font-bold shadow-sm hover:brightness-110 transition flex items-center gap-1">
+          <span>🎨</span><span class="hidden sm:inline">主题换装</span>
+        </button>
+        <div class="flex items-center gap-1 bg-white/85 text-[#7d284d] px-2.5 py-1 rounded-full border border-pink-200/70" title="卡包与2分钟免费补给">
+          <span class="text-[11px]">🎴</span><span id="hdrPacks" class="font-bold">50</span>
+          <span id="hdrTimer" class="text-[10px] font-mono opacity-70 border-l border-pink-200 pl-1">02:00</span>
+        </div>
+        <div class="flex items-center gap-1 bg-white/85 text-amber-700 px-2.5 py-1 rounded-full border border-amber-200/80" title="星辰货币">
+          <span>✦</span><span id="hdrStarlight" class="font-bold">100</span>
+        </div>
+        <button id="sfxToggleBtn" class="px-2.5 py-1 rounded-full bg-white/85 text-[#5a223b] border border-pink-200/70 text-[11px] font-bold hover:bg-pink-50 transition" title="切换纯乐音音效开关">
+          🎵 音效开
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN ==================== -->
+  <main class="relative z-10 max-w-6xl mx-auto px-3.5 sm:px-6 pt-5 pb-dock">
+
+    <!-- TAB 1: HOME / ALTAR (FOREFRONT GRAND COLLECTOR SHOWCASE + BLIND BOX ALTAR) -->
+    <section id="tab-altar" class="tab-panel space-y-6">
+
+      <!-- UPGRADE 1: GRAND FOREFRONT HEROINE SHOWCASE WITH 3D COLLECTOR'S FRAME -->
+      <div class="vn-glass rounded-[2.25rem] p-5 sm:p-8 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-center min-h-[430px]">
+          <!-- Left: Large 3D Collector's Embossed Frame -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center py-3">
+            <div class="collector-stage w-full max-w-[320px] sm:max-w-[345px]">
+              <div id="collectorFrame3D" class="collector-frame-3d cursor-pointer" onclick="onShowcaseInteract(event)">
+                <!-- Top Metallic Crest -->
+                <div id="showcaseCrest" class="collector-crest">✦ 典藏陈列 · 樱落引导 ✦</div>
+
+                <!-- 4 Corner SVG Filigree Ornaments -->
+                <svg class="collector-filigree top-1.5 left-1.5" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 24V7a4 4 0 0 1 4-4h17M8 18V9a1 1 0 0 1 1-1h9"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg>
+                <svg class="collector-filigree top-1.5 right-1.5 rotate-90" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 24V7a4 4 0 0 1 4-4h17M8 18V9a1 1 0 0 1 1-1h9"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg>
+                <svg class="collector-filigree bottom-1.5 right-1.5 rotate-180" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 24V7a4 4 0 0 1 4-4h17M8 18V9a1 1 0 0 1 1-1h9"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg>
+                <svg class="collector-filigree bottom-1.5 left-1.5 -rotate-90" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 24V7a4 4 0 0 1 4-4h17M8 18V9a1 1 0 0 1 1-1h9"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg>
+
+                <!-- Recessed Velvet Mat + Portrait Window -->
+                <div class="collector-mat">
+                  <div id="showcasePortraitWindow" class="collector-portrait-window">
+                    <div class="holo-sheen"></div>
+                    <div class="pack-sheen-bar"></div>
+                    <div id="showcaseArtMount" class="w-full h-full"></div>
+                  </div>
+                </div>
+
+                <!-- Bottom Engraved Brass Nameplate -->
+                <div class="collector-nameplate">
+                  <div id="showcasePlateName" class="font-serif-vn font-black text-sm sm:text-base leading-tight truncate">因幡巡</div>
+                  <div id="showcasePlateSub" class="text-[10px] font-bold opacity-85 truncate mt-0.5">《魔女的夜宴》 · 典藏看板</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Luxury Character Plaque, Dialogue & Quick Controls -->
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-4 pt-3 lg:pt-0">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="showcaseRarityBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wider bg-gradient-to-r from-amber-400 via-pink-500 to-cyan-400 text-white shadow">👑 MR 典藏</span>
+                <span id="showcaseStudioBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/80 text-[#6d2d4a] border border-pink-200/70">柚子社 · 2015</span>
+                <span id="showcaseBondBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-700">Lv.5 💎 极境挚爱</span>
+              </div>
+              <h2 id="showcaseTitleName" class="font-serif-vn text-2xl sm:text-4xl font-black text-theme-deep tracking-wide">因幡巡</h2>
+              <p id="showcaseWorkLine" class="text-xs sm:text-sm opacity-80 font-medium">出处：《魔女的夜宴》 · 轻触左侧典藏画框即可与看板娘互动</p>
+            </div>
+
+            <!-- Interactive Dialogue Box -->
+            <div onclick="onShowcaseInteract(event)" class="bg-theme-card bg-white/85 rounded-2xl p-4 sm:p-5 vn-hairline relative cursor-pointer hover:shadow-md transition">
+              <div class="text-[10px] font-bold uppercase tracking-widest opacity-65 mb-1.5 flex items-center justify-between">
+                <span>✦ 看板娘心语 · 点击互动</span>
+                <span id="showcaseInteractCount" class="font-mono">互动 0 次</span>
+              </div>
+              <p id="showcaseDialogue" class="font-serif-vn text-sm sm:text-base leading-relaxed font-semibold">
+                「Ciallo～(∠・ω&lt; )⌒★ 欢迎来到樱落千缘典藏馆！点击下方剪影卡包，开启 2,000 位 Galgame 女主的命运邂逅吧！」
+              </p>
+            </div>
+
+            <!-- Traits & Quick Controls -->
+            <div id="showcaseTraits" class="flex flex-wrap gap-1.5"></div>
+
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+              <button id="showcaseOutfitBtn" onclick="toggleShowcaseOutfit()" class="hidden px-4 py-2 rounded-full bg-gradient-to-r from-sky-400 to-cyan-500 text-white text-xs font-bold shadow hover:brightness-110 transition">
+                🏖️ 切换泳装立绘
+              </button>
+              <button onclick="openMascotPicker()" class="px-4 py-2 rounded-full btn-rosegold text-white text-xs font-bold hover:brightness-105 transition">
+                🔁 更换看板娘
+              </button>
+              <button onclick="openThemeModal()" class="px-4 py-2 rounded-full bg-white/90 text-[#6d2d4a] border border-pink-300/80 text-xs font-bold hover:bg-pink-50 transition">
+                🎨 主题换装
+              </button>
+              <button id="showcaseTheaterBtn" onclick="replayShowcaseTheater()" class="hidden px-4 py-2 rounded-full btn-prism text-white text-xs font-bold">
+                🎬 重温登场演出
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLIND BOX GACHA ALTAR (DIRECTLY BELOW SHOWCASE) -->
+      <div class="vn-glass rounded-[2rem] p-5 sm:p-7 relative">
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div>
+            <div class="inline-flex items-center gap-2 text-[11px] font-semibold opacity-80 tracking-widest uppercase">
+              <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span>
+              <span>两千人全明星大池 · 6 MR + 50 UR + 1,944 经典角色</span>
+            </div>
+            <h3 class="font-serif-vn text-xl sm:text-2xl font-bold text-theme-deep mt-0.5">樱花幻梦盲盒祭坛</h3>
+          </div>
+
+          <!-- Demo & Rates Bar -->
+          <div class="flex flex-wrap items-center gap-1.5 relative">
+            <button onclick="openRatesModal()" class="px-2.5 py-1.5 rounded-full bg-white/90 hover:bg-pink-50 border border-pink-200 text-[#6d2d4a] text-[11px] font-bold transition shadow-sm">
+              📊 概率公示
+            </button>
+            <button onclick="openPreviewDraw('SSR')" class="px-2.5 py-1.5 rounded-full bg-amber-50/95 hover:bg-amber-100 border border-amber-300/80 text-amber-800 text-[11px] font-bold transition shadow-sm">
+              ✦ 试演 SSR 金光
+            </button>
+            <div class="inline-flex items-center rounded-full bg-pink-50/95 border border-pink-300/80 shadow-sm overflow-hidden">
+              <button onclick="openNextDemo('UR')" class="px-2.5 py-1.5 hover:bg-pink-100 text-fuchsia-800 text-[11px] font-bold transition">✧ 试演 UR 信物</button>
+              <button onclick="toggleDemoPicker('UR')" class="px-2 py-1.5 border-l border-pink-200 text-fuchsia-700 text-[10px]">▾</button>
+            </div>
+            <div class="inline-flex items-center rounded-full bg-gradient-to-r from-amber-100 via-pink-100 to-cyan-100 border border-amber-400/80 shadow-sm overflow-hidden">
+              <button onclick="openNextDemo('MR')" class="px-2.5 py-1.5 hover:brightness-95 text-rose-900 text-[11px] font-black transition">👑 试演 MR</button>
+              <button onclick="toggleDemoPicker('MR')" class="px-2 py-1.5 border-l border-amber-300 text-rose-800 text-[10px]">▾</button>
+            </div>
+            <div id="demoPickerPopover" class="hidden absolute right-0 top-10 z-30 w-64 vn-glass rounded-2xl p-2.5 shadow-xl">
+              <div class="text-[10px] font-bold opacity-80 px-2 pb-1.5 border-b border-pink-200/40 flex items-center justify-between">
+                <span id="demoPickerTitle">选择试演角色</span>
+                <button onclick="toggleDemoPicker(null)" class="text-rose-400 hover:text-rose-600">✕</button>
+              </div>
+              <div id="demoPickerList" class="mt-1.5 max-h-64 overflow-y-auto space-y-1"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <!-- Silhouette Card Pack -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center py-2 relative">
+            <svg viewBox="0 0 360 360" class="w-64 h-64 sm:w-72 sm:h-72 absolute left-1/2 top-1/2 pointer-events-none opacity-55" style="animation: spinCenter 28s linear infinite;">
+              <defs><linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f472b6"/><stop offset="50%" stop-color="#d9a05b"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient></defs>
+              <circle cx="180" cy="180" r="162" fill="none" stroke="url(#ringGrad)" stroke-width="1" stroke-dasharray="6 6"/>
+              <circle cx="180" cy="180" r="144" fill="none" stroke="url(#ringGrad)" stroke-width="0.7" opacity="0.7"/>
+            </svg>
+            <div id="altarPackWrap" class="card-3d-wrap pack-float w-48 sm:w-52 aspect-[240/340] cursor-pointer relative z-10" onclick="triggerAltarDraw(1, event)">
+              <div class="card-3d always-sheen w-full h-full rounded-[1.25rem] shadow-[0_22px_48px_-12px_rgba(92,28,58,0.42)] border border-[#e7c2b0]">
+                <div class="holo-sheen"></div>
+                <div class="pack-sheen-bar"></div>
+                <div id="altarPackSvgMount" class="w-full h-full"></div>
+              </div>
+            </div>
+            <p class="mt-3 text-xs font-medium opacity-80 tracking-wide">轻触二次元剪影卡包，开启单抽祈愿</p>
+          </div>
+
+          <!-- Draw Controls, 100-Pull MR Pity Bar & Daily Gift -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="grid grid-cols-2 gap-3">
+              <button id="btnSinglePull" onclick="triggerAltarDraw(1, event)" class="text-white rounded-2xl py-3.5 px-4 font-bold text-sm flex flex-col items-center justify-center">
+                <span class="tracking-wide text-base">单抽祈愿</span>
+                <span class="text-[11px] font-normal opacity-90 mt-0.5">消耗 1 卡包 · 现场翻面</span>
+              </button>
+              <button id="btnTenPull" onclick="triggerAltarDraw(10, event)" class="text-white rounded-2xl py-3.5 px-4 font-bold text-sm flex flex-col items-center justify-center">
+                <span class="tracking-wide text-base">十连抽 ×10</span>
+                <span class="text-[11px] font-normal opacity-95 mt-0.5">消耗 10 卡包 · 逐张翻牌</span>
+              </button>
+            </div>
+
+            <!-- 100-Pull MR Pity Progress Bar -->
+            <div class="bg-theme-card bg-white/80 rounded-2xl p-3.5 vn-hairline space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span id="pityTitle" class="font-bold">👑 100 抽必出随机 MR 保底进度</span>
+                <span id="pityCountLabel" class="font-mono font-bold text-pink-600">0 / 100</span>
+              </div>
+              <div class="w-full h-2.5 bg-pink-100 rounded-full overflow-hidden">
+                <div id="pityBarFill" class="h-full bg-gradient-to-r from-amber-400 via-pink-500 to-cyan-400 transition-all duration-300" style="width: 0%"></div>
+              </div>
+              <div class="flex items-center justify-between text-[11px] opacity-80">
+                <span id="pitySubHint">前 99 抽 MR 为 0%，第 100 抽 100% 必出随机 MR，101 抽起常驻 0.5%</span>
+                <span id="hdrProgress" class="font-bold shrink-0 ml-2">图鉴 0/2000</span>
+              </div>
+            </div>
+
+            <!-- Daily Gift -->
+            <div class="flex items-center justify-between bg-gradient-to-r from-amber-50/90 via-rose-50/85 to-pink-50/90 border border-amber-200/80 rounded-2xl px-4 py-2.5 text-amber-900">
+              <div>
+                <div class="text-xs font-bold">每日樱花赠礼 (<span id="giftRemain">3</span>/3)</div>
+                <div class="text-[11px] opacity-80">免费领取 +10 卡包 或 +200 星辰</div>
+              </div>
+              <button id="claimGiftBtn" class="px-4 py-1.5 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold shadow-sm transition disabled:opacity-40">
+                领取
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CODEX (2,000 CARDS PAGINATED) -->
+    <section id="tab-codex" class="tab-panel hidden space-y-4">
+      <div class="vn-glass rounded-3xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-serif-vn text-xl font-bold text-theme-deep">角色图鉴 (2,000 卡大池)</h2>
+          <p class="text-xs opacity-75 mt-0.5">支持按品阶、社团、年代与收集状态检索；点开任意已收集角色可换装、设为看板娘或自定义立绘</p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <div class="bg-white/85 text-[#5a223b] px-3 py-1.5 rounded-2xl border border-pink-200">已收集 <strong id="codexCollected" class="text-pink-600">0</strong> / 2000</div>
+          <div class="bg-gradient-to-r from-amber-100 to-pink-100 text-rose-800 px-3 py-1.5 rounded-2xl border border-amber-300">👑 MR <strong id="codexMrs">0</strong>/6</div>
+        </div>
+      </div>
+
+      <div class="vn-glass rounded-3xl p-4 space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <input id="searchInput" type="text" placeholder="搜索角色名、作品、社团或标签..." class="w-full px-3.5 py-2 rounded-xl bg-white/90 text-slate-800 vn-hairline text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-pink-300" />
+          <select id="studioFilter" class="w-full px-3.5 py-2 rounded-xl bg-white/90 text-slate-800 vn-hairline text-xs sm:text-sm"></select>
+          <select id="statusFilter" class="w-full px-3.5 py-2 rounded-xl bg-white/90 text-slate-800 vn-hairline text-xs sm:text-sm">
+            <option value="all">全部收集状态</option>
+            <option value="owned">已收集</option>
+            <option value="unowned">未收集</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-semibold opacity-80 mr-1">品阶:</span>
+          <button data-rarity="" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-[#b8326a] text-white">全部</button>
+          <button data-rarity="MR" class="rarity-chip px-3 py-1 rounded-full text-xs font-black bg-amber-100 text-rose-700 border border-amber-300">👑 MR (6)</button>
+          <button data-rarity="UR" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-pink-600 border border-pink-200">UR (50)</button>
+          <button data-rarity="SSR" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-amber-600 border border-amber-200">SSR (144)</button>
+          <button data-rarity="SR" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-purple-600 border border-purple-200">SR (350)</button>
+          <button data-rarity="R" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-sky-600 border border-sky-200">R (650)</button>
+          <button data-rarity="N" class="rarity-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-slate-600 border border-slate-200">N (800)</button>
+        </div>
+      </div>
+
+      <div id="codexGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"></div>
+      <div id="codexPagination" class="flex items-center justify-center gap-3 pt-2 hidden">
+        <button id="prevPageBtn" class="px-4 py-1.5 rounded-full bg-white/90 text-[#7d284d] text-xs font-bold disabled:opacity-40">上一页</button>
+        <span id="pageInfo" class="text-xs font-bold">1 / 1</span>
+        <button id="nextPageBtn" class="px-4 py-1.5 rounded-full bg-white/90 text-[#7d284d] text-xs font-bold disabled:opacity-40">下一页</button>
+      </div>
+    </section>
+
+    <!-- TAB 3: MARKET -->
+    <section id="tab-market" class="tab-panel hidden space-y-4">
+      <div class="vn-glass rounded-3xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-serif-vn text-xl font-bold text-theme-deep">星辰市场</h2>
+          <p class="text-xs opacity-75 mt-0.5">每 5 分钟刷新 6 位定向角色，使用重复卡转化的星辰直接狙击兑换</p>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <div class="bg-white/85 text-[#7d284d] px-3 py-1.5 rounded-full border border-pink-200 text-xs font-semibold">
+            刷新: <span id="marketTimer" class="font-mono text-pink-600 font-bold">05:00</span>
+          </div>
+          <button id="refreshMarketBtn" class="px-4 py-1.5 rounded-full btn-rosegold text-white text-xs font-bold">30 星辰刷新</button>
+        </div>
+      </div>
+      <div id="marketGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- TAB 4: UPGRADE 2 - 56 TROPHIES HALL WITH MULTI-STAGE REWARDS -->
+    <section id="tab-trophies" class="tab-panel hidden space-y-4">
+      <div class="vn-glass rounded-3xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-serif-vn text-xl sm:text-2xl font-bold text-theme-deep">🏆 典藏奖杯殿堂 (56 种奖杯 · 4 阶递进)</h2>
+            <p class="text-xs opacity-75 mt-0.5">青铜 → 白银 → 黄金 → 星钻典藏，共 224 个阶段里程碑，每阶段均可领取丰厚星辰与卡包！</p>
+          </div>
+          <button id="claimAllTrophiesBtn" onclick="claimAllReadyTrophies()" class="px-5 py-2.5 rounded-full btn-prism text-white text-xs font-bold shadow-lg disabled:opacity-40 transition">
+            ✨ 一键领取全部可领奖励 (<span id="readyTrophyCount">0</span>)
+          </button>
+        </div>
+
+        <!-- Summary Stats Bar -->
+        <div class="grid grid-cols-3 gap-2.5 text-center">
+          <div class="bg-theme-card bg-white/85 rounded-2xl p-2.5 vn-hairline">
+            <div class="text-[10px] opacity-70">总奖杯点数</div>
+            <div id="trophyPointsVal" class="font-mono font-black text-base sm:text-lg text-amber-600">0</div>
+          </div>
+          <div class="bg-theme-card bg-white/85 rounded-2xl p-2.5 vn-hairline">
+            <div class="text-[10px] opacity-70">已完成阶段</div>
+            <div id="trophyStagesVal" class="font-mono font-black text-base sm:text-lg text-pink-600">0 / 224</div>
+          </div>
+          <div class="bg-theme-card bg-white/85 rounded-2xl p-2.5 vn-hairline">
+            <div class="text-[10px] opacity-70">待领取阶段</div>
+            <div id="trophyReadyVal" class="font-mono font-black text-base sm:text-lg text-emerald-600">0</div>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="trophyCatFilters" class="flex flex-wrap gap-1.5"></div>
+
+        <!-- Status Filter Pills -->
+        <div class="flex flex-wrap items-center gap-1.5 pt-1 border-t border-pink-200/40">
+          <span class="text-[11px] font-bold opacity-75 mr-1">状态:</span>
+          <button data-tstatus="all" class="tstatus-chip px-3 py-1 rounded-full text-xs font-bold bg-[#b8326a] text-white">全部</button>
+          <button data-tstatus="ready" class="tstatus-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-emerald-700 border border-emerald-200">可领取</button>
+          <button data-tstatus="progress" class="tstatus-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-sky-700 border border-sky-200">进行中</button>
+          <button data-tstatus="maxed" class="tstatus-chip px-3 py-1 rounded-full text-xs font-bold bg-white/90 text-amber-700 border border-amber-200">已满阶</button>
+        </div>
+      </div>
+
+      <div id="trophiesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- TAB 5: ARCHIVE & PUBLIC DEPLOYMENT ARTWORK WORKSHOP -->
+    <section id="tab-archive" class="tab-panel hidden space-y-5">
+      <!-- Artwork Workshop -->
+      <div class="vn-glass rounded-3xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-serif-vn text-lg font-bold text-theme-deep">🖼️ 立绘导入工坊 & 公开部署资源架构</h2>
+            <p class="text-xs opacity-75 mt-0.5">自动读取线上 <code>cards-art-manifest.json</code> 与 <code>assets/mr/</code>；本地预览可直接拖入图片写入 IndexedDB。</p>
+          </div>
+          <button onclick="exportManifestTemplate()" class="px-3.5 py-1.5 rounded-full btn-prism text-white text-xs font-bold">
+            📥 导出 2,000 人名录模板 (.json)
+          </button>
+        </div>
+
+        <!-- Drag & Drop / Folder Batch Importer -->
+        <div id="artDropZone" class="border-2 border-dashed border-pink-300/80 rounded-2xl p-5 text-center bg-white/60 hover:bg-pink-50/70 transition space-y-2.5">
+          <div class="text-sm font-bold text-theme-deep">拖入本地图片（如 6 张 MR 泳装图或批量角色立绘）自动匹配</div>
+          <p class="text-[11px] opacity-75">文件名含角色名（如 <code>01_因幡巡_Inaba_Meguru.jpg</code>）或 ID（如 <code>ur_01.webp</code>）即可自动绑定；含 <code>泳装/swim/beach/水着</code> 或 6 位 MR 默认归入泳装槽位。</p>
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <label class="cursor-pointer px-4 py-2 rounded-full btn-rosegold text-white text-xs font-bold">
+              选择多张图片 <input type="file" id="batchArtFiles" accept="image/*" multiple class="hidden" />
+            </label>
+            <label class="cursor-pointer px-4 py-2 rounded-full bg-white text-[#7d284d] border border-pink-300 text-xs font-bold">
+              选择整个文件夹 <input type="file" id="batchArtFolder" webkitdirectory multiple class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <!-- External CDN / Manifest JSON Importer -->
+        <div class="space-y-2">
+          <div class="text-xs font-bold">外部图床 / CDN 批量 JSON 映射（支持 <code>{"ur_01": "https://...", "mr_meguru": {"std":"...", "swim":"..."}}</code>）</div>
+          <div class="flex flex-wrap gap-2">
+            <input id="cdnBaseInput" type="text" placeholder="可选：全局图床/CDN前缀（如 https://cdn.example.com/cards/）" class="flex-1 min-w-[220px] px-3 py-2 rounded-xl bg-white/90 text-slate-800 vn-hairline text-xs" />
+            <button onclick="saveCdnBase()" class="px-4 py-2 rounded-xl bg-sky-500 text-white text-xs font-bold">保存前缀</button>
+          </div>
+          <textarea id="artManifestArea" rows="2" placeholder="粘贴角色立绘 URL 映射 JSON..." class="w-full p-3 rounded-2xl bg-white/90 text-slate-800 vn-hairline text-xs font-mono"></textarea>
+          <button onclick="importArtManifestText()" class="px-4 py-1.5 rounded-full bg-purple-600 text-white text-xs font-bold">导入立绘映射 JSON</button>
+        </div>
+      </div>
+
+      <!-- Save Code Backup & Reset -->
+      <div class="vn-glass rounded-3xl p-5 space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-serif-vn text-lg font-bold text-theme-deep">Base64 存档备份与重置</h2>
+            <p class="text-xs opacity-75 mt-0.5">进度实时存放在浏览器 LocalStorage 中，跨设备游玩请导出存档码。</p>
+          </div>
+          <button id="resetSaveBtn" class="px-3.5 py-1.5 rounded-full bg-rose-100 text-rose-700 text-xs font-bold">重置全部存档</button>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <button id="exportSaveBtn" class="btn-rosegold text-white px-4 py-2 rounded-full text-xs font-bold">生成并复制存档码</button>
+          <button id="importSaveBtn" class="px-4 py-2 rounded-full bg-white/90 text-[#7d284d] text-xs font-bold border border-pink-200">导入下方存档码</button>
+        </div>
+        <textarea id="saveCodeArea" rows="2" placeholder="点击「生成并复制存档码」，或在此粘贴存档码后导入..." class="w-full p-3 rounded-2xl bg-white/90 text-slate-800 vn-hairline text-xs font-mono"></textarea>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FLOATING CAPSULE DOCK ==================== -->
+  <nav class="dock-shell" aria-label="主导航">
+    <div id="dockTrack" class="dock-track">
+      <div id="dockPill" class="dock-pill"></div>
+      <button data-tab="altar" class="dock-item active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5c5-1.5 11-1.5 16 0"/><path d="M6 10.5h12"/><path d="M8 7v13M16 7v13M12 6v4.5"/></svg>
+        <span>祭坛</span><i class="dock-dot"></i>
+      </button>
+      <button data-tab="codex" class="dock-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5a2.5 2.5 0 0 0 2.5-2.5v-13Z"/></svg>
+        <span>图鉴</span><i class="dock-dot"></i>
+      </button>
+      <button data-tab="market" class="dock-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l4 5.5L12 21 2 9.5 6 4Z"/><path d="M2 9.5h20M12 21 8.5 9.5 12 4l3.5 5.5L12 21Z"/></svg>
+        <span>市场</span><i class="dock-dot"></i>
+      </button>
+      <button data-tab="trophies" class="dock-item">
+        <span id="dockTrophyBadge" class="dock-badge-dot hidden"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v6a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5a2 2 0 0 0 0 4h3M16 6h3a2 2 0 0 1 0 4h-3"/><path d="M12 14v5M8.5 19h7"/></svg>
+        <span>奖杯</span><i class="dock-dot"></i>
+      </button>
+      <button data-tab="archive" class="dock-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4.5" rx="1.5"/><path d="M5 8.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5"/><path d="M9.5 13h5"/></svg>
+        <span>存档</span><i class="dock-dot"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== MODALS ==================== -->
+  <!-- Theme Switcher Modal -->
+  <div id="themeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#180712]/70 backdrop-blur-md overflow-y-auto">
+    <div class="vn-glass rounded-3xl max-w-2xl w-full p-5 sm:p-6 relative my-auto shadow-2xl space-y-4">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h3 class="font-serif-vn text-xl font-bold text-theme-deep">🎨 MR 华彩主题换装</h3>
+          <p class="text-xs opacity-75 mt-0.5">切换主题将同步改变 3D 典藏画框金属质感、单抽/十连按钮、底部导航与背景粒子</p>
+        </div>
+        <button onclick="closeModal('themeModal')" class="w-8 h-8 rounded-full bg-white/85 text-[#7d284d] font-bold">✕</button>
+      </div>
+      <div id="themeGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[60vh] overflow-y-auto pr-1"></div>
+    </div>
+  </div>
+
+  <!-- Mascot Picker Modal -->
+  <div id="mascotModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#180712]/70 backdrop-blur-md overflow-y-auto">
+    <div class="vn-glass rounded-3xl max-w-2xl w-full p-5 sm:p-6 relative my-auto shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="font-serif-vn text-xl font-bold text-theme-deep">🔁 更换典藏看板娘</h3>
+          <p class="text-xs opacity-75 mt-0.5">从已收集的角色中选择一位放入主界面最前端的 3D 典藏画框</p>
+        </div>
+        <button onclick="closeModal('mascotModal')" class="w-8 h-8 rounded-full bg-white/85 text-[#7d284d] font-bold">✕</button>
+      </div>
+      <div id="mascotPickerGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-[58vh] overflow-y-auto pr-1"></div>
+    </div>
+  </div>
+
+  <!-- Rates Modal -->
+  <div id="ratesModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#180712]/70 backdrop-blur-md">
+    <div class="vn-glass rounded-3xl max-w-md w-full p-5 sm:p-6 space-y-3.5 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-serif-vn text-lg font-bold text-theme-deep">📊 2,000 卡池概率与保底公示</h3>
+        <button onclick="closeModal('ratesModal')" class="w-7 h-7 rounded-full bg-white/85 text-[#7d284d] font-bold text-xs">✕</button>
+      </div>
+      <div class="text-xs space-y-2 leading-relaxed">
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-amber-900">
+          <strong>👑 MR 专属保底规则：</strong><br/>
+          • 第 1 ~ 99 抽：MR 概率为 <strong>0%</strong>，UR 为 <strong>1.0%</strong>。<br/>
+          • 第 100 抽：<strong>100% 必出随机 1 位 MR</strong>（共 6 位）。<br/>
+          • 第 101 抽起：MR 常驻概率解锁为 <strong>0.5%</strong>，UR 保持 <strong>1.0%</strong>。
+        </div>
+        <div class="grid grid-cols-2 gap-1.5 font-semibold">
+          <div class="bg-white/80 text-slate-700 p-2 rounded-lg">N (800位): 52.0% / 51.5%</div>
+          <div class="bg-sky-50 text-sky-700 p-2 rounded-lg">R (650位): 28.0%</div>
+          <div class="bg-purple-50 text-purple-700 p-2 rounded-lg">SR (350位): 13.5%</div>
+          <div class="bg-amber-50 text-amber-700 p-2 rounded-lg">SSR (144位): 5.5%</div>
+          <div class="bg-pink-50 text-pink-700 p-2 rounded-lg">UR (50位): 1.0%</div>
+          <div class="bg-gradient-to-r from-amber-100 to-cyan-100 text-rose-800 p-2 rounded-lg">MR (6位): 0% → 0.5%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gacha Flip Stage Modal -->
+  <div id="gachaModal" class="fixed inset-0 z-50 hidden flex-col items-center justify-center p-4 sm:p-6 overflow-y-auto"
+       style="background: radial-gradient(circle at 50% 42%, rgba(74, 24, 58, 0.94) 0%, rgba(28, 10, 26, 0.97) 58%, rgba(14, 5, 16, 0.99) 100%); backdrop-filter: blur(18px);">
+    <div class="w-full max-w-5xl my-auto flex flex-col items-center space-y-5">
+      <div class="text-center">
+        <div id="stagePreviewBadge" class="hidden inline-block mb-1.5 px-3 py-0.5 rounded-full bg-white/15 border border-white/25 text-[11px] font-semibold text-pink-200">
+          剧场试演模式 · 不消耗卡包且不写入存档
+        </div>
+        <h3 class="font-serif-vn text-xl sm:text-2xl font-bold text-white tracking-wider">樱花幻梦 · 点击剪影卡背翻面</h3>
+        <p class="text-xs text-pink-200/80 mt-1">SSR 0.5秒金光慢放 · UR 1.0秒黑屏信物剧场 · MR 专属华彩台词演出</p>
+      </div>
+      <div id="pullCardsGrid" class="w-full flex justify-center"></div>
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+        <button id="revealAllBtn" class="btn-prism text-white px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold">一键全开</button>
+        <button id="pullAgainBtn" class="btn-rosegold text-white px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold hidden">再来十连</button>
+        <button id="closeGachaBtn" class="px-6 py-2.5 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 text-xs sm:text-sm font-semibold">收下返回</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card Detail Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#240b18]/70 backdrop-blur-md overflow-y-auto">
+    <div class="vn-glass rounded-3xl max-w-2xl w-full p-5 sm:p-6 relative my-auto shadow-2xl">
+      <button onclick="closeModal('detailModal')" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-white/90 text-[#7d284d] font-bold">✕</button>
+      <div id="detailContent" class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center"></div>
+    </div>
+  </div>
+
+  <div id="toastBox" class="fixed top-16 left-1/2 -translate-x-1/2 z-[110] flex flex-col items-center gap-2 pointer-events-none"></div>
+
+  <script>
+    /* =========================================================================
+     * 1. PUBLIC DEPLOYMENT ASSET CONFIG & INDEXEDDB ARTWORK STORE
+     * ========================================================================= */
+    const ASSET_CONFIG = {
+      baseUrl: "",
+      manifestUrl: "./cards-art-manifest.json",
+      mrSwimFiles: {
+        mr_meguru:  "01_因幡巡_Inaba_Meguru.jpg",
+        mr_mayuri:  "02_椎名真由理_Shiina_Mayuri.jpg",
+        mr_atri:    "03_亚托莉_ATRI.jpg",
+        mr_monika:  "04_莫妮卡_Monika.jpg",
+        mr_rika:    "05_古手梨花_Furude_Rika.jpg",
+        mr_artoria: "06_阿尔托莉雅_Artoria_Pendragon.jpg"
+      }
+    };
+
+    const ArtDB = (() => {
+      const DB_NAME = "SakuraGachaArtDB_v7", STORE = "art";
+      let dbP = null;
+      const blobUrls = {};
+      function open() {
+        if (!dbP) dbP = new Promise((res, rej) => {
+          const r = indexedDB.open(DB_NAME, 1);
+          r.onupgradeneeded = () => r.result.createObjectStore(STORE);
+          r.onsuccess = () => res(r.result);
+          r.onerror = () => rej(r.error);
+        });
+        return dbP;
+      }
+      return {
+        async set(key, blob) {
+          const db = await open();
+          return new Promise((res, rej) => {
+            const tx = db.transaction(STORE, "readwrite");
+            tx.objectStore(STORE).put(blob, key);
+            tx.oncomplete = () => {
+              if (blobUrls[key]) URL.revokeObjectURL(blobUrls[key]);
+              blobUrls[key] = URL.createObjectURL(blob);
+              res(blobUrls[key]);
+            };
+            tx.onerror = () => rej(tx.error);
+          });
+        },
+        async preloadAll() {
+          try {
+            const db = await open();
+            await new Promise(res => {
+              const tx = db.transaction(STORE, "readonly");
+              const req = tx.objectStore(STORE).openCursor();
+              req.onsuccess = e => {
+                const c = e.target.result;
+                if (c) { blobUrls[c.key] = URL.createObjectURL(c.value); c.continue(); }
+                else res();
+              };
+              req.onerror = () => res();
+            });
+          } catch {}
+        },
+        get(key) { return blobUrls[key] || null; }
+      };
+    })();
+
+    /* =========================================================================
+     * 2. MR THEMES & PURE WEB AUDIO SFX ENGINE (NO TTS / NO SPEECH SYNTHESIS)
+     * ========================================================================= */
+    const MR_THEMES = {
+      default: { id: "default", name: "樱落视觉小说", ownerId: null, desc: "经典明快樱花粉与珍珠磨砂胶囊", pillColor: "#ec4899" },
+      meguru:  { id: "meguru",  name: "星光汽水", ownerId: "mr_meguru",  desc: "柠檬黄 × 薄荷青 × 气泡星光", catchphrase: "Ciallo～(∠・ω< )⌒★", pillColor: "#06b6d4", motif: [659.25, 880, 1046.5, 1318.5] },
+      mayuri:  { id: "mayuri",  name: "星尘怀表", ownerId: "mr_mayuri",  desc: "天蓝奶油 × 复古黄铜怀表", catchphrase: "嘟嘟噜～♪", pillColor: "#0284c7", motif: [783.99, 659.25, 1046.5] },
+      atri:    { id: "atri",    name: "深海微光", ownerId: "mr_atri",    desc: "深海蔚蓝 × 仿生切角荧光HUD", catchphrase: "高性能ですから！", pillColor: "#0891b2", motif: [523.25, 783.99, 1174.66, 1567.98] },
+      monika:  { id: "monika",  name: "Just Monika", ownerId: "mr_monika", desc: "翡翠绿 × 文学部粉框 × CRT微光", catchphrase: "Just Monika.", pillColor: "#059669", motif: [523.25, 587.33, 659.25, 783.99] },
+      rika:    { id: "rika",    name: "命运碎片", ownerId: "mr_rika",    desc: "深藤紫 × 神社朱红绘马", catchphrase: "咪啪～☆", pillColor: "#9333ea", motif: [587.33, 880, 987.77] },
+      artoria: { id: "artoria", name: "誓约圣剑", ownerId: "mr_artoria", desc: "皇家宝蓝 × 鎏金骑士纹章", catchphrase: "问汝，汝可为吾之 Master 吗？", pillColor: "#ca8a04", motif: [440, 554.37, 659.25, 880] }
+    };
+
+    const SFX = (() => {
+      let ctx = null;
+      function getCtx() {
+        if (!state.sfxOn) return null;
+        if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) ctx = new AC(); }
+        if (ctx && ctx.state === "suspended") ctx.resume();
+        return ctx;
+      }
+      function tone(freq, dur, type = "sine", vol = 0.09, delay = 0) {
+        const c = getCtx(); if (!c) return;
+        const osc = c.createOscillator(), g = c.createGain();
+        osc.type = type; osc.frequency.setValueAtTime(freq, c.currentTime + delay);
+        g.gain.setValueAtTime(0.0001, c.currentTime + delay);
+        g.gain.exponentialRampToValueAtTime(vol, c.currentTime + delay + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + delay + dur);
+        osc.connect(g); g.connect(c.destination);
+        osc.start(c.currentTime + delay); osc.stop(c.currentTime + delay + dur + 0.04);
+      }
+      return {
+        click() { tone(740, 0.06, "sine", 0.065); },
+        flipNormal() { tone(520, 0.08, "triangle", 0.075); tone(780, 0.1, "sine", 0.065, 0.04); },
+        ssrBuildup() { [587.33, 739.99, 880, 1174.66].forEach((f, i) => tone(f, 0.24, "triangle", 0.085, i * 0.11)); },
+        ssrReveal() { [587.33, 880, 1174.66, 1479.98, 1760].forEach((f, i) => tone(f, 0.5, "sine", 0.1, i * 0.025)); },
+        drop() { tone(120, 0.42, "sine", 0.2); tone(1318.5, 0.22, "triangle", 0.07, 0.02); },
+        chime(notes = [1046.5, 1318.5, 1567.98, 2093]) { notes.forEach((f, i) => tone(f, 0.48, "sine", 0.085, i * 0.09)); },
+        grandReveal() { [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98, 2093].forEach((f, i) => tone(f, 0.72, "sine", 0.1, i * 0.03)); },
+        glitchBuzz() { [180, 920, 140, 1280].forEach((f, i) => tone(f, 0.065, "sawtooth", 0.055, i * 0.05)); },
+        tick() { tone(1600, 0.035, "square", 0.065); },
+        themeCue(themeId, ev = null) {
+          const t = MR_THEMES[themeId];
+          if (!t || themeId === "default") { this.click(); return; }
+          if (ev) spawnCatchphraseRipple(t.catchphrase, t.pillColor, ev);
+          this.chime(t.motif);
+        }
+      };
+    })();
+
+    function spawnCatchphraseRipple(text, color, ev) {
+      const el = document.createElement("div");
+      el.className = "catchphrase-pill";
+      el.textContent = text; el.style.background = color || "#ec4899";
+      const x = ev && ev.clientX ? ev.clientX : window.innerWidth / 2;
+      const y = ev && ev.clientY ? ev.clientY : window.innerHeight - 90;
+      el.style.left = Math.min(window.innerWidth - 95, Math.max(95, x)) + "px";
+      el.style.top = Math.max(70, y - 14) + "px";
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 1350);
+    }
+
+    /* =========================================================================
+     * 3. EXACT 2,000-CARD POOL GENERATOR (6 MR + 50 REAL UR + 144 SSR + 350 SR + 650 R + 800 N)
+     * ========================================================================= */
+    const MR_CARDS = [
+      { id: "mr_meguru",  name: "因幡巡", game: "魔女的夜宴", studio: "柚子社", year: 2015, rarity: "MR", themeId: "meguru",  traits: ["元气", "天然", "学园"], quote: "Ciallo～(∠・ω< )⌒★ 今天也要和我一起元气满满哦！", lv5Quote: "盛夏的海风和柠檬汽水都超甜……但最甜的，还是只属于我们两人的秘密约定，Ciallo～★", palette: ["#facc15", "#06b6d4"], relic: ["星光发卡与柠檬汽水", "清爽气泡在星夜里噼啪作响，元气满满的暗号向你飞来！", "#facc15"] },
+      { id: "mr_mayuri",  name: "椎名真由理", game: "命运石之门", studio: "5pb./MAGES.", year: 2009, rarity: "MR", themeId: "mayuri", traits: ["青梅竹马", "天然", "治愈"], quote: "嘟嘟噜～♪ 真由氏的怀表，今天也走得很准哦！", lv5Quote: "只要有你在身边，哪怕时间永远停在这个盛夏海滩，真由氏也会一直笑着说嘟嘟噜～♪", palette: ["#38bdf8", "#fde68a"], relic: ["停摆的复古怀表", "指针骤然静止的瞬间，温柔的星光将她拥入怀中。", "#38bdf8"] },
+      { id: "mr_atri",    name: "亚托莉", game: "ATRI -My Dear Moments-", studio: "Frontwing", year: 2020, rarity: "MR", themeId: "atri", traits: ["元气", "白毛", "治愈"], quote: "因为我是高性能的嘛！（高性能ですから！）", lv5Quote: "报告夏生先生！泳装模式已启动，心跳频率突破极限——因为我是最喜欢你的高性能萝卜子嘛！", palette: ["#06b6d4", "#facc15"], relic: ["深海蔚蓝记忆芯片", "沉睡于海底的奇迹，只为将“心”的证明镌刻在夏日的波光中。", "#22d3ee"] },
+      { id: "mr_monika",  name: "莫妮卡", game: "心跳文学部", studio: "Team Salvato", year: 2017, rarity: "MR", themeId: "monika", traits: ["学园", "奇幻", "Meta"], quote: "Just Monika.（唯有莫妮卡。）", lv5Quote: "我悄悄改写了夏日海滩的代码，把夕阳和海浪都留给了我们。这一次，真的 Just Monika 哦。", palette: ["#10b981", "#f472b6"], relic: ["纯白蝴蝶结 & monika.chr", "跨越第四面墙的翡翠视线——此刻，屏幕里只剩下你与她。", "#10b981"] },
+      { id: "mr_rika",    name: "古手梨花", game: "寒蝉鸣泣之时", studio: "07th Expansion", year: 2002, rarity: "MR", themeId: "rika", traits: ["巫女", "奇幻", "黑长直"], quote: "咪啪～☆（にぱー☆）只要不放弃，就一定能迎来奇迹的六月。", lv5Quote: "跨越百年终于抵达的盛夏海边……今天不用当巫女，只想在你身边撒娇说一声咪啪～☆", palette: ["#9333ea", "#e11d48"], relic: ["发光命运碎片 · カケラ", "跨越百年轮回的幽蓝结晶，在夏夜铃音中绽放奇迹的黎明。", "#a855f7"] },
+      { id: "mr_artoria", name: "阿尔托莉雅·潘德拉贡", game: "Fate/stay night", studio: "TYPE-MOON", year: 2004, rarity: "MR", themeId: "artoria", traits: ["奇幻", "魔术", "傲娇"], quote: "问汝，汝可为吾之 Master 吗？（試問、貴方が私のマスターか）", lv5Quote: "即便卸下战甲换上盛夏泳装，吾之剑与心依然只为你而挥舞——走吧，Master，去吃刨冰！", palette: ["#1d4ed8", "#facc15"], relic: ["誓约胜利之剑 · Excalibur", "星之圣剑破开月夜，向着遥远的理想乡倾泻誓约之光。", "#facc15"] }
+    ];
+
+    const UR_50_SEEDS = [
+      ["远坂凛","Fate/stay night","TYPE-MOON",2004,["傲娇","魔术","黑长直"],"赤红魔术宝石","真是拿你没办法……既然契约成立了，就乖乖听我指挥吧！","#e11d48"],
+      ["古河渚","CLANNAD","Key",2004,["天然","学园","治愈"],"团子大家族","你喜欢这所学校吗？我非常非常喜欢。","#fb923c"],
+      ["立华奏","Angel Beats!","Key",2010,["白毛","学园","奇幻"],"纯白光翼羽片","谢谢你给了我生命，让我终于能说出这句谢谢。","#93c5fd"],
+      ["丛雨","千恋*万花","柚子社",2016,["傲娇","巫女","奇幻"],"神刀·丛雨丸","吾辈才不是小孩子！不过主人摸头的话倒也不是不行。","#34d399"],
+      ["绫地宁宁","魔女的夜宴","柚子社",2015,["黑长直","学园","魔术"],"心之碎片玻璃瓶","请你立刻把刚才看到的全部忘掉！","#c084fc"],
+      ["水上由岐","美好的每一天","枕社",2010,["奇幻","学园","治愈"],"天空纸飞机","幸福地活下去吧——这就是向着天空许下的约定。","#38bdf8"],
+      ["冬马和纱","白色相簿2","Leaf",2010,["黑长直","傲娇","学园"],"雪夜钢琴键","为什么你会这么熟练啊！","#3b82f6"],
+      ["牧濑红莉栖","命运石之门","5pb./MAGES.",2009,["傲娇","学园","天才"],"世界线变动率探测仪","才不是助手！不过如果是你的话，跨越世界线我也会找到你。","#dc2626"],
+      ["苍崎青子","魔法使之夜","TYPE-MOON",2012,["魔术","奇幻","元气"],"第五魔法·苍蓝星环","魔法使之夜才刚刚开始，睁大眼睛看好了！","#2563eb"],
+      ["爱尔奎特","月姬","TYPE-MOON",2000,["元气","奇幻","天然"],"绯红满月之印","好久不见啦，今天也要陪我一起玩哦！","#facc15"],
+      ["间桐樱","Fate/stay night","TYPE-MOON",2004,["黑长直","学园","魔术"],"樱色发带","学长，春天来了……我们一起去看樱花吧。","#9333ea"],
+      ["伊莉雅","Fate/stay night","TYPE-MOON",2004,["白毛","魔术","奇幻"],"银白圣杯徽记","因为我是姐姐呀，当然要保护弟弟才行！","#ec4899"],
+      ["鸣濑白羽","Summer Pockets","Key",2018,["白毛","青梅竹马","奇幻"],"盛夏纸风车","这个夏天的记忆，绝对不会忘记。","#38bdf8"],
+      ["神尾观铃","AIR","Key",2000,["天然","治愈","奇幻"],"晴空纸恐龙","嘎哦……我已经很努力了。","#fde047"],
+      ["藤林杏","CLANNAD","Key",2004,["傲娇","学园","元气"],"精装厚字典","字典飞过去之前，快点察觉我的心意啊！","#a855f7"],
+      ["坂上智代","CLANNAD","Key",2004,["白毛","学园","傲娇"],"樱花坡道校徽","那条樱花坡道，我会一直为你守下去。","#f472b6"],
+      ["月宫亚由","Kanon","Key",1999,["元气","天然","青梅竹马"],"翅膀双肩包","呜咕……鲷鱼烧绝对不能让出去！","#fb923c"],
+      ["枣铃","Little Busters!","Key",2007,["傲娇","青梅竹马","学园"],"棒球与小猫铃铛","只要大家在一起，就没有什么好怕的。","#f97316"],
+      ["神户小鸟","Rewrite","Key",2011,["青梅竹马","元气","奇幻"],"森林缎带","欢迎来到只属于我们的秘密基地！","#22c55e"],
+      ["在原七海","RIDDLE JOKER","柚子社",2018,["学园","治愈","天然"],"星光发饰","哥哥真是的，没有我照顾的话到底该怎么办呀？","#fb7185"],
+      ["朝武芳乃","千恋*万花","柚子社",2016,["黑长直","巫女","傲娇"],"穗织神社绘马","作为巫女必须保持端庄……但只有今天想向你撒娇。","#f43f5e"],
+      ["三司绫濑","RIDDLE JOKER","柚子社",2018,["傲娇","黑长直","学园"],"神秘星辰怀表","这是最高机密，绝对不许说出去！","#6366f1"],
+      ["明月栞那","星光咖啡馆与死神之蝶","柚子社",2019,["白毛","奇幻","治愈"],"星光咖啡杯","今天也请在本店度过一段悠闲时光吧。","#a78bfa"],
+      ["四季夏目","星光咖啡馆与死神之蝶","柚子社",2019,["黑长直","傲娇","学园"],"紫罗兰书签","才不是特意为你泡的红茶呢。","#8b5cf6"],
+      ["有地将臣/常陆茉子","千恋*万花","柚子社",2016,["元气","学园","巫女"],"忍者苦无挂饰","身为忍者竟然会怕黑……请务必替我保密！","#10b981"],
+      ["御樱禀","樱之诗","枕社",2015,["黑长直","青梅竹马","学园"],"樱花油画笔","在樱花飞舞的坡道上，我们一定会再次相遇。","#f472b6"],
+      ["夏目蓝","樱之诗","枕社",2015,["治愈","学园","天然"],"画室调色盘","哪怕是平凡的日常，只要有你在就是最美的画作。","#60a5fa"],
+      ["小木曾雪菜","白色相簿2","Leaf",2010,["学园","青梅竹马","治愈"],"冬日麦克风","又到了白色相簿的季节……","#fda4af"],
+      ["森川由绮","白色相簿","Leaf",1998,["学园","治愈","天然"],"白雪唱片","请你一直听着我的歌声。","#e2e8f0"],
+      ["久远","传颂之物 虚伪的假面","Leaf",2015,["奇幻","元气","治愈"],"翡翠旅者发饰","既然相遇了，就一起踏上旅途吧！","#14b8a6"],
+      ["尤斯蒂娅","秽翼的尤斯蒂娅","八月社",2011,["奇幻","治愈","白毛"],"羽翼吊坠","即便身处牢狱般的底层，我也想守护你的笑容。","#fbbf24"],
+      ["千堂瑛里华","命运脉动","八月社",2008,["傲娇","奇幻","学园"],"红月蔷薇徽章","既然加入了学生会，就做好被我使唤的觉悟吧。","#f43f5e"],
+      ["白崎鸫","大图书馆的牧羊人","八月社",2013,["元气","学园","治愈"],"牧羊人书签","图书部的大家今天也要一起加油哦！","#fb923c"],
+      ["菲娜","夜明前的琉璃色","八月社",2005,["奇幻","天然","治愈"],"琉璃月光冠","愿月光照耀你前行的道路。","#38bdf8"],
+      ["沙耶","沙耶之歌","Nitro+",2003,["奇幻","黑长直","治愈"],"翡翠光之花","在这片丑陋的世界里，只有你是我唯一的光。","#10b981"],
+      ["三世村正","装甲恶鬼村正","Nitro+",2009,["奇幻","黑长直","傲娇"],"蜘蛛纹刀镡","这并非英雄的故事，而是誓约的见证。","#ef4444"],
+      ["伊格尼斯","尘骸魔京","Nitro+",2005,["白毛","奇幻","傲娇"],"苍银冰晶","以风与剑之名，回应你的呼唤。","#60a5fa"],
+      ["阿万音铃羽","命运石之门","5pb./MAGES.",2009,["元气","学园","奇幻"],"FG204 徽章","打工战士，随时准备出发！","#22c55e"],
+      ["岸本绫濑","CHAOS;HEAD","5pb./MAGES.",2008,["奇幻","黑长直","学园"],"迪索德之剑","你找到属于自己的“剑”了吗？","#6366f1"],
+      ["榊由美子","灰色的果实","Frontwing",2011,["黑长直","傲娇","学园"],"银色美工刀书签","别随便靠近我……不过如果是你的话，倒也不讨厌。","#475569"],
+      ["松岛满","灰色的果实","Frontwing",2011,["傲娇","元气","学园"],"柠檬糖罐","本小姐可是教科书级别的傲娇双马尾！","#facc15"],
+      ["周防天音","灰色的果实","Frontwing",2011,["元气","学园","治愈"],"红色围裙丝带","大姐姐会好好照顾你的哦！","#f43f5e"],
+      ["龙宫礼奈","寒蝉鸣泣之时","07th Expansion",2002,["天然","青梅竹马","学园"],"柴刀挂饰(误)","好可爱～真想带回家呀！","#fb923c"],
+      ["贝阿朵莉切","海猫鸣泣之时","07th Expansion",2007,["奇幻","魔术","傲娇"],"黄金蝴蝶","没有爱，就看不见真相哦！","#eab308"],
+      ["纱世里","心跳文学部","Team Salvato",2017,["青梅竹马","元气","天然"],"珊瑚红蝴蝶结","今天也要一起去文学部吃纸杯蛋糕呀！","#fb7185"],
+      ["优里","心跳文学部","Team Salvato",2017,["黑长直","学园","治愈"],"紫罗兰钢笔","能和你分享同一本书，真是太好了。","#7e22ce"],
+      ["夏树","心跳文学部","Team Salvato",2017,["傲娇","学园","元气"],"猫咪纸杯蛋糕","我、我才不是特意为你烤的呢！","#f472b6"],
+      ["宫村宫子","ef - a fairy tale of the two.","minori",2006,["元气","学园","治愈"],"银色钥匙","我才不想被任何人忘记……所以请你记住我！","#818cf8"],
+      ["新藤千寻","ef - a fairy tale of the two.","minori",2006,["奇幻","学园","治愈"],"十三小时日记本","就算明天会忘记，今天也要把你写进故事里。","#38bdf8"],
+      ["远野美凪","AIR","Key",2000,["黑长直","天然","治愈"],"米饭券与星星","在屋顶上看星空的时候，心里最平静了。","#6366f1"]
+    ];
+
+    function buildExact2000Pool() {
+      const pool = [];
+      MR_CARDS.forEach(m => pool.push({ ...m, stats: [100, 99, 98, 100, 100, 100] }));
+      UR_50_SEEDS.forEach((u, i) => {
+        pool.push({
+          id: `ur_${String(i + 1).padStart(2, "0")}`,
+          name: u[0], game: u[1], studio: u[2], year: u[3], rarity: "UR",
+          traits: u[4], relic: [u[5], `属于「${u[0]}」的专属信物，承载着《${u[1]}》的永恒记忆。`, u[7]],
+          quote: u[6], palette: [u[7], "#c084fc"], stats: [95, 96, 94, 95, 98, 97]
+        });
+      });
+
+      const studios = ["柚子社", "Key", "TYPE-MOON", "枕社", "八月社", "Nitro+", "Leaf", "5pb./MAGES.", "Frontwing", "07th Expansion", "Team Salvato", "minori"];
+      const traitsAll = ["傲娇", "白毛", "黑长直", "元气", "天然", "巫女", "奇幻", "魔术", "学园", "青梅竹马", "治愈"];
+      const surnames = ["樱井","月见","星野","朝仓","白石","神崎","雪村","藤原","水无月","九条","天宫","绫濑","七濑","宫本","高坂","椎名","早乙女","花泽","雨宫","桐谷","千叶","结城","冬木","春日","秋山","夏目","风间","冰室","雾岛","蓝原"];
+      const givenNames = ["凛","羽","汐","音","雪","梦","璃","樱","奈","织","葵","铃","诗","遥","咲","穗","澄","月","星","光","莲","露","枫","杏","桃","雫","舞","悠","晴","真白","千夏","美咲","琴音","静香","琉璃","雏菊"];
+      const works = ["樱花物语","星夜奏鸣曲","白雪恋歌","仲夏夜之梦","月光幻想曲","绯红协奏曲","晴空彼端","时之回廊","微风学园","翡翠誓约","幻梦诗篇","晨曦纪念日"];
+      const palettes = [["#f472b6","#c084fc"],["#38bdf8","#818cf8"],["#fb923c","#f472b6"],["#34d399","#38bdf8"],["#facc15","#fb7185"],["#a855f7","#ec4899"]];
+      const quotes = [
+        "能在这里与你相遇，一定是樱花指引的缘分呢。",
+        "今天的风好温柔，要一起去天台看看云吗？",
+        "才、才不是在等你呢，只是顺路而已！",
+        "如果时间能停留在这一刻，该有多好呀。",
+        "请多指教！接下来的每一章故事，都要一起写下去哦。"
+      ];
+
+      const tiers = [
+        { rarity: "SSR", count: 144, baseStat: 88 },
+        { rarity: "SR",  count: 350, baseStat: 80 },
+        { rarity: "R",   count: 650, baseStat: 72 },
+        { rarity: "N",   count: 800, baseStat: 64 }
+      ];
+
+      let seq = 1;
+      for (const tier of tiers) {
+        for (let i = 0; i < tier.count; i++) {
+          const sn = surnames[(seq * 7 + i * 3) % surnames.length];
+          const gn = givenNames[(seq * 11 + i * 5) % givenNames.length];
+          const st = studios[(seq + i) % studios.length];
+          const yr = 1995 + ((seq * 13 + i) % 31); // 1995 ~ 2025
+          const t1 = traitsAll[(seq + i * 2) % traitsAll.length];
+          const t2 = traitsAll[(seq * 3 + i + 4) % traitsAll.length];
+          const pal = palettes[(seq + i) % palettes.length];
+          pool.push({
+            id: `${tier.rarity.toLowerCase()}_${String(i + 1).padStart(3, "0")}`,
+            name: `${sn}${gn}`,
+            game: `《${works[(seq + i * 3) % works.length]}》`,
+            studio: st, year: yr, rarity: tier.rarity,
+            traits: t1 === t2 ? [t1] : [t1, t2],
+            quote: quotes[(seq + i) % quotes.length],
+            palette: pal,
+            stats: [tier.baseStat + (i % 9), tier.baseStat + ((i + 3) % 9), tier.baseStat + ((i + 5) % 9), tier.baseStat + ((i + 2) % 9), tier.baseStat + ((i + 7) % 9), tier.baseStat + ((i + 4) % 9)]
+          });
+          seq++;
+        }
+      }
+      return pool; // Exact 6 + 50 + 144 + 350 + 650 + 800 = 2000
+    }
+
+    const cardPool = buildExact2000Pool();
+    const cardMap = new Map(cardPool.map(c => [c.id, c]));
+
+    const RARITY_CONFIG = {
+      N:   { label: "N",   starlight: 5,   price: 30,   frameClass: "n-frame",    badgeBg: "bg-slate-500 text-white" },
+      R:   { label: "R",   starlight: 15,  price: 80,   frameClass: "r-frame",    badgeBg: "bg-sky-500 text-white" },
+      SR:  { label: "SR",  starlight: 40,  price: 200,  frameClass: "sr-frame",   badgeBg: "bg-purple-600 text-white" },
+      SSR: { label: "SSR", starlight: 120, price: 480,  frameClass: "ssr-frame",  badgeBg: "bg-gradient-to-r from-amber-500 to-yellow-500 text-white" },
+      UR:  { label: "UR",  starlight: 300, price: 980,  frameClass: "holo-frame", badgeBg: "bg-gradient-to-r from-pink-500 via-purple-500 to-sky-500 text-white" },
+      MR:  { label: "MR",  starlight: 600, price: 1880, frameClass: "mr-frame",   badgeBg: "bg-gradient-to-r from-amber-400 via-pink-500 to-cyan-400 text-white" }
+    };
+
+    /* =========================================================================
+     * 4. UPGRADE 2: 56 DISTINCT TROPHY TYPES × 4 STAGES (224 MILESTONES)
+     * ========================================================================= */
+    const TROPHY_CATEGORIES = [
+      { id: "all", name: "全部 (56)" },
+      { id: "gacha", name: "抽卡里程碑 (8)" },
+      { id: "codex", name: "图鉴收集 (8)" },
+      { id: "studio", name: "名社羁绊 (10)" },
+      { id: "era", name: "年代巡礼 (6)" },
+      { id: "bond", name: "好感与誓约 (8)" },
+      { id: "trait", name: "萌属性特色 (6)" },
+      { id: "market", name: "市场与星辰 (5)" },
+      { id: "glory", name: "主题与彩蛋 (5)" }
+    ];
+
+    const STAGE_META = [
+      { name: "青铜", icon: "🥉", cls: "bg-amber-100 text-amber-800 border-amber-300", pts: 10 },
+      { name: "白银", icon: "🥈", cls: "bg-slate-100 text-slate-700 border-slate-300", pts: 25 },
+      { name: "黄金", icon: "🥇", cls: "bg-yellow-100 text-yellow-800 border-yellow-400", pts: 50 },
+      { name: "星钻", icon: "💎", cls: "bg-gradient-to-r from-cyan-100 to-pink-100 text-fuchsia-800 border-pink-300", pts: 100 }
+    ];
+
+    function makeTrophy(id, cat, title, desc, targets, rewards, fn) {
+      return { id, cat, title, desc, targets, rewards, getVal: fn };
+    }
+
+    const cntOwned = (pred) => { let n = 0; for (const c of cardPool) if ((state.owned[c.id] || 0) > 0 && (!pred || pred(c))) n++; return n; };
+    const cntTotalCopies = () => Object.values(state.owned).reduce((a, b) => a + b, 0);
+    const cntAffLv = (minLv) => { let n = 0; for (const c of cardPool) if (getAffectionInfo(c, state.owned[c.id] || 0).lv >= minLv) n++; return n; };
+
+    const TROPHIES_56 = [
+      // 1. 抽卡里程碑 (8)
+      makeTrophy("g1","gacha","初心启程","累计进行盲盒抽卡总次数",[10,50,150,500],[[80,2],[180,4],[360,8],[800,15]],()=>state.totalPulls),
+      makeTrophy("g2","gacha","十连狂潮","累计进行十连抽的次数",[1,5,15,50],[[100,2],[220,5],[450,10],[900,18]],()=>state.stats.tenPulls),
+      makeTrophy("g3","gacha","单抽奇迹","累计进行单抽祈愿的次数",[5,20,60,150],[[60,2],[150,4],[320,7],[680,12]],()=>state.stats.singlePulls),
+      makeTrophy("g4","gacha","开包达人","累计消耗开启的卡包总数",[20,80,250,800],[[80,2],[200,5],[420,9],[880,16]],()=>state.totalPulls),
+      makeTrophy("g5","gacha","连抽狂热","单日内最高抽卡次数",[10,30,60,120],[[90,2],[200,4],[400,8],[800,15]],()=>state.stats.maxDailyPulls),
+      makeTrophy("g6","gacha","星海保底","累计触发 100 抽 MR 保底或达到百抽里程碑",[1,2,3,5],[[300,5],[500,8],[800,12],[1200,20]],()=>Math.floor(state.totalPulls/100)),
+      makeTrophy("g7","gacha","命运轮回","累计获得重复卡片张数",[5,25,100,350],[[70,2],[160,4],[340,7],[720,14]],()=>state.stats.dupCards),
+      makeTrophy("g8","gacha","全勤收藏家","累计领取每日樱花赠礼次数",[1,3,10,30],[[80,2],[180,4],[380,8],[760,15]],()=>state.stats.giftsClaimed),
+
+      // 2. 图鉴收集 (8)
+      makeTrophy("c1","codex","图鉴开拓者","收集不重复角色总数",[20,100,350,1000],[[100,3],[260,6],[600,12],[1500,25]],()=>cntOwned()),
+      makeTrophy("c2","codex","N卡全谱","收集不重复 N 品阶角色",[10,50,180,500],[[60,2],[150,4],[320,7],[700,14]],()=>cntOwned(c=>c.rarity==="N")),
+      makeTrophy("c3","codex","R卡精英","收集不重复 R 品阶角色",[10,45,150,400],[[80,2],[180,4],[380,8],[820,15]],()=>cntOwned(c=>c.rarity==="R")),
+      makeTrophy("c4","codex","SR星耀","收集不重复 SR 品阶角色",[5,25,90,220],[[100,3],[240,5],[500,10],[1000,18]],()=>cntOwned(c=>c.rarity==="SR")),
+      makeTrophy("c5","codex","SSR鎏金","收集不重复 SSR 品阶角色",[2,10,35,90],[[150,3],[340,6],[700,12],[1400,22]],()=>cntOwned(c=>c.rarity==="SSR")),
+      makeTrophy("c6","codex","UR殿堂","收集不重复 UR 经典女主",[1,5,15,35],[[220,4],[480,8],[960,15],[2000,30]],()=>cntOwned(c=>c.rarity==="UR")),
+      makeTrophy("c7","codex","MR神域","收集不重复 MR 华彩女主",[1,2,4,6],[[350,6],[650,10],[1200,18],[2500,40]],()=>cntOwned(c=>c.rarity==="MR")),
+      makeTrophy("c8","codex","百花齐放","累计拥有卡片总张数（含重复）",[30,120,400,1200],[[90,2],[220,5],[480,10],[1000,20]],()=>cntTotalCopies()),
+
+      // 3. 名社羁绊 (10)
+      makeTrophy("s1","studio","柚子社废萌守护者","收集「柚子社」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="柚子社")),
+      makeTrophy("s2","studio","键子眼泪收割机","收集「Key」社角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="Key")),
+      makeTrophy("s3","studio","型月魔术师","收集「TYPE-MOON」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="TYPE-MOON")),
+      makeTrophy("s4","studio","枕社樱花诗篇","收集「枕社」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="枕社")),
+      makeTrophy("s5","studio","八月社童话收集","收集「八月社」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="八月社")),
+      makeTrophy("s6","studio","Nitro+深渊漫步","收集「Nitro+」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="Nitro+")),
+      makeTrophy("s7","studio","白色相簿季节","收集「Leaf」社角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="Leaf")),
+      makeTrophy("s8","studio","世界线观测者","收集「5pb./MAGES.」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="5pb./MAGES.")),
+      makeTrophy("s9","studio","纯爱绘卷收藏","收集「Frontwing」角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>c.studio==="Frontwing")),
+      makeTrophy("s10","studio","独立与经典名作巡礼","收集 Team Salvato / 07th / minori 角色",[3,12,35,80],[[100,2],[220,5],[450,9],[900,16]],()=>cntOwned(c=>["Team Salvato","07th Expansion","minori"].includes(c.studio))),
+
+      // 4. 年代巡礼 (6)
+      makeTrophy("e1","era","90年代黄金复古","收集 1990–1999 年代角色",[3,15,45,100],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>c.year>=1990&&c.year<=1999)),
+      makeTrophy("e2","era","00年代神作巡礼","收集 2000–2009 年代角色",[5,25,80,200],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>c.year>=2000&&c.year<=2009)),
+      makeTrophy("e3","era","10年代百花齐放","收集 2010–2019 年代角色",[5,25,80,200],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>c.year>=2010&&c.year<=2019)),
+      makeTrophy("e4","era","20年代新星物语","收集 2020–2026 年代角色",[5,20,60,150],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>c.year>=2020)),
+      makeTrophy("e5","era","跨越世纪的邂逅","同时拥有四个不同年代的角色数",[1,2,3,4],[[80,2],[160,4],[320,7],[680,14]],()=>[1990,2000,2010,2020].filter(d=>cntOwned(c=>c.year>=d&&c.year<d+10)>0).length),
+      makeTrophy("e6","era","经典永恒","收集 2010 年以前的高稀有度 (SSR+) 角色",[1,5,15,35],[[120,3],[280,6],[580,11],[1200,20]],()=>cntOwned(c=>c.year<2010&&["SSR","UR","MR"].includes(c.rarity))),
+
+      // 5. 好感与誓约 (8)
+      makeTrophy("b1","bond","初次心动","任意角色达到 Lv.2 心动",[1,5,20,60],[[70,2],[160,4],[340,7],[720,14]],()=>cntAffLv(2)),
+      makeTrophy("b2","bond","炫彩流光","任意角色达到 Lv.3 羁绊",[1,3,12,40],[[100,3],[240,5],[500,10],[1000,18]],()=>cntAffLv(3)),
+      makeTrophy("b3","bond","永恒誓约","任意角色达到 Lv.4 💍 婚戒",[1,3,10,30],[[150,4],[360,7],[760,14],[1500,25]],()=>cntAffLv(4)),
+      makeTrophy("b4","bond","极境挚爱","解锁 MR 自动 Lv.5 极境挚爱",[1,2,4,6],[[250,5],[500,8],[950,15],[1800,30]],()=>cntAffLv(5)),
+      makeTrophy("b5","bond","后宫初成","拥有多位 Lv.3+ 羁绊角色",[2,8,25,70],[[110,3],[250,5],[520,10],[1100,20]],()=>cntAffLv(3)),
+      makeTrophy("b6","bond","誓约礼堂","拥有多位 Lv.4+ 誓约角色",[2,6,18,50],[[180,4],[400,8],[820,15],[1650,28]],()=>cntAffLv(4)),
+      makeTrophy("b7","bond","看板互动","在典藏画框与看板娘互动次数",[3,15,50,150],[[60,2],[140,3],[300,6],[640,12]],()=>state.stats.mascotClicks),
+      makeTrophy("b8","bond","夏日泳装鉴赏","切换或观赏 MR 泳装立绘次数",[1,5,15,40],[[80,2],[180,4],[360,7],[740,14]],()=>state.stats.swimToggles),
+
+      // 6. 萌属性与特色 (6)
+      makeTrophy("m1","trait","傲娇征服者","收集带「傲娇」标签角色",[3,15,50,120],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).includes("傲娇"))),
+      makeTrophy("m2","trait","白毛控天堂","收集带「白毛」标签角色",[3,15,50,120],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).includes("白毛"))),
+      makeTrophy("m3","trait","黑长直美学","收集带「黑长直」标签角色",[3,15,50,120],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).includes("黑长直"))),
+      makeTrophy("m4","trait","天然元气派","收集带「元气/天然」标签角色",[5,20,65,160],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).some(t=>t==="元气"||t==="天然"))),
+      makeTrophy("m5","trait","巫女与幻想","收集带「巫女/奇幻/魔术」标签角色",[5,20,65,160],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).some(t=>["巫女","奇幻","魔术"].includes(t)))),
+      makeTrophy("m6","trait","青梅与学园","收集带「学园/青梅竹马」标签角色",[5,20,65,160],[[90,2],[200,4],[420,8],[860,15]],()=>cntOwned(c=>(c.traits||[]).some(t=>t==="学园"||t==="青梅竹马"))),
+
+      // 7. 市场与星辰 (5)
+      makeTrophy("k1","market","星辰大亨","累计获得星辰总数",[200,1000,4000,12000],[[80,2],[200,4],[440,8],[920,16]],()=>state.stats.starsEarned),
+      makeTrophy("k2","market","市场淘金客","在星辰市场购买角色次数",[1,5,15,40],[[90,2],[210,5],[450,9],[920,16]],()=>state.stats.marketBuys),
+      makeTrophy("k3","market","刷新达人","手动刷新星辰市场次数",[1,5,15,40],[[70,2],[160,4],[340,7],[700,13]],()=>state.stats.marketRefreshes),
+      makeTrophy("k4","market","星辰挥霍家","累计消耗星辰总数",[100,600,2500,8000],[[80,2],[190,4],[420,8],[880,16]],()=>state.stats.starsSpent),
+      makeTrophy("k5","market","精明鉴宝师","在市场购入 SSR/UR/MR 角色次数",[1,3,8,20],[[150,3],[340,6],[700,12],[1400,22]],()=>state.stats.marketHighBuys),
+
+      // 8. 主题与彩蛋荣耀 (5)
+      makeTrophy("x1","glory","主题收藏家","切换或试用 MR 全局主题次数",[1,5,15,40],[[80,2],[180,4],[360,7],[740,14]],()=>state.stats.themeSwitches),
+      makeTrophy("x2","glory","欧皇降临","单次十连抽出 2 张及以上 SSR+",[1,3,8,20],[[140,3],[320,6],[660,12],[1350,22]],()=>state.stats.luckyTens),
+      makeTrophy("x3","glory","双黄蛋奇迹","单次十连抽出 UR 或 MR 次数",[1,3,8,20],[[180,4],[400,7],[820,14],[1650,26]],()=>state.stats.urMrTens),
+      makeTrophy("x4","glory","画廊策展人","在立绘工坊导入图片或导出名录次数",[1,3,6,12],[[90,2],[200,4],[420,8],[850,15]],()=>state.stats.galleryActions),
+      makeTrophy("x5","glory","剧场鉴赏家","观赏 UR/MR 专属黑屏登场演出次数",[1,5,15,40],[[90,2],[200,4],[420,8],[860,15]],()=>state.stats.theatersWatched)
+    ];
+
+    /* =========================================================================
+     * 5. STATE MANAGEMENT & PERSISTENCE
+     * ========================================================================= */
+    const STORAGE_KEY = "sakura_gal_gacha_v7_collector";
+    const PACK_RECHARGE_MS = 2 * 60 * 1000;
+    const MARKET_REFRESH_MS = 5 * 60 * 1000;
+
+    let state = loadState();
+    let currentTab = "altar", codexPage = 1, activeRarityFilter = "";
+    let activeTrophyCat = "all", activeTrophyStatus = "all";
+    let currentPullBatch = [], lastDrawCount = 1, isPreviewStage = false;
+    let demoIdx = { UR: 0, MR: 0 }, activeTheaterCancel = null;
+    let externalArtManifest = {};
+
+    function getTodayStr() { const d = new Date(); return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; }
+
+    function getDefaultState() {
+      return {
+        packs: 50, lastPackTime: Date.now(), starlight: 100,
+        owned: {}, pinnedId: "mr_meguru", outfitPref: {},
+        activeTheme: "default", sfxOn: true,
+        totalPulls: 0, dailyPullDate: getTodayStr(), dailyPullCount: 0,
+        dailyGifts: { date: getTodayStr(), claimed: 0 },
+        market: { items: [], nextRefresh: 0 },
+        trophyClaimedStage: {}, // { [trophyId]: 0..4 }
+        cdnBase: "",
+        customArtUrls: {}, // { [cardId]: { std, swim } }
+        stats: {
+          tenPulls: 0, singlePulls: 0, maxDailyPulls: 0, dupCards: 0, giftsClaimed: 0,
+          mascotClicks: 0, swimToggles: 0, starsEarned: 100, starsSpent: 0,
+          marketBuys: 0, marketRefreshes: 0, marketHighBuys: 0,
+          themeSwitches: 0, luckyTens: 0, urMrTens: 0, galleryActions: 0, theatersWatched: 0
+        }
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        const def = getDefaultState();
+        return { ...def, ...parsed, stats: { ...def.stats, ...(parsed.stats || {}) } };
+      } catch { return getDefaultState(); }
+    }
+
+    function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+
+    function getAffectionInfo(card, count) {
+      if (!count || count <= 0) return { lv: 0, title: "未相遇" };
+      if (card && card.rarity === "MR") return { lv: 5, title: "Lv.5 💎 极境挚爱" };
+      if (count === 1) return { lv: 1, title: "Lv.1 初遇" };
+      if (count === 2) return { lv: 2, title: "Lv.2 心动" };
+      if (count === 3) return { lv: 3, title: "Lv.3 羁绊" };
+      return { lv: 4, title: "Lv.4 💍 TE誓约" };
+    }
+
+    /* =========================================================================
+     * 6. ARTWORK RESOLUTION (IndexedDB > Custom URL > Manifest > Local MR > SVG)
+     * ========================================================================= */
+    function resolveCardImgSrc(card, mode = "standard") {
+      const slot = mode === "swimsuit" ? "swim" : "std";
+      const dbUrl = ArtDB.get(`art_${card.id}_${slot}`);
+      if (dbUrl) return dbUrl;
+
+      const custom = state.customArtUrls[card.id];
+      if (custom) {
+        if (typeof custom === "string" && slot === "std") return custom;
+        if (typeof custom === "object" && custom[slot]) return custom[slot];
+      }
+      const man = externalArtManifest[card.id];
+      if (man) {
+        const u = typeof man === "string" ? (slot === "std" ? man : null) : man[slot];
+        if (u) return u.startsWith("http") ? u : (state.cdnBase || ASSET_CONFIG.baseUrl) + u;
+      }
+      if (card.rarity === "MR" && slot === "swim" && ASSET_CONFIG.mrSwimFiles[card.id]) {
+        return `./assets/mr/${ASSET_CONFIG.mrSwimFiles[card.id]}`;
+      }
+      return null;
+    }
+
+    function fallbackArtSVG(card, mode = "standard") {
+      const p1 = (card.palette && card.palette[0]) || "#f472b6";
+      const p2 = (card.palette && card.palette[1]) || "#c084fc";
+      const uid = "g_" + card.id + "_" + Math.floor(Math.random() * 99999);
+      const isSwim = mode === "swimsuit";
+      return `<svg viewBox="0 0 240 320" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="${uid}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${isSwim ? "#38bdf8" : p1}"/><stop offset="100%" stop-color="${isSwim ? "#fde047" : p2}"/></linearGradient></defs>
+        <rect width="240" height="320" fill="url(#${uid})"/>
+        <circle cx="120" cy="126" r="56" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.78)" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <text x="120" y="132" text-anchor="middle" dominant-baseline="central" font-size="54" font-family="'Noto Serif SC',serif" font-weight="700" fill="#ffffff">${card.name.slice(0, 1)}</text>
+        <rect x="44" y="216" width="152" height="24" rx="12" fill="rgba(0,0,0,0.28)"/>
+        <text x="120" y="232" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="700">${isSwim ? "🏖️ 盛夏泳装 · " : ""}${card.studio}</text>
+      </svg>`;
+    }
+
+    window.handleArtImgError = function (imgEl, cardId, mode) {
+      const card = cardMap.get(cardId);
+      if (card && card.rarity === "MR" && mode === "swimsuit" && !imgEl.dataset.triedRoot) {
+        imgEl.dataset.triedRoot = "1";
+        imgEl.src = `./${ASSET_CONFIG.mrSwimFiles[cardId]}`;
+        return;
+      }
+      if (card) imgEl.parentElement.innerHTML = fallbackArtSVG(card, mode);
+    };
+
+    function renderCardArtwork(card, forceMode = null) {
+      const mode = forceMode || (card.rarity === "MR" ? (state.outfitPref[card.id] || "swimsuit") : "standard");
+      const src = resolveCardImgSrc(card, mode);
+      if (src) {
+        return `<img src="${src}" referrerpolicy="no-referrer" alt="${card.name}" class="w-full h-full object-cover object-top" onerror="handleArtImgError(this,'${card.id}','${mode}')" />`;
+      }
+      return fallbackArtSVG(card, mode);
+    }
+
+    function getSilhouettePackSVG(seed = "p") {
+      const id = "s_" + seed + "_" + Math.floor(Math.random() * 99999);
+      return `<svg viewBox="0 0 240 340" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="${id}_b" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fb"/><stop offset="50%" stop-color="#fce3ec"/><stop offset="100%" stop-color="#efcad8"/></linearGradient>
+          <radialGradient id="${id}_h" cx="54%" cy="34%" r="48%"><stop offset="0%" stop-color="#fffef5"/><stop offset="45%" stop-color="#fde5c4" stop-opacity="0.7"/><stop offset="100%" stop-color="#f6c4d6" stop-opacity="0"/></radialGradient>
+          <clipPath id="${id}_c"><rect x="14" y="18" width="212" height="304" rx="12"/></clipPath>
+        </defs>
+        <rect width="240" height="340" rx="18" fill="url(#${id}_b)"/>
+        <g clip-path="url(#${id}_c)">
+          <rect x="14" y="18" width="212" height="304" fill="url(#${id}_h)"/>
+          <path d="M150 64 A54 54 0 1 0 150 168 A44 44 0 1 1 150 64 Z" fill="#d9a05b" opacity="0.45"/>
+          <g fill="#11080f">
+            <path d="M82 325 C86 278,96 238,108 214 C114 202,118 190,120 176 L140 176 C144 190,154 202,166 218 C178 236,186 276,190 325 Z"/>
+            <path d="M122 178 C121 168,120 160,117 154 C112 153,106 151,103 147 C102 145,104 143,103 141 C101 139,100 137,102 135 C99 133,96 130,96 128 C96 126,99 124,102 121 C102 115,101 108,104 101 C108 91,118 84,131 84 C146 84,158 95,160 112 C162 128,154 146,144 162 C141 168,140 174,140 178 Z"/>
+            <path d="M126 82 C148 80,166 94,171 116 C177 142,172 174,186 208 C198 238,208 272,198 326 L146 326 C156 292,150 256,138 228 C128 256,114 290,92 326 L54 326 C74 290,92 252,102 214 C109 188,116 164,126 146 Z"/>
+            <path d="M116 142 C98 168,74 198,44 226 C66 218,86 200,104 176 C92 206,70 242,36 276 C66 260,92 230,112 192 Z"/>
+            <path d="M168 122 C186 148,202 180,214 222 C198 194,184 172,168 156 C186 188,200 226,208 268 C192 238,178 206,160 176 Z"/>
+          </g>
+        </g>
+        <rect x="10" y="14" width="220" height="312" rx="14" fill="none" stroke="#c9935b" stroke-width="1.4"/>
+        <rect x="74" y="294" width="92" height="18" rx="9" fill="rgba(255,250,252,0.9)" stroke="#c9935b" stroke-width="0.9"/>
+        <text x="120" y="306.5" text-anchor="middle" font-size="9.5" font-family="'Noto Serif SC',serif" font-weight="700" letter-spacing="2" fill="#5a223b">樱落千缘</text>
+      </svg>`;
+    }
+
+    function buildCardHTML(card, { ownedCount = 0, locked = false, compact = false, extraBadge = "", forceMode = null } = {}) {
+      const rCfg = RARITY_CONFIG[card.rarity] || RARITY_CONFIG.N;
+      const aff = getAffectionInfo(card, ownedCount);
+      const isMR = card.rarity === "MR";
+      const isHolo = !locked && (isMR || card.rarity === "UR" || aff.lv >= 3);
+      const frameCls = locked ? "border border-pink-200/70 bg-white/50 opacity-60 grayscale" : (isMR ? "mr-frame" : isHolo ? "holo-frame" : rCfg.frameClass);
+
+      return `<div class="card-3d-wrap w-full aspect-[240/340] rounded-2xl ${frameCls}">
+        <div class="card-3d ${isHolo || card.rarity === "SSR" ? "always-sheen" : ""} w-full h-full rounded-2xl bg-white relative flex flex-col overflow-hidden">
+          <div class="holo-sheen"></div>
+          <div class="relative flex-1 overflow-hidden">
+            ${renderCardArtwork(card, forceMode)}
+            <div class="absolute top-2 left-2 right-2 flex items-center justify-between z-10 pointer-events-none">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-black tracking-wider shadow ${rCfg.badgeBg}">${isMR ? "👑 MR" : card.rarity}</span>
+              <div class="flex items-center gap-1">
+                ${aff.lv === 5 ? `<span class="bg-gradient-to-r from-cyan-400 to-pink-500 text-white text-[10px] px-1.5 py-0.5 rounded-md shadow font-black">💎 Lv.5</span>` : aff.lv === 4 ? `<span class="bg-amber-400 text-white text-[10px] px-1.5 py-0.5 rounded-md shadow font-bold">💍 TE</span>` : ""}
+                ${extraBadge}
+              </div>
+            </div>
+            ${locked ? `<div class="absolute inset-0 bg-slate-900/35 flex items-center justify-center text-white text-2xl font-serif-vn font-bold">?</div>` : ""}
+          </div>
+          <div class="bg-white/95 px-2.5 py-2 text-left relative z-10 border-t border-pink-100">
+            <div class="flex items-center justify-between gap-1">
+              <div class="font-serif-vn font-bold ${compact ? "text-xs" : "text-sm"} text-[#3d1c2e] truncate">${locked ? "？？？" : card.name}</div>
+              ${ownedCount > 0 ? `<span class="text-[10px] font-bold text-pink-600 shrink-0">Lv.${aff.lv}</span>` : ""}
+            </div>
+            <div class="text-[10px] text-[#8c526a] truncate">${card.game}</div>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function attach3DTilt(container) {
+      container.querySelectorAll(".card-3d, .collector-frame-3d").forEach(el => {
+        if (el.dataset.tiltBound) return;
+        el.dataset.tiltBound = "1";
+        const maxDeg = el.classList.contains("collector-frame-3d") ? 13 : 20;
+        const move = (cx, cy) => {
+          const r = el.getBoundingClientRect(), x = (cx - r.left) / r.width, y = (cy - r.top) / r.height;
+          el.style.transform = `rotateX(${(0.5 - y) * maxDeg}deg) rotateY(${(x - 0.5) * maxDeg}deg) scale(1.015)`;
+          el.style.setProperty("--mx", `${x * 100}%`); el.style.setProperty("--my", `${y * 100}%`);
+        };
+        el.addEventListener("mousemove", e => move(e.clientX, e.clientY));
+        el.addEventListener("mouseleave", () => { el.style.transform = ""; });
+        el.addEventListener("touchmove", e => { if (e.touches[0]) move(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+        el.addEventListener("touchend", () => { el.style.transform = ""; });
+      });
+    }
+
+    /* =========================================================================
+     * 7. AMBIENT CANVAS & PARTICLE FX ENGINE
+     * ========================================================================= */
+    const sakuraCanvas = document.getElementById("sakuraCanvas"), sCtx = sakuraCanvas.getContext("2d");
+    const fxCanvas = document.getElementById("fxCanvas"), fCtx = fxCanvas.getContext("2d");
+    let bgItems = [], fxParticles = [], fxRings = [];
+
+    function resizeCanvases() { sakuraCanvas.width = fxCanvas.width = window.innerWidth; sakuraCanvas.height = fxCanvas.height = window.innerHeight; }
+    function initAmbientItems() {
+      bgItems = Array.from({ length: 24 }, () => ({
+        x: Math.random() * window.innerWidth, y: Math.random() * window.innerHeight,
+        r: 4 + Math.random() * 5.5, vx: (Math.random() - 0.5) * 0.65, vy: 0.45 + Math.random() * 0.7,
+        rot: Math.random() * Math.PI * 2, vRot: (Math.random() - 0.5) * 0.03, alpha: 0.3 + Math.random() * 0.45
+      }));
+    }
+
+    function spawnRevealBurst(cx, cy, mode) {
+      const isBig = mode === "MR" || mode === "UR", isSSR = mode === "SSR";
+      const colors = isBig ? ["#ff2a85","#ffe600","#00f5d4","#38bdf8","#a855f7","#ffffff"] : isSSR ? ["#ffd700","#fff4b8","#ff9d00","#ffffff"] : ["#fbcfe8","#f472b6","#ffffff"];
+      fxRings.push({ x: cx, y: cy, r: 12, maxR: isBig ? 360 : isSSR ? 210 : 100, alpha: 0.9, color: colors[0] });
+      const count = isBig ? 95 : isSSR ? 50 : 18;
+      for (let i = 0; i < count; i++) {
+        const a = Math.random() * Math.PI * 2, sp = 2.5 + Math.random() * (isBig ? 12 : 7);
+        fxParticles.push({ x: cx, y: cy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 1.5, size: 3 + Math.random() * 4.5, color: colors[Math.floor(Math.random() * colors.length)], alpha: 1, decay: 0.014 + Math.random() * 0.015 });
+      }
+    }
+
+    function triggerScreenFlash(mode) {
+      const el = document.getElementById("revealFlash");
+      el.style.background = mode === "SSR"
+        ? "radial-gradient(circle, rgba(255,250,220,0.9) 0%, rgba(255,215,0,0.4) 55%, transparent 100%)"
+        : "radial-gradient(circle, rgba(255,255,255,0.96) 0%, rgba(255,42,133,0.45) 45%, rgba(0,245,212,0.3) 100%)";
+      el.style.transition = "none"; el.style.opacity = "1";
+      requestAnimationFrame(() => { el.style.transition = "opacity 0.55s ease-out"; el.style.opacity = "0"; });
+    }
+
+    function animateCanvases() {
+      sCtx.clearRect(0, 0, sakuraCanvas.width, sakuraCanvas.height);
+      const th = state.activeTheme || "default";
+      for (const p of bgItems) {
+        const rise = th === "atri" || th === "artoria" || th === "meguru";
+        p.x += p.vx + Math.sin(p.y * 0.012) * 0.3; p.y += rise ? -p.vy : p.vy; p.rot += p.vRot;
+        if (rise && p.y < -20) { p.y = sakuraCanvas.height + 20; p.x = Math.random() * sakuraCanvas.width; }
+        if (!rise && p.y > sakuraCanvas.height + 20) { p.y = -20; p.x = Math.random() * sakuraCanvas.width; }
+        sCtx.save(); sCtx.translate(p.x, p.y); sCtx.rotate(p.rot); sCtx.globalAlpha = p.alpha;
+        sCtx.fillStyle = th === "atri" ? "#67e8f9" : th === "artoria" ? "#facc15" : th === "monika" ? "#10b981" : th === "rika" ? "#a855f7" : "#f498c2";
+        sCtx.beginPath(); sCtx.ellipse(0, 0, p.r, p.r * 0.52, 0, 0, Math.PI * 2); sCtx.fill(); sCtx.restore();
+      }
+      fCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+      for (let i = fxRings.length - 1; i >= 0; i--) {
+        const r = fxRings[i]; r.r += (r.maxR - r.r) * 0.13; r.alpha -= 0.03;
+        if (r.alpha <= 0) { fxRings.splice(i, 1); continue; }
+        fCtx.save(); fCtx.strokeStyle = r.color; fCtx.globalAlpha = r.alpha; fCtx.lineWidth = 3;
+        fCtx.beginPath(); fCtx.arc(r.x, r.y, r.r, 0, Math.PI * 2); fCtx.stroke(); fCtx.restore();
+      }
+      for (let i = fxParticles.length - 1; i >= 0; i--) {
+        const pt = fxParticles[i]; pt.x += pt.vx; pt.y += pt.vy; pt.vy += 0.1; pt.vx *= 0.985; pt.alpha -= pt.decay;
+        if (pt.alpha <= 0) { fxParticles.splice(i, 1); continue; }
+        fCtx.save(); fCtx.globalAlpha = pt.alpha; fCtx.fillStyle = pt.color;
+        fCtx.beginPath(); fCtx.arc(pt.x, pt.y, pt.size * 0.55, 0, Math.PI * 2); fCtx.fill(); fCtx.restore();
+      }
+      requestAnimationFrame(animateCanvases);
+    }
+
+    /* =========================================================================
+     * 8. UR & MR THEATER CUTSCENE + SSR 0.5s FLIP + 100-PULL PITY GACHA
+     * ========================================================================= */
+    function buildRelicSVG(card) {
+      const color = (card.relic && card.relic[2]) || "#f472b6";
+      return `<svg viewBox="0 0 220 220" class="w-full h-full drop-shadow-[0_0_26px_${color}]" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="110,20 168,110 110,200 52,110" fill="${color}" fill-opacity="0.32" stroke="#ffffff" stroke-width="2.5"/>
+        <circle cx="110" cy="110" r="46" fill="${color}" fill-opacity="0.55" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="110" y="116" text-anchor="middle" dominant-baseline="central" font-size="44" font-family="'Noto Serif SC',serif" font-weight="900" fill="#ffffff">${card.name.slice(0,1)}</text>
+      </svg>`;
+    }
+
+    function playTheaterCutscene(card, onFinished) {
+      state.stats.theatersWatched++; saveState();
+      const ov = document.getElementById("theaterOverlay");
+      const isMR = card.rarity === "MR";
+      const relic = card.relic || ["虹彩樱花结晶", "命运汇聚而成的永恒记忆。", "#f472b6"];
+
+      document.getElementById("thRelicBox").innerHTML = buildRelicSVG(card);
+      document.getElementById("thRelicBox").classList.toggle("glitch-anim", card.id === "mr_monika");
+      document.getElementById("thScanlines").classList.toggle("hidden", card.id !== "mr_monika");
+      document.getElementById("thTerminal").classList.toggle("hidden", card.id !== "mr_monika");
+      document.getElementById("thHudBadge").classList.toggle("hidden", card.id !== "mr_atri");
+      if (card.id === "mr_monika") document.getElementById("thTerminal").innerHTML = `<div>&gt; loading monika.chr...</div><div class="text-pink-400">&gt; status: JUST_MONIKA</div>`;
+
+      document.getElementById("thTierLabel").innerHTML = isMR ? `<span>👑</span><span>MR · 华彩专属降临</span><span>👑</span>` : `<span>✦</span><span>UR · 命运回响</span><span>✦</span>`;
+      document.getElementById("thTitle").textContent = `「${relic[0]}」`;
+      document.getElementById("thQuote").textContent = `「${isMR ? (MR_THEMES[card.themeId]?.catchphrase || card.quote) : card.quote}」`;
+      document.getElementById("thHint").textContent = relic[1];
+      document.getElementById("thAmbient").style.background = `radial-gradient(circle at 50% 48%, ${relic[2]}66 0%, rgba(3,2,8,0.96) 58%, #030208 100%)`;
+
+      const ringO = document.getElementById("thRingOuter"), ringI = document.getElementById("thRingInner"), prism = document.getElementById("thPrismBurst");
+      const relicBox = document.getElementById("thRelicBox"), capBox = document.getElementById("thCaptionBox");
+      ov.classList.add("active"); ov.style.opacity = "0";
+      ringO.style.opacity = "0"; ringI.style.opacity = "0"; prism.style.opacity = "0";
+      relicBox.style.opacity = "0"; relicBox.style.transform = "scale(0.65)"; capBox.style.opacity = "0";
+
+      const P1 = 380, P2 = isMR ? 1350 : 1000, P3 = 640;
+      const startTime = performance.now();
+      let p2 = false, p3 = false, finished = false;
+      if (card.id === "mr_monika") SFX.glitchBuzz(); else SFX.drop();
+
+      function finish() {
+        if (finished) return;
+        finished = true; activeTheaterCancel = null;
+        ov.classList.remove("active"); ov.style.opacity = "0";
+        triggerScreenFlash(isMR ? "MR" : "UR"); SFX.grandReveal();
+        spawnRevealBurst(window.innerWidth / 2, window.innerHeight / 2, isMR ? "MR" : "UR");
+        updateTrophyBadges();
+        if (onFinished) onFinished();
+      }
+      activeTheaterCancel = finish;
+
+      function step(now) {
+        if (finished) return;
+        const el = now - startTime;
+        if (el < P1) { ov.style.opacity = String(Math.min(1, (el / P1) * 1.6)); requestAnimationFrame(step); }
+        else if (el < P1 + P2) {
+          if (!p2) { p2 = true; SFX.chime(isMR ? MR_THEMES[card.themeId]?.motif : undefined); }
+          const t = (el - P1) / P2, ease = 1 - Math.pow(1 - Math.min(1, t / 0.28), 3);
+          ov.style.opacity = "1"; ringO.style.opacity = String(ease * 0.65); ringI.style.opacity = String(ease * 0.55);
+          relicBox.style.opacity = String(ease); relicBox.style.transform = `scale(${0.65 + ease * 0.38})`;
+          capBox.style.opacity = String(Math.max(0, Math.min(1, (t - 0.1) / 0.25)));
+          requestAnimationFrame(step);
+        } else if (el < P1 + P2 + P3) {
+          if (!p3) { p3 = true; SFX.ssrBuildup(); }
+          const t = (el - P1 - P2) / P3, accel = Math.pow(t, 2.3);
+          relicBox.style.transform = `scale(${1 + accel * 2.4})`; relicBox.style.opacity = String(Math.max(0, 1 - Math.pow(t, 1.4)));
+          capBox.style.opacity = String(Math.max(0, 1 - t * 2.8)); prism.style.opacity = String(Math.sin(t * Math.PI) * 0.85);
+          ov.style.opacity = String(t > 0.72 ? Math.max(0, 1 - (t - 0.72) / 0.28) : 1);
+          requestAnimationFrame(step);
+        } else finish();
+      }
+      requestAnimationFrame(step);
+    }
+    document.getElementById("skipTheaterBtn").addEventListener("click", () => { if (activeTheaterCancel) activeTheaterCancel(); });
+
+    function runPrecisionFlip(sceneEl, rarity, onComplete) {
+      const inner = sceneEl.querySelector(".flip-inner"), aura = sceneEl.querySelector(".aura-layer"), edge = sceneEl.querySelector(".edge-glow");
+      const isSSR = rarity === "SSR", p1 = isSSR ? 500 : 155, p2 = 155, st = performance.now();
+      let swapped = false;
+      if (isSSR) { SFX.ssrBuildup(); edge.style.boxShadow = "0 0 26px 6px rgba(255,215,0,0.92)"; }
+      else { SFX.flipNormal(); edge.style.boxShadow = "0 0 14px 2px rgba(255,255,255,0.6)"; }
+
+      function step(now) {
+        const el = now - st;
+        if (el < p1) {
+          const t = Math.min(1, el / p1), e = 1 - Math.pow(1 - t, isSSR ? 3.2 : 2.3);
+          inner.style.transform = `scale(${1 + e * (isSSR ? 0.06 : 0.02)}) rotateY(${e * 90}deg)`;
+          if (aura && isSSR) { aura.style.opacity = String(Math.min(1, t * 1.35)); aura.style.transform = `translate(-50%,-50%) scale(${0.45 + e * 0.7})`; }
+          edge.style.opacity = String(Math.min(1, t * 1.4));
+          requestAnimationFrame(step);
+        } else {
+          if (!swapped) {
+            swapped = true;
+            const r = sceneEl.getBoundingClientRect();
+            if (isSSR) { SFX.ssrReveal(); triggerScreenFlash("SSR"); }
+            spawnRevealBurst(r.left + r.width / 2, r.top + r.height / 2, rarity);
+          }
+          const t2 = Math.min(1, (el - p1) / p2);
+          inner.style.transform = `rotateY(${90 + t2 * 90}deg)`;
+          if (aura) aura.style.opacity = String(Math.max(0, 1 - t2));
+          edge.style.opacity = String(Math.max(0, 1 - t2));
+          if (t2 < 1) requestAnimationFrame(step);
+          else { inner.style.transform = "rotateY(180deg)"; attach3DTilt(sceneEl); if (onComplete) onComplete(); }
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    function rollCardForPullNumber(pullNo, forcedRarity = null) {
+      let chosen = forcedRarity;
+      if (!chosen) {
+        if (pullNo === 100) chosen = "MR";
+        else {
+          const mrRate = pullNo > 100 ? 0.5 : 0;
+          const r = Math.random() * 100;
+          if (r < mrRate) chosen = "MR";
+          else if (r < mrRate + 1.0) chosen = "UR";
+          else if (r < mrRate + 6.5) chosen = "SSR";
+          else if (r < mrRate + 20.0) chosen = "SR";
+          else if (r < mrRate + 48.0) chosen = "R";
+          else chosen = "N";
+        }
+      }
+      const list = cardPool.filter(c => c.rarity === chosen);
+      return list[Math.floor(Math.random() * list.length)];
+    }
+
+    function triggerAltarDraw(count, ev = null) {
+      SFX.themeCue(state.activeTheme, ev);
+      if (state.packs < count) { showToast(`卡包不足！还差 ${count - state.packs} 个卡包`, "warn"); return; }
+      isPreviewStage = false; lastDrawCount = count;
+      state.packs -= count;
+      if (count === 10) state.stats.tenPulls++; else state.stats.singlePulls++;
+
+      const today = getTodayStr();
+      if (state.dailyPullDate !== today) { state.dailyPullDate = today; state.dailyPullCount = 0; }
+      state.dailyPullCount += count;
+      if (state.dailyPullCount > state.stats.maxDailyPulls) state.stats.maxDailyPulls = state.dailyPullCount;
+
+      currentPullBatch = [];
+      let gainedStar = 0, ssrPlusInTen = 0, urMrInTen = 0, newlyUnlockedThemes = [];
+
+      for (let i = 0; i < count; i++) {
+        state.totalPulls++;
+        const card = rollCardForPullNumber(state.totalPulls);
+        const prev = state.owned[card.id] || 0;
+        const next = prev + 1;
+        state.owned[card.id] = next;
+        const isNew = prev === 0;
+        if (!isNew) state.stats.dupCards++;
+        if (["SSR","UR","MR"].includes(card.rarity)) ssrPlusInTen++;
+        if (["UR","MR"].includes(card.rarity)) urMrInTen++;
+        if (isNew && card.rarity === "MR" && card.themeId) {
+          newlyUnlockedThemes.push(MR_THEMES[card.themeId].name);
+          state.pinnedId = card.id;
+        }
+        const dup = isNew ? 0 : (RARITY_CONFIG[card.rarity]?.starlight || 5);
+        gainedStar += dup;
+        currentPullBatch.push({ card, isNew, countAfter: next, dupStar: dup, flipping: false, revealed: false });
+      }
+      if (count === 10 && ssrPlusInTen >= 2) state.stats.luckyTens++;
+      if (count === 10 && urMrInTen >= 1) state.stats.urMrTens++;
+      state.starlight += gainedStar; state.stats.starsEarned += gainedStar;
+      saveState(); updateHeaderAndAltar(); openGachaStage();
+      if (newlyUnlockedThemes.length) showToast(`👑 解锁 MR 主题「${newlyUnlockedThemes.join("、")}」与 Lv.5 泳装立绘！`, "ok");
+    }
+
+    function openPreviewDraw(rarity, specificCard = null) {
+      toggleDemoPicker(null); isPreviewStage = true; lastDrawCount = 1;
+      const card = specificCard || rollCardForPullNumber(1, rarity);
+      currentPullBatch = [{ card, isNew: true, countAfter: 1, dupStar: 0, flipping: false, revealed: false }];
+      openGachaStage();
+    }
+
+    function openNextDemo(rarity) {
+      const list = cardPool.filter(c => c.rarity === rarity);
+      const card = list[demoIdx[rarity] % list.length];
+      demoIdx[rarity] = (demoIdx[rarity] + 1) % list.length;
+      openPreviewDraw(rarity, card);
+    }
+
+    function toggleDemoPicker(rarity) {
+      const pop = document.getElementById("demoPickerPopover");
+      if (!rarity) { pop.classList.add("hidden"); return; }
+      pop.classList.remove("hidden");
+      document.getElementById("demoPickerTitle").textContent = `指定试演 ${rarity} 专属演出`;
+      const list = cardPool.filter(c => c.rarity === rarity).slice(0, 20);
+      document.getElementById("demoPickerList").innerHTML = list.map(c => `
+        <button onclick="openPreviewDraw('${rarity}', cardMap.get('${c.id}'))"
+          class="w-full text-left px-2.5 py-1.5 rounded-xl hover:bg-pink-100/60 text-xs flex items-center justify-between gap-2">
+          <span class="font-bold truncate">${c.name}</span><span class="text-[10px] opacity-70 shrink-0">${c.game}</span>
+        </button>`).join("");
+    }
+
+    function openGachaStage() {
+      const modal = document.getElementById("gachaModal"), grid = document.getElementById("pullCardsGrid");
+      document.getElementById("stagePreviewBadge").classList.toggle("hidden", !isPreviewStage);
+      modal.classList.remove("hidden"); modal.classList.add("flex");
+      const isSingle = currentPullBatch.length === 1;
+      grid.className = isSingle ? "w-full flex justify-center py-4" : "w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5 justify-items-center";
+      grid.innerHTML = "";
+      currentPullBatch.forEach((item, idx) => {
+        const badge = isPreviewStage ? `<span class="bg-fuchsia-500 text-white text-[10px] px-1.5 py-0.5 rounded-md font-bold">试演</span>`
+          : item.isNew ? `<span class="bg-emerald-500 text-white text-[10px] px-1.5 py-0.5 rounded-md font-bold">NEW</span>`
+          : `<span class="bg-amber-500 text-white text-[10px] px-1.5 py-0.5 rounded-md font-bold">+${item.dupStar}✦</span>`;
+        const sc = document.createElement("div");
+        sc.className = `flip-scene ${isSingle ? "w-56 sm:w-64" : "w-full max-w-[168px]"} aspect-[240/340]`;
+        sc.innerHTML = `${item.card.rarity === "SSR" ? `<div class="aura-layer aura-gold-rays"></div>` : ""}<div class="edge-glow"></div><div class="flip-inner"><div class="flip-face border border-[#e7c2b0] shadow-xl">${getSilhouettePackSVG("c"+idx)}</div><div class="flip-face flip-front">${buildCardHTML(item.card,{ownedCount:item.countAfter,compact:!isSingle,extraBadge:badge})}</div></div>`;
+        sc.addEventListener("click", () => flipBatchItem(idx, sc));
+        grid.appendChild(sc);
+      });
+      document.getElementById("revealAllBtn").classList.toggle("hidden", isSingle);
+      const again = document.getElementById("pullAgainBtn");
+      again.classList.add("hidden");
+      again.textContent = isPreviewStage ? `试演下一位 ${currentPullBatch[0].card.rarity}` : (lastDrawCount === 1 ? "再抽一发" : "再来十连");
+    }
+
+    function flipBatchItem(idx, sc) {
+      const item = currentPullBatch[idx]; if (!item || item.flipping || item.revealed) return;
+      item.flipping = true;
+      if (item.card.rarity === "MR" || item.card.rarity === "UR") {
+        playTheaterCutscene(item.card, () => { sc.querySelector(".flip-inner").style.transform = "rotateY(180deg)"; attach3DTilt(sc); item.revealed = true; checkAllRevealed(); });
+      } else {
+        runPrecisionFlip(sc, item.card.rarity, () => { item.revealed = true; checkAllRevealed(); });
+      }
+    }
+    function checkAllRevealed() { if (currentPullBatch.every(x => x.revealed)) { document.getElementById("revealAllBtn").classList.add("hidden"); document.getElementById("pullAgainBtn").classList.remove("hidden"); } }
+
+    document.getElementById("revealAllBtn").addEventListener("click", () => {
+      const scenes = document.querySelectorAll("#pullCardsGrid .flip-scene");
+      let firstBig = -1, delay = 0;
+      scenes.forEach((sc, idx) => {
+        const item = currentPullBatch[idx]; if (!item || item.flipping || item.revealed) return;
+        if (item.card.rarity === "MR" || item.card.rarity === "UR") {
+          if (firstBig === -1) firstBig = idx;
+          else setTimeout(() => { item.flipping = true; sc.querySelector(".flip-inner").style.transform = "rotateY(180deg)"; attach3DTilt(sc); item.revealed = true; checkAllRevealed(); }, 350);
+        } else { setTimeout(() => flipBatchItem(idx, sc), delay); delay += 90; }
+      });
+      if (firstBig !== -1) setTimeout(() => flipBatchItem(firstBig, scenes[firstBig]), Math.min(delay + 180, 650));
+    });
+    document.getElementById("pullAgainBtn").addEventListener("click", () => { if (isPreviewStage) openNextDemo(currentPullBatch[0].card.rarity); else triggerAltarDraw(lastDrawCount); });
+    document.getElementById("closeGachaBtn").addEventListener("click", () => { closeModal("gachaModal"); renderCurrentTab(); });
+
+    /* =========================================================================
+     * 9. GRAND FOREFRONT SHOWCASE, TROPHIES (56×4), CODEX, MARKET, WORKSHOP
+     * ========================================================================= */
+    function renderShowcase() {
+      const card = cardMap.get(state.pinnedId) || cardPool[0];
+      const cnt = state.owned[card.id] || 0;
+      const isMR = card.rarity === "MR";
+      const aff = getAffectionInfo(card, cnt);
+      const mode = isMR ? (state.outfitPref[card.id] || "swimsuit") : "standard";
+
+      document.getElementById("showcaseCrest").textContent = isMR ? `✦ 典藏陈列 · MR 极境挚爱 ✦` : `✦ 典藏陈列 · ${card.rarity} 珍藏 ✦`;
+      document.getElementById("showcaseArtMount").innerHTML = renderCardArtwork(card, mode);
+      document.getElementById("showcasePlateName").textContent = card.name;
+      document.getElementById("showcasePlateSub").textContent = `${card.game} · ${cnt > 0 ? aff.title : "典藏预览"}`;
+      document.getElementById("showcaseTitleName").textContent = card.name;
+      document.getElementById("showcaseRarityBadge").textContent = isMR ? "👑 MR 典藏" : `${card.rarity} 角色`;
+      document.getElementById("showcaseStudioBadge").textContent = `${card.studio} · ${card.year}`;
+      document.getElementById("showcaseBondBadge").textContent = cnt > 0 ? aff.title : "预览展示中";
+      document.getElementById("showcaseWorkLine").textContent = `出处：《${card.game}》 · 轻触左侧 3D 典藏画框即可互动`;
+      document.getElementById("showcaseInteractCount").textContent = `互动 ${state.stats.mascotClicks} 次`;
+      document.getElementById("showcaseDialogue").textContent = `「${isMR && mode === "swimsuit" ? card.lv5Quote : card.quote}」`;
+      document.getElementById("showcaseTraits").innerHTML = (card.traits || []).map(t => `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-pink-100/80 text-pink-800">#${t}</span>`).join("");
+
+      const outfitBtn = document.getElementById("showcaseOutfitBtn");
+      outfitBtn.classList.toggle("hidden", !isMR);
+      outfitBtn.textContent = mode === "swimsuit" ? "👗 切回常规立绘" : "🏖️ 切换泳装立绘";
+      document.getElementById("showcaseTheaterBtn").classList.toggle("hidden", !(isMR || card.rarity === "UR"));
+    }
+
+    function onShowcaseInteract(ev) {
+      const card = cardMap.get(state.pinnedId) || cardPool[0];
+      state.stats.mascotClicks++; saveState();
+      const color = (card.palette && card.palette[0]) || "#ec4899";
+      const phrase = card.rarity === "MR" ? (MR_THEMES[card.themeId]?.catchphrase || card.quote) : `♥ ${card.name} 好感度 UP!`;
+      spawnCatchphraseRipple(phrase, color, ev);
+      spawnRevealBurst(ev && ev.clientX ? ev.clientX : window.innerWidth / 3, ev && ev.clientY ? ev.clientY : 260, "N");
+      SFX.chime(card.rarity === "MR" ? MR_THEMES[card.themeId]?.motif : [880, 1174.66]);
+      renderShowcase(); updateTrophyBadges();
+    }
+
+    function toggleShowcaseOutfit() {
+      const card = cardMap.get(state.pinnedId) || cardPool[0];
+      if (card.rarity !== "MR") return;
+      const cur = state.outfitPref[card.id] || "swimsuit";
+      state.outfitPref[card.id] = cur === "swimsuit" ? "standard" : "swimsuit";
+      state.stats.swimToggles++; saveState();
+      SFX.chime([783.99, 1046.5, 1318.5]);
+      renderShowcase(); updateTrophyBadges();
+    }
+
+    function replayShowcaseTheater() {
+      const card = cardMap.get(state.pinnedId) || cardPool[0];
+      playTheaterCutscene(card, null);
+    }
+
+    function openMascotPicker() {
+      const ownedCards = cardPool.filter(c => (state.owned[c.id] || 0) > 0);
+      const list = ownedCards.length ? ownedCards.slice(0, 60) : MR_CARDS;
+      document.getElementById("mascotPickerGrid").innerHTML = list.map(c => `
+        <button onclick="selectShowcaseMascot('${c.id}')" class="p-2.5 rounded-2xl bg-theme-card bg-white/85 vn-hairline text-left hover:ring-2 hover:ring-pink-400 transition flex items-center gap-2.5">
+          <div class="w-11 h-14 rounded-lg overflow-hidden shrink-0">${renderCardArtwork(c)}</div>
+          <div class="min-w-0"><div class="font-bold text-xs truncate">${c.name}</div><div class="text-[10px] opacity-70 truncate">${c.rarity} · ${c.studio}</div></div>
+        </button>`).join("");
+      openModal("mascotModal");
+    }
+
+    function selectShowcaseMascot(id) {
+      state.pinnedId = id; saveState(); renderShowcase(); closeModal("mascotModal");
+      SFX.click(); showToast("已更换主界面典藏看板娘！", "ok");
+    }
+
+    /* ==================== 56 TROPHIES LOGIC ==================== */
+    function getTrophyState(t) {
+      const claimed = state.trophyClaimedStage[t.id] || 0;
+      const val = t.getVal();
+      const maxStage = t.targets.length;
+      const isMaxed = claimed >= maxStage;
+      const nextTarget = isMaxed ? t.targets[maxStage - 1] : t.targets[claimed];
+      const canClaim = !isMaxed && val >= nextTarget;
+      return { claimed, val, maxStage, isMaxed, nextTarget, canClaim };
+    }
+
+    function updateTrophyBadges() {
+      let readyCount = 0, doneStages = 0, totalPts = 0;
+      for (const t of TROPHIES_56) {
+        const s = getTrophyState(t);
+        doneStages += s.claimed;
+        for (let i = 0; i < s.claimed; i++) totalPts += STAGE_META[i].pts;
+        if (s.canClaim) readyCount++;
+      }
+      document.getElementById("dockTrophyBadge").classList.toggle("hidden", readyCount === 0);
+      const rEl = document.getElementById("readyTrophyCount");
+      if (rEl) {
+        rEl.textContent = readyCount;
+        document.getElementById("claimAllTrophiesBtn").disabled = readyCount === 0;
+        document.getElementById("trophyPointsVal").textContent = totalPts;
+        document.getElementById("trophyStagesVal").textContent = `${doneStages} / ${TROPHIES_56.length * 4}`;
+        document.getElementById("trophyReadyVal").textContent = readyCount;
+      }
+    }
+
+    function renderTrophies() {
+      updateTrophyBadges();
+      document.getElementById("trophyCatFilters").innerHTML = TROPHY_CATEGORIES.map(c => `
+        <button onclick="setTrophyCat('${c.id}')" class="px-3 py-1 rounded-full text-xs font-bold transition ${activeTrophyCat === c.id ? "bg-[#b8326a] text-white" : "bg-white/85 text-[#6d2d4a] border border-pink-200"}">${c.name}</button>
+      `).join("");
+
+      const list = TROPHIES_56.filter(t => {
+        if (activeTrophyCat !== "all" && t.cat !== activeTrophyCat) return false;
+        const s = getTrophyState(t);
+        if (activeTrophyStatus === "ready" && !s.canClaim) return false;
+        if (activeTrophyStatus === "progress" && (s.canClaim || s.isMaxed)) return false;
+        if (activeTrophyStatus === "maxed" && !s.isMaxed) return false;
+        return true;
+      });
+
+      document.getElementById("trophiesGrid").innerHTML = list.length ? list.map(t => {
+        const s = getTrophyState(t);
+        const tierMeta = STAGE_META[Math.min(s.claimed, 3)];
+        const pct = Math.min(100, Math.round((s.val / s.nextTarget) * 100));
+        const rw = t.rewards[Math.min(s.claimed, 3)];
+        return `<div class="vn-glass rounded-3xl p-4 flex flex-col justify-between gap-3 ${s.canClaim ? "ring-2 ring-emerald-400" : ""}">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-10 h-10 rounded-2xl border flex items-center justify-center text-lg shrink-0 ${tierMeta.cls}">${tierMeta.icon}</div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="font-serif-vn font-bold text-sm text-theme-deep truncate">${t.title}</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${tierMeta.cls}">阶段 ${Math.min(s.claimed + (s.isMaxed ? 0 : 1), 4)}/4 · ${tierMeta.name}</span>
+                </div>
+                <p class="text-[11px] opacity-75 mt-0.5">${t.desc}</p>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-[11px] font-mono font-bold">
+              <span>进度 ${s.val} / ${s.nextTarget}</span>
+              <span class="text-pink-600">${s.isMaxed ? "已满阶" : `+${rw[0]}✦ / +${rw[1]}包`}</span>
+            </div>
+            <div class="w-full h-2 bg-pink-100 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-rose-400 via-amber-400 to-emerald-400 transition-all" style="width:${pct}%"></div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex gap-1">${[0,1,2,3].map(i => `<span class="w-5 h-1.5 rounded-full ${i < s.claimed ? "bg-emerald-500" : "bg-pink-200/70"}"></span>`).join("")}</div>
+            <button onclick="claimTrophyStage('${t.id}')" ${!s.canClaim ? "disabled" : ""} class="px-4 py-1.5 rounded-full text-xs font-bold transition ${s.isMaxed ? "bg-slate-200 text-slate-500" : s.canClaim ? "btn-prism text-white shadow-md" : "bg-white/80 text-slate-500 border border-pink-200/60"}">
+              ${s.isMaxed ? "已满阶" : s.canClaim ? "领取阶段奖励" : "进行中"}
+            </button>
+          </div>
+        </div>`;
+      }).join("") : `<div class="col-span-full text-center py-10 text-xs opacity-70">当前筛选下暂无奖杯</div>`;
+    }
+
+    function setTrophyCat(cat) { activeTrophyCat = cat; renderTrophies(); }
+
+    function claimTrophyStage(id) {
+      const t = TROPHIES_56.find(x => x.id === id); if (!t) return;
+      const s = getTrophyState(t); if (!s.canClaim) return;
+      const rw = t.rewards[s.claimed];
+      state.trophyClaimedStage[id] = s.claimed + 1;
+      state.starlight += rw[0]; state.stats.starsEarned += rw[0]; state.packs += rw[1];
+      saveState(); SFX.ssrReveal(); updateHeaderAndAltar(); renderTrophies();
+      showToast(`🏆 领取「${t.title}」阶段 ${s.claimed + 1} 奖励：+${rw[0]}✦ / +${rw[1]}卡包！`, "ok");
+    }
+
+    function claimAllReadyTrophies() {
+      let totalS = 0, totalP = 0, cnt = 0;
+      for (const t of TROPHIES_56) {
+        let s = getTrophyState(t);
+        while (s.canClaim) {
+          const rw = t.rewards[s.claimed];
+          state.trophyClaimedStage[t.id] = s.claimed + 1;
+          totalS += rw[0]; totalP += rw[1]; cnt++;
+          s = getTrophyState(t);
+        }
+      }
+      if (!cnt) return;
+      state.starlight += totalS; state.stats.starsEarned += totalS; state.packs += totalP;
+      saveState(); SFX.grandReveal(); updateHeaderAndAltar(); renderTrophies();
+      showToast(`✨ 一键领取 ${cnt} 个奖杯阶段：+${totalS} 星辰 / +${totalP} 卡包！`, "ok");
+    }
+
+    /* ==================== CODEX, MARKET, THEME & WORKSHOP ==================== */
+    function initCodexFilters() {
+      const studios = [...new Set(cardPool.map(c => c.studio))];
+      document.getElementById("studioFilter").innerHTML = `<option value="">全部社团 (${studios.length})</option>` + studios.map(s => `<option value="${s}">${s}</option>`).join("");
+    }
+
+    function renderCodex() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const studio = document.getElementById("studioFilter").value;
+      const status = document.getElementById("statusFilter").value;
+      document.getElementById("codexCollected").textContent = cntOwned();
+      document.getElementById("codexMrs").textContent = cntOwned(c => c.rarity === "MR");
+
+      const filtered = cardPool.filter(c => {
+        const cnt = state.owned[c.id] || 0;
+        if (q && !(c.name.toLowerCase().includes(q) || c.game.toLowerCase().includes(q) || c.studio.toLowerCase().includes(q) || (c.traits||[]).join("").toLowerCase().includes(q))) return false;
+        if (studio && c.studio !== studio) return false;
+        if (activeRarityFilter && c.rarity !== activeRarityFilter) return false;
+        if (status === "owned" && cnt <= 0) return false;
+        if (status === "unowned" && cnt > 0) return false;
+        return true;
+      });
+      const pageSize = 36, totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+      if (codexPage > totalPages) codexPage = totalPages;
+      const slice = filtered.slice((codexPage - 1) * pageSize, codexPage * pageSize);
+      const grid = document.getElementById("codexGrid");
+      grid.innerHTML = slice.length ? slice.map(c => {
+        const cnt = state.owned[c.id] || 0;
+        return `<div class="cursor-pointer transition hover:-translate-y-1" onclick="openCardDetail('${c.id}')">${buildCardHTML(c, { ownedCount: cnt, locked: cnt === 0, compact: true })}</div>`;
+      }).join("") : `<div class="col-span-full text-center py-12 text-xs opacity-70">没有找到符合条件的角色</div>`;
+      attach3DTilt(grid);
+      document.getElementById("codexPagination").classList.toggle("hidden", totalPages <= 1);
+      document.getElementById("pageInfo").textContent = `${codexPage} / ${totalPages}`;
+      document.getElementById("prevPageBtn").disabled = codexPage <= 1;
+      document.getElementById("nextPageBtn").disabled = codexPage >= totalPages;
+    }
+
+    function openCardDetail(id) {
+      const card = cardMap.get(id); if (!card) return;
+      const cnt = state.owned[id] || 0;
+      if (cnt === 0) { showToast(`尚未收集「${card.name}」，继续祈愿解锁吧！`, "info"); return; }
+      SFX.click();
+      const aff = getAffectionInfo(card, cnt), isMR = card.rarity === "MR";
+      const mode = isMR ? (state.outfitPref[id] || "swimsuit") : "standard";
+      document.getElementById("detailContent").innerHTML = `
+        <div class="sm:col-span-5 flex flex-col items-center gap-2.5">
+          <div class="w-48 sm:w-full max-w-[215px]">${buildCardHTML(card, { ownedCount: cnt, forceMode: mode })}</div>
+          ${isMR ? `<div class="grid grid-cols-2 gap-1.5 w-full max-w-[215px]">
+            <button onclick="setCardOutfit('${id}','standard')" class="py-1.5 rounded-full text-[11px] font-bold ${mode==="standard"?"btn-rosegold text-white":"bg-white/90 text-slate-700 border"}">👗 常规</button>
+            <button onclick="setCardOutfit('${id}','swimsuit')" class="py-1.5 rounded-full text-[11px] font-bold ${mode==="swimsuit"?"bg-sky-500 text-white":"bg-white/90 text-slate-700 border"}">🏖️ 泳装</button>
+          </div>` : ""}
+          <button onclick="selectShowcaseMascot('${id}');openCardDetail('${id}')" class="w-full max-w-[215px] py-2 rounded-full text-xs font-bold btn-rosegold text-white">设为典藏看板娘</button>
+        </div>
+        <div class="sm:col-span-7 space-y-3">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap"><h3 class="font-serif-vn text-xl font-bold text-theme-deep">${card.name}</h3><span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700">${aff.title}</span></div>
+            <p class="text-xs opacity-75 mt-0.5">${card.game} · ${card.studio} · ${card.year}</p>
+          </div>
+          <div class="bg-theme-card bg-white/85 rounded-2xl p-3 vn-hairline text-xs leading-relaxed">「${isMR && mode === "swimsuit" ? card.lv5Quote : card.quote}」</div>
+          <div class="bg-theme-card bg-white/80 rounded-2xl p-3 vn-hairline space-y-2 text-xs">
+            <div class="font-bold">🖼️ 自定义单卡立绘</div>
+            <div class="flex flex-wrap gap-2">
+              <label class="cursor-pointer px-3 py-1 rounded-full bg-pink-100 text-pink-700 font-bold text-[11px]">上传本地图 <input type="file" accept="image/*" class="hidden" onchange="uploadSingleArt('${id}','${mode==="swimsuit"?"swim":"std"}',this)"/></label>
+              ${(isMR || card.rarity === "UR") ? `<button onclick="playTheaterCutscene(cardMap.get('${id}'),null)" class="px-3 py-1 rounded-full btn-prism text-white font-bold text-[11px]">🎬 重温登场演出</button>` : ""}
+            </div>
+          </div>
+        </div>`;
+      openModal("detailModal");
+    }
+
+    function setCardOutfit(id, mode) { state.outfitPref[id] = mode; state.stats.swimToggles++; saveState(); openCardDetail(id); renderShowcase(); updateTrophyBadges(); }
+
+    async function uploadSingleArt(id, slot, input) {
+      const f = input.files[0]; if (!f) return;
+      await ArtDB.set(`art_${id}_${slot}`, f);
+      state.stats.galleryActions++; saveState();
+      openCardDetail(id); renderShowcase(); updateTrophyBadges();
+      showToast("自定义立绘已存入本地 IndexedDB！", "ok");
+    }
+
+    function refreshMarket(force = false) {
+      const now = Date.now();
+      if (!force && state.market.nextRefresh > now && state.market.items.length === 6) return;
+      const picked = [];
+      for (let i = 0; i < 6; i++) picked.push(cardPool[Math.floor(Math.random() * cardPool.length)]);
+      state.market = { items: picked.map(c => ({ id: c.id, sold: false })), nextRefresh: now + MARKET_REFRESH_MS };
+      saveState(); renderMarket();
+    }
+
+    function renderMarket() {
+      refreshMarket(false);
+      const grid = document.getElementById("marketGrid");
+      grid.innerHTML = state.market.items.map((slot, idx) => {
+        const card = cardMap.get(slot.id); if (!card) return "";
+        const price = RARITY_CONFIG[card.rarity]?.price || 80;
+        return `<div class="vn-glass rounded-3xl p-3 flex flex-col justify-between gap-2.5">
+          <div>${buildCardHTML(card, { ownedCount: state.owned[card.id] || 0, compact: true })}</div>
+          <button onclick="buyMarketItem(${idx})" ${slot.sold ? "disabled" : ""} class="w-full py-2 rounded-full text-xs font-bold ${slot.sold ? "bg-slate-200 text-slate-500" : "btn-rosegold text-white"}">
+            ${slot.sold ? "已售罄" : `${price} 星辰兑换`}
+          </button>
+        </div>`;
+      }).join("");
+      attach3DTilt(grid);
+    }
+
+    function buyMarketItem(idx) {
+      const slot = state.market.items[idx]; if (!slot || slot.sold) return;
+      const card = cardMap.get(slot.id); const price = RARITY_CONFIG[card.rarity]?.price || 80;
+      if (state.starlight < price) { showToast(`星辰不足，需要 ${price} 星辰`, "warn"); return; }
+      SFX.ssrReveal(); state.starlight -= price; state.stats.starsSpent += price; state.stats.marketBuys++;
+      if (["SSR","UR","MR"].includes(card.rarity)) state.stats.marketHighBuys++;
+      state.owned[card.id] = (state.owned[card.id] || 0) + 1; slot.sold = true;
+      saveState(); updateHeaderAndAltar(); renderMarket(); showToast(`已兑换「${card.name}」！`, "ok");
+    }
+
+    /* ==================== THEME SWITCHER (WITH NON-POLLUTING PREVIEW) ==================== */
+    function applyTheme(themeId) {
+      state.activeTheme = themeId; document.body.setAttribute("data-theme", themeId);
+      document.getElementById("hdrThemeTag").textContent = `v7 典藏看板 · ${MR_THEMES[themeId]?.name || "樱落视觉小说"}`;
+      saveState(); updateDockPill();
+    }
+
+    function openThemeModal() {
+      document.getElementById("themeGrid").innerHTML = Object.values(MR_THEMES).map(t => {
+        const unlocked = !t.ownerId || (state.owned[t.ownerId] || 0) > 0;
+        const active = state.activeTheme === t.id;
+        return `<div class="bg-theme-card bg-white/85 rounded-2xl p-3.5 vn-hairline flex flex-col justify-between gap-2.5 ${active ? "ring-2 ring-pink-500" : ""}">
+          <div>
+            <div class="font-serif-vn font-bold text-sm flex items-center gap-1.5"><span class="w-3 h-3 rounded-full inline-block" style="background:${t.pillColor}"></span><span>${t.name}</span></div>
+            <p class="text-[11px] opacity-75 mt-0.5">${t.desc}</p>
+          </div>
+          <div class="flex gap-1.5">
+            <button onclick="selectTheme('${t.id}', event)" class="flex-1 py-1.5 rounded-full text-xs font-bold ${active ? "bg-pink-100 text-pink-700" : unlocked ? "btn-prism text-white" : "bg-amber-100 text-amber-800"}">
+              ${active ? "当前使用" : unlocked ? "启用主题" : "试用预览"}
+            </button>
+          </div>
+        </div>`;
+      }).join("");
+      openModal("themeModal");
+    }
+
+    function selectTheme(id, ev) {
+      state.stats.themeSwitches++; applyTheme(id); SFX.themeCue(id, ev); openThemeModal(); updateTrophyBadges();
+      showToast(`已切换至「${MR_THEMES[id].name}」主题！`, "ok");
+    }
+
+    /* ==================== ARTWORK BATCH IMPORTER & MANIFEST ==================== */
+    async function handleBatchArtFiles(files) {
+      let matched = 0;
+      for (const f of files) {
+        const fname = f.name.toLowerCase();
+        const isSwimName = /泳装|swim|beach|水着/.test(fname);
+        let target = cardPool.find(c => fname.includes(c.id.toLowerCase()) || fname.includes(c.name.toLowerCase()));
+        if (target) {
+          const slot = (isSwimName || target.rarity === "MR") ? "swim" : "std";
+          await ArtDB.set(`art_${target.id}_${slot}`, f);
+          matched++;
+        }
+      }
+      if (matched) { state.stats.galleryActions++; saveState(); renderShowcase(); renderCurrentTab(); showToast(`成功匹配并保存 ${matched} 张立绘到 IndexedDB！`, "ok"); }
+      else showToast("未匹配到角色名或 ID，请确认文件名包含角色名或 ID", "warn");
+    }
+
+    function exportManifestTemplate() {
+      const obj = {};
+      cardPool.forEach(c => { obj[c.id] = c.rarity === "MR" ? { std: "", swim: ASSET_CONFIG.mrSwimFiles[c.id] || "" } : ""; });
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "cards-art-manifest.json"; a.click();
+      state.stats.galleryActions++; saveState(); updateTrophyBadges();
+      showToast("已导出 2,000 人立绘名录模板 cards-art-manifest.json！", "ok");
+    }
+
+    function saveCdnBase() {
+      state.cdnBase = document.getElementById("cdnBaseInput").value.trim(); saveState();
+      renderShowcase(); showToast("全局图床前缀已保存！", "ok");
+    }
+
+    function importArtManifestText() {
+      try {
+        const parsed = JSON.parse(document.getElementById("artManifestArea").value.trim());
+        Object.assign(state.customArtUrls, parsed);
+        state.stats.galleryActions++; saveState(); renderShowcase(); renderCurrentTab();
+        showToast("立绘映射 JSON 已导入生效！", "ok");
+      } catch { showToast("JSON 格式有误，请检查括号与引号", "warn"); }
+    }
+
+    /* ==================== NAVIGATION, HEADER, TIMERS & EVENTS ==================== */
+    function openModal(id) { const m = document.getElementById(id); m.classList.remove("hidden"); m.classList.add("flex"); }
+    function closeModal(id) { const m = document.getElementById(id); m.classList.add("hidden"); m.classList.remove("flex"); }
+    function openRatesModal() { openModal("ratesModal"); }
+
+    function updateDockPill() {
+      const btn = document.querySelector(`.dock-item[data-tab="${currentTab}"]`), pill = document.getElementById("dockPill");
+      if (!btn || !pill) return;
+      pill.style.width = btn.offsetWidth + "px"; pill.style.transform = `translateX(${btn.offsetLeft}px)`;
+    }
+
+    function switchTab(tab, ev = null) {
+      SFX.themeCue(state.activeTheme, ev); currentTab = tab;
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById(`tab-${tab}`).classList.remove("hidden");
+      document.querySelectorAll(".dock-item").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      updateDockPill(); renderCurrentTab();
+    }
+
+    function renderCurrentTab() {
+      if (currentTab === "altar") { renderShowcase(); updateHeaderAndAltar(); }
+      if (currentTab === "codex") renderCodex();
+      if (currentTab === "market") renderMarket();
+      if (currentTab === "trophies") renderTrophies();
+      if (currentTab === "archive") document.getElementById("cdnBaseInput").value = state.cdnBase || "";
+    }
+
+    function updateHeaderAndAltar() {
+      document.getElementById("hdrPacks").textContent = state.packs;
+      document.getElementById("hdrStarlight").textContent = state.starlight;
+      document.getElementById("hdrProgress").textContent = `图鉴 ${cntOwned()}/2000`;
+      document.getElementById("sfxToggleBtn").textContent = state.sfxOn ? "🎵 音效开" : "🔇 静音";
+
+      const pCur = Math.min(100, state.totalPulls);
+      document.getElementById("pityCountLabel").textContent = state.totalPulls >= 100 ? `已解锁常驻 0.5% (总 ${state.totalPulls} 抽)` : `${pCur} / 100`;
+      document.getElementById("pityBarFill").style.width = `${pCur}%`;
+
+      const today = getTodayStr(), remain = Math.max(0, 3 - (state.dailyGifts.date === today ? state.dailyGifts.claimed : 0));
+      document.getElementById("giftRemain").textContent = remain;
+      document.getElementById("claimGiftBtn").disabled = remain <= 0;
+      updateTrophyBadges();
+    }
+
+    function tickTimers() {
+      const now = Date.now(), el = now - state.lastPackTime;
+      if (el >= PACK_RECHARGE_MS) { const g = Math.floor(el / PACK_RECHARGE_MS); state.packs += g; state.lastPackTime += g * PACK_RECHARGE_MS; saveState(); updateHeaderAndAltar(); }
+      const rp = Math.max(0, PACK_RECHARGE_MS - (now - state.lastPackTime));
+      document.getElementById("hdrTimer").textContent = `${String(Math.floor(rp / 60000)).padStart(2, "0")}:${String(Math.floor((rp % 60000) / 1000)).padStart(2, "0")}`;
+      const rm = Math.max(0, state.market.nextRefresh - now);
+      if (rm === 0 && currentTab === "market") refreshMarket(true);
+      document.getElementById("marketTimer").textContent = `${String(Math.floor(rm / 60000)).padStart(2, "0")}:${String(Math.floor((rm % 60000) / 1000)).padStart(2, "0")}`;
+    }
+
+    function showToast(msg, type = "info") {
+      const box = document.getElementById("toastBox"), el = document.createElement("div");
+      el.className = `${type === "ok" ? "bg-emerald-600/95" : type === "warn" ? "bg-rose-600/95" : "bg-[#5a223b]/95"} text-white text-xs font-semibold px-4 py-2 rounded-full shadow-lg transition-all duration-300 opacity-0 -translate-y-2`;
+      el.textContent = msg; box.appendChild(el);
+      requestAnimationFrame(() => el.classList.remove("opacity-0", "-translate-y-2"));
+      setTimeout(() => { el.classList.add("opacity-0", "-translate-y-2"); setTimeout(() => el.remove(), 300); }, 2600);
+    }
+
+    // Wire Event Listeners
+    document.querySelectorAll(".dock-item").forEach(b => b.addEventListener("click", ev => switchTab(b.dataset.tab, ev)));
+    document.getElementById("openThemeBtn").addEventListener("click", openThemeModal);
+    document.getElementById("sfxToggleBtn").addEventListener("click", () => { state.sfxOn = !state.sfxOn; saveState(); updateHeaderAndAltar(); });
+    document.getElementById("claimGiftBtn").addEventListener("click", () => {
+      const today = getTodayStr(); if (state.dailyGifts.date !== today) state.dailyGifts = { date: today, claimed: 0 };
+      if (state.dailyGifts.claimed >= 3) return;
+      SFX.ssrReveal(); state.dailyGifts.claimed++; state.stats.giftsClaimed++;
+      if (Math.random() > 0.35) { state.packs += 10; showToast("领取每日樱花赠礼：+10 卡包！", "ok"); }
+      else { state.starlight += 200; state.stats.starsEarned += 200; showToast("领取每日樱花赠礼：+200 星辰！", "ok"); }
+      saveState(); updateHeaderAndAltar();
+    });
+    document.getElementById("refreshMarketBtn").addEventListener("click", () => {
+      if (state.starlight < 30) { showToast("星辰不足 30", "warn"); return; }
+      SFX.click(); state.starlight -= 30; state.stats.starsSpent += 30; state.stats.marketRefreshes++; refreshMarket(true); updateHeaderAndAltar();
+    });
+    document.getElementById("searchInput").addEventListener("input", () => { codexPage = 1; renderCodex(); });
+    document.getElementById("studioFilter").addEventListener("change", () => { codexPage = 1; renderCodex(); });
+    document.getElementById("statusFilter").addEventListener("change", () => { codexPage = 1; renderCodex(); });
+    document.querySelectorAll(".rarity-chip").forEach(btn => btn.addEventListener("click", () => {
+      activeRarityFilter = btn.dataset.rarity; codexPage = 1;
+      document.querySelectorAll(".rarity-chip").forEach(b => { const a = b.dataset.rarity === activeRarityFilter; b.classList.toggle("bg-[#b8326a]", a); b.classList.toggle("text-white", a); });
+      renderCodex();
+    }));
+    document.querySelectorAll(".tstatus-chip").forEach(btn => btn.addEventListener("click", () => {
+      activeTrophyStatus = btn.dataset.tstatus;
+      document.querySelectorAll(".tstatus-chip").forEach(b => { const a = b.dataset.tstatus === activeTrophyStatus; b.classList.toggle("bg-[#b8326a]", a); b.classList.toggle("text-white", a); });
+      renderTrophies();
+    }));
+    document.getElementById("prevPageBtn").addEventListener("click", () => { codexPage--; renderCodex(); });
+    document.getElementById("nextPageBtn").addEventListener("click", () => { codexPage++; renderCodex(); });
+    document.getElementById("batchArtFiles").addEventListener("change", e => handleBatchArtFiles(e.target.files));
+    document.getElementById("batchArtFolder").addEventListener("change", e => handleBatchArtFiles(e.target.files));
+    const dz = document.getElementById("artDropZone");
+    dz.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("bg-pink-100/70"); });
+    dz.addEventListener("dragleave", () => dz.classList.remove("bg-pink-100/70"));
+    dz.addEventListener("drop", e => { e.preventDefault(); dz.classList.remove("bg-pink-100/70"); handleBatchArtFiles(e.dataTransfer.files); });
+
+    document.getElementById("exportSaveBtn").addEventListener("click", () => {
+      try {
+        const code = btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+        const area = document.getElementById("saveCodeArea"); area.value = code; area.select(); document.execCommand("copy");
+        showToast("存档码已生成并复制！", "ok");
+      } catch { showToast("导出失败", "warn"); }
+    });
+    document.getElementById("importSaveBtn").addEventListener("click", () => {
+      try {
+        const parsed = JSON.parse(decodeURIComponent(escape(atob(document.getElementById("saveCodeArea").value.trim()))));
+        state = { ...getDefaultState(), ...parsed }; saveState(); applyTheme(state.activeTheme); renderShowcase(); updateHeaderAndAltar(); renderCurrentTab();
+        showToast("存档恢复成功！", "ok");
+      } catch { showToast("存档码无效", "warn"); }
+    });
+    let resetArmed = false;
+    document.getElementById("resetSaveBtn").addEventListener("click", () => {
+      if (!resetArmed) { resetArmed = true; document.getElementById("resetSaveBtn").textContent = "再点一次确认重置"; setTimeout(() => { resetArmed = false; document.getElementById("resetSaveBtn").textContent = "重置全部存档"; }, 3500); return; }
+      localStorage.removeItem(STORAGE_KEY); state = getDefaultState(); saveState(); applyTheme("default"); renderShowcase(); updateHeaderAndAltar(); renderCurrentTab();
+      showToast("存档已重置为全新 50 卡包开局！", "ok");
+    });
+
+    window.addEventListener("resize", () => { resizeCanvases(); updateDockPill(); });
+    window.onload = async function () {
+      resizeCanvases(); initAmbientItems(); animateCanvases();
+      document.getElementById("altarPackSvgMount").innerHTML = getSilhouettePackSVG("altar");
+      attach3DTilt(document.body);
+      await ArtDB.preloadAll();
+      try { const res = await fetch(ASSET_CONFIG.manifestUrl); if (res.ok) externalArtManifest = await res.json(); } catch {}
+      applyTheme(state.activeTheme || "default");
+      initCodexFilters(); refreshMarket(false); renderShowcase(); updateHeaderAndAltar(); updateDockPill();
+      setInterval(tickTimers, 1000); tickTimers();
+    };
+  </script>
+</body>
+</html>
