@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>樱落千缘 · Galgame 盲盒集卡社 v8.1</title>
+<title>樱落千缘 · Galgame 盲盒集卡社 v8.2</title>
 <style>
   :root {
     --bg-1: #fff6fa;
@@ -785,6 +785,237 @@
     box-shadow: 0 10px 24px rgba(0,0,0,0.28); max-width: 90vw; text-align: center;
   }
   #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* ==================== 粒子特效画布 & 屏幕震颤动感 ==================== */
+  #fxCanvas {
+    position: fixed; inset: 0; pointer-events: none; z-index: 140;
+  }
+  body.shake-light { animation: screenShakeLight .24s cubic-bezier(.36,.07,.19,.97); }
+  body.shake-heavy { animation: screenShakeHeavy .42s cubic-bezier(.36,.07,.19,.97); }
+  @keyframes screenShakeLight {
+    0%, 100% { transform: translate3d(0,0,0); }
+    20% { transform: translate3d(-4px, 3px, 0); }
+    45% { transform: translate3d(4px, -3px, 0); }
+    70% { transform: translate3d(-3px, 2px, 0); }
+  }
+  @keyframes screenShakeHeavy {
+    0%, 100% { transform: translate3d(0,0,0); }
+    15% { transform: translate3d(-9px, 6px, 0); }
+    30% { transform: translate3d(8px, -7px, 0); }
+    45% { transform: translate3d(-7px, -4px, 0); }
+    65% { transform: translate3d(6px, 5px, 0); }
+    82% { transform: translate3d(-3px, -2px, 0); }
+  }
+
+  /* ==================== 物理撕卡包舞台（仿《四万分之一》拆包仪式感） ==================== */
+  #ripOverlay {
+    position: fixed; inset: 0; z-index: 105;
+    background: radial-gradient(circle at 50% 42%, #2c152e 0%, #120919 65%, #07040b 100%);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    display: none; flex-direction: column; align-items: center; justify-content: center;
+    padding: 20px 16px; user-select: none; touch-action: none; overflow: hidden;
+  }
+  #ripOverlay.show { display: flex; animation: fadeIn .22s ease; }
+
+  .rip-flash {
+    position: fixed; inset: 0; pointer-events: none; z-index: 115;
+    background: #fff; opacity: 0; transition: opacity .22s ease;
+  }
+  .rip-flash.burst { opacity: 0.92; transition: opacity .05s ease; }
+
+  .rip-header {
+    text-align: center; color: #fff; margin-bottom: 18px; z-index: 2;
+  }
+  .rip-title {
+    font-size: 21px; font-weight: 900; letter-spacing: 1.5px; margin: 0 0 6px;
+    text-shadow: 0 3px 16px rgba(236, 72, 153, 0.55);
+  }
+  .rip-hint {
+    font-size: 13px; color: rgba(255, 232, 246, 0.82); margin: 0;
+  }
+
+  .rip-pack-arena {
+    position: relative; width: 256px; max-width: 72vw; aspect-ratio: 0.72;
+    perspective: 1100px; z-index: 2;
+    animation: packFloatIn .42s cubic-bezier(.22, 1.28, .36, 1);
+  }
+  @keyframes packFloatIn {
+    0% { opacity: 0; transform: translateY(48px) scale(0.82) rotate(-3deg); }
+    100% { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+  }
+  .rip-pack-arena.bursting {
+    animation: packBurstOut .38s cubic-bezier(.22, 1, .36, 1) forwards;
+  }
+  @keyframes packBurstOut {
+    0% { transform: scale(1); opacity: 1; }
+    35% { transform: scale(1.09); opacity: 1; }
+    100% { transform: scale(1.24) translateY(24px); opacity: 0; }
+  }
+
+  /* 卡包外光晕（随撕拉进度和本轮最高罕度变亮） */
+  .rip-aura {
+    position: absolute; inset: -24px; border-radius: 36px; pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 168, 210, 0.55) 0%, transparent 70%);
+    filter: blur(22px); opacity: 0.45; transition: opacity .15s ease;
+  }
+  .rip-pack-arena[data-tier="SR"] .rip-aura { background: radial-gradient(circle, rgba(168, 85, 247, 0.75) 0%, transparent 70%); }
+  .rip-pack-arena[data-tier="SSR"] .rip-aura { background: radial-gradient(circle, rgba(251, 191, 36, 0.88) 0%, transparent 70%); }
+  .rip-pack-arena[data-tier="UR"] .rip-aura { background: radial-gradient(circle, rgba(236, 72, 153, 0.92) 0%, transparent 70%); }
+  .rip-pack-arena[data-tier="MR"] .rip-aura {
+    background: conic-gradient(from 0deg, #fbbf24, #ec4899, #38bdf8, #a855f7, #fbbf24);
+    filter: blur(28px);
+  }
+
+  .rip-pack-body {
+    position: relative; width: 100%; height: 100%;
+    border-radius: 22px;
+    box-shadow: 0 22px 52px rgba(0, 0, 0, 0.62);
+    transform-style: preserve-3d;
+    transition: transform .08s ease-out;
+  }
+
+  /* 撕口内侧透光缝（随着撕拉宽度展开） */
+  .rip-seam-glow {
+    position: absolute; left: 3%; top: 15.5%; height: 16px; width: 0%;
+    border-radius: 999px; z-index: 4; pointer-events: none;
+    background: linear-gradient(90deg, #fff, #ffd7eb, #fff);
+    box-shadow: 0 0 18px 6px rgba(255, 224, 240, 0.9);
+    opacity: 0;
+  }
+  .rip-pack-arena[data-tier="SR"] .rip-seam-glow {
+    background: linear-gradient(90deg, #fff, #c084fc, #fff);
+    box-shadow: 0 0 22px 8px rgba(168, 85, 247, 0.95);
+  }
+  .rip-pack-arena[data-tier="SSR"] .rip-seam-glow {
+    background: linear-gradient(90deg, #fff, #fde047, #f59e0b, #fff);
+    box-shadow: 0 0 26px 10px rgba(251, 191, 36, 1);
+  }
+  .rip-pack-arena[data-tier="UR"] .rip-seam-glow {
+    background: linear-gradient(90deg, #fff, #f472b6, #a855f7, #fff);
+    box-shadow: 0 0 28px 11px rgba(236, 72, 153, 1);
+  }
+  .rip-pack-arena[data-tier="MR"] .rip-seam-glow {
+    background: linear-gradient(90deg, #fef08a, #f472b6, #38bdf8, #c084fc, #fff);
+    box-shadow: 0 0 32px 13px rgba(56, 189, 248, 1);
+  }
+
+  /* 卡包主体下半截（18% ~ 100%） */
+  .rip-lower {
+    position: absolute; inset: 0; border-radius: 22px; overflow: hidden;
+    clip-path: inset(17% 0 0 0 round 0 0 22px 22px);
+    background: linear-gradient(160deg, #fff1f5, #fce0ea);
+    border: 2px solid rgba(244, 206, 145, 0.92);
+    z-index: 2;
+  }
+  /* 卡包可撕顶部封条（0% ~ 17.5%） */
+  .rip-top-foil {
+    position: absolute; inset: 0; border-radius: 22px; overflow: hidden;
+    clip-path: inset(0 0 82.5% 0 round 22px 22px 0 0);
+    background: linear-gradient(160deg, #fff1f5, #fce0ea);
+    border: 2px solid rgba(244, 206, 145, 0.92);
+    transform-origin: 96% 16%;
+    z-index: 5;
+    transition: transform .16s ease-out, opacity .22s ease;
+  }
+  .rip-top-foil.tearing { transition: none; }
+  .rip-top-foil.ripped-off {
+    transition: transform .42s cubic-bezier(.22, 1, .36, 1), opacity .36s ease;
+    transform: translate(110px, -110px) rotate(36deg) scale(0.92) !important;
+    opacity: 0 !important;
+  }
+  /* 铝箔齿痕质感条 */
+  .rip-top-foil::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px;
+    background: repeating-linear-gradient(90deg, rgba(255,255,255,0.45) 0 4px, rgba(212,150,66,0.35) 4px 8px);
+    z-index: 3; pointer-events: none;
+  }
+
+  /* 交互撕拉轨道（覆盖卡包顶部撕口，大触控热区） */
+  .rip-tear-zone {
+    position: absolute; left: -14px; right: -14px; top: 8%; height: 20%;
+    z-index: 10; cursor: grab; display: flex; align-items: center;
+  }
+  .rip-tear-zone:active { cursor: grabbing; }
+  .rip-dashed-line {
+    position: absolute; left: 14px; right: 14px; top: 50%; height: 2px;
+    border-top: 2px dashed rgba(255, 245, 214, 0.95);
+    filter: drop-shadow(0 0 6px rgba(236, 72, 153, 0.8));
+    pointer-events: none;
+  }
+  .rip-handle {
+    position: absolute; left: 6px; top: 50%; transform: translateY(-50%);
+    width: 44px; height: 44px; border-radius: 50%;
+    background: linear-gradient(135deg, #fff8d6, #f59e0b, #ec4899);
+    border: 2.5px solid #fff;
+    box-shadow: 0 4px 18px rgba(236, 72, 153, 0.7), 0 0 0 6px rgba(255,255,255,0.16);
+    display: grid; place-items: center; font-size: 18px; color: #fff;
+    pointer-events: none;
+    animation: handleNudge 1.4s ease-in-out infinite;
+  }
+  .rip-handle.dragging { animation: none; transform: translateY(-50%) scale(1.14); }
+  @keyframes handleNudge {
+    0%, 100% { transform: translate(0, -50%); }
+    50% { transform: translate(12px, -50%); }
+  }
+
+  .rip-progress-wrap {
+    width: 240px; max-width: 72vw; margin-top: 22px; z-index: 2; text-align: center;
+  }
+  .rip-progress-bar {
+    height: 7px; border-radius: 999px; background: rgba(255,255,255,0.16); overflow: hidden;
+  }
+  .rip-progress-fill {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, #f59e0b, #ec4899, #38bdf8);
+    border-radius: 999px; transition: width .06s linear;
+  }
+  .rip-actions {
+    margin-top: 16px; display: flex; gap: 10px; justify-content: center; z-index: 2;
+  }
+
+  /* ==================== 发牌飞入动感 & 翻牌弹性立体 ==================== */
+  .flip-slot {
+    opacity: 0;
+    transform: translateY(34px) scale(0.84) rotate(-2deg);
+    animation: cardDealIn .42s cubic-bezier(.22, 1.18, .36, 1) forwards;
+    animation-delay: var(--deal-delay, 0ms);
+  }
+  @keyframes cardDealIn {
+    0% { opacity: 0; transform: translateY(38px) scale(0.82) rotate(-3deg); }
+    100% { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+  }
+  .flip-slot:active:not(.flipped) .flip-inner {
+    transform: scale(0.93) rotateY(10deg);
+  }
+  .flip-slot.flipped .flip-inner {
+    animation: cardPopBounce .58s cubic-bezier(.22, 1.24, .36, 1) forwards;
+  }
+  @keyframes cardPopBounce {
+    0% { transform: rotateY(0deg) scale(0.94); }
+    45% { transform: rotateY(188deg) scale(1.07); }
+    100% { transform: rotateY(180deg) scale(1); }
+  }
+  .flip-front::after {
+    content: ""; position: absolute; inset: -40%; pointer-events: none; z-index: 4;
+    background: linear-gradient(118deg, transparent 40%, rgba(255,255,255,0.42) 50%, transparent 60%);
+    transform: translateX(-70%);
+  }
+  .flip-slot.flipped .flip-front.r-SSR::after,
+  .flip-slot.flipped .flip-front.r-UR::after,
+  .flip-slot.flipped .flip-front.r-MR::after {
+    animation: holoSweep 2.6s ease-in-out infinite;
+  }
+  @keyframes holoSweep {
+    0%, 55% { transform: translateX(-75%); }
+    100% { transform: translateX(75%); }
+  }
+
+  /* iOS 17.4+ 原生 switch 震动触发器（固定在视口内防页面滚动） */
+  #iosHapticWrap {
+    position: fixed; left: 0; top: 0; width: 1px; height: 1px;
+    opacity: 0.001; overflow: hidden; pointer-events: none; z-index: -1;
+  }
+
 </style>
 </head>
 <body data-theme="sakura">
@@ -803,6 +1034,7 @@
     <div class="pill" title="星尘货币">✨ <span id="stardustVal">0</span></div>
     <div class="pill" title="已收集图鉴">📖 <span id="dexMiniVal">0/2000</span></div>
     <button class="pill pill-btn" id="soundToggleBtn" title="开关抽卡与交互音效">🔊 音效</button>
+    <button class="pill pill-btn" id="hapticToggleBtn" title="开关手机震动与动感反馈">📳 震动</button>
     <button class="pill pill-btn" id="openThemeTopBtn">🎨 主题</button>
   </div>
 </header>
@@ -1064,6 +1296,45 @@
   </div>
 </div>
 
+<canvas id="fxCanvas"></canvas>
+<div class="rip-flash" id="ripFlash"></div>
+<div id="iosHapticWrap" aria-hidden="true">
+  <input type="checkbox" id="iosHapticSwitch" switch />
+  <label id="iosHapticLabel" for="iosHapticSwitch"></label>
+</div>
+
+<!-- 物理撕卡包舞台（仿《四万分之一》滑动撕开体验） -->
+<div id="ripOverlay">
+  <div class="rip-header">
+    <h3 class="rip-title" id="ripTitle">樱花幻梦 · 滑动撕开卡包</h3>
+    <p class="rip-hint" id="ripHint">按住顶部虚线从左向右撕开，感受真实拆包与透光惊喜！</p>
+  </div>
+  <div class="rip-pack-arena" id="ripPackArena" data-tier="N">
+    <div class="rip-aura" id="ripAura"></div>
+    <div class="rip-pack-body" id="ripPackBody">
+      <div class="rip-lower">
+        <img class="pack-cover-img" src="./assets/01_樱落千缘_精修完整卡面.jpg" alt="樱落千缘卡包"
+             onerror="this.style.display='none'" />
+      </div>
+      <div class="rip-seam-glow" id="ripSeamGlow"></div>
+      <div class="rip-top-foil" id="ripTopFoil">
+        <img class="pack-cover-img" src="./assets/01_樱落千缘_精修完整卡面.jpg" alt="卡包顶部封条"
+             onerror="this.style.display='none'" />
+      </div>
+      <div class="rip-tear-zone" id="ripTearZone">
+        <div class="rip-dashed-line"></div>
+        <div class="rip-handle" id="ripHandle">✂️</div>
+      </div>
+    </div>
+  </div>
+  <div class="rip-progress-wrap">
+    <div class="rip-progress-bar"><div class="rip-progress-fill" id="ripProgressFill"></div></div>
+    <div class="rip-actions">
+      <button class="btn-ten" id="quickRipBtn" style="padding:10px 20px;font-size:13px">⚡ 一键速撕</button>
+    </div>
+  </div>
+</div>
+
 <div id="toast"></div>
 
 <script>
@@ -1260,6 +1531,7 @@
   const DEFAULT_STATE = () => ({
     stardust: 3000,
     soundEnabled: true,
+    hapticEnabled: true,
     owned: {}, // id -> { count, level, firstAt }
     mascotId: null,
     mrOutfitMode: {}, // mrId -> 'swimsuit' | 'regular'
@@ -1405,8 +1677,182 @@
       heart() {
         tone(659.25, 0, 0.11, { type: "sine", vol: 0.08, endFreq: 880 });
         tone(987.77, 0.07, 0.16, { type: "sine", vol: 0.07 });
+      },
+      ripTick(progress) {
+        // 铝箔袋撕拉摩擦的清脆颗粒声，音高随撕开进度升高
+        const cutoff = 1800 + progress * 2600;
+        noiseBurst(0, 0.055, 0.075, cutoff);
+        tone(340 + progress * 480, 0, 0.045, { type: "triangle", vol: 0.045, endFreq: 420 + progress * 560 });
+      },
+      ripBurst(topTier) {
+        // 封条彻底撕断时的空气爆裂 + 罕度提示和弦
+        noiseBurst(0, 0.24, 0.12, 2600);
+        tone(180, 0, 0.22, { type: "sine", vol: 0.16, endFreq: 68 });
+        if (topTier === "MR") {
+          [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98, 2093].forEach((f, i) =>
+            tone(f, 0.04 + i * 0.045, 0.55, { type: "triangle", vol: 0.11 })
+          );
+        } else if (topTier === "UR") {
+          [440, 659.25, 880, 1108.73, 1318.5, 1760].forEach((f, i) =>
+            tone(f, 0.04 + i * 0.045, 0.45, { type: "sine", vol: 0.10 })
+          );
+        } else if (topTier === "SSR") {
+          [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) =>
+            tone(f, 0.04 + i * 0.045, 0.36, { type: "triangle", vol: 0.10 })
+          );
+        } else {
+          [523.25, 783.99, 1046.5].forEach((f, i) =>
+            tone(f, 0.04 + i * 0.04, 0.24, { type: "sine", vol: 0.08 })
+          );
+        }
       }
     };
+  })();
+
+  // ==================== 手机震动引擎（Android navigator.vibrate + iOS Safari switch Taptic + 画面微震补偿） ====================
+  const Haptics = (() => {
+    function pulseIOS() {
+      // iOS Safari 17.4+ 支持 <input type="checkbox" switch> 在真实手势中触发原生 Taptic 震动
+      const lbl = document.getElementById("iosHapticLabel");
+      if (!lbl) return;
+      try { lbl.click(); } catch {}
+    }
+    function run(pattern, iosPulses = 1) {
+      if (!state || state.hapticEnabled === false) return;
+      let vibrated = false;
+      if (navigator && typeof navigator.vibrate === "function") {
+        try { vibrated = Boolean(navigator.vibrate(pattern)); } catch {}
+      }
+      if (!vibrated) {
+        // iOS 或不支持 vibrate 的设备，用原生 switch 触发微震（首下同步留在手势栈内）
+        pulseIOS();
+        if (iosPulses > 1) {
+          for (let i = 1; i < Math.min(iosPulses, 4); i++) {
+            setTimeout(pulseIOS, i * 65);
+          }
+        }
+      }
+    }
+    function shake(heavy = false) {
+      const cls = heavy ? "shake-heavy" : "shake-light";
+      document.body.classList.remove("shake-light", "shake-heavy");
+      void document.body.offsetWidth;
+      document.body.classList.add(cls);
+      setTimeout(() => document.body.classList.remove(cls), heavy ? 440 : 260);
+    }
+    return {
+      tap() { run(10, 1); },
+      ripStep() { run(9, 1); },
+      ripBurst(tier) {
+        const high = ["SSR", "UR", "MR"].includes(tier);
+        run(high ? [28, 22, 46, 22, 85] : [20, 18, 36], high ? 3 : 2);
+        shake(high);
+      },
+      flip(rarity) {
+        if (rarity === "N") run(10, 1);
+        else if (rarity === "R") run(18, 1);
+        else if (rarity === "SR") run([18, 22, 30], 1);
+        else if (rarity === "SSR") { run([28, 26, 56], 2); shake(false); }
+        else if (rarity === "UR") { run([36, 26, 44, 26, 85], 3); shake(true); }
+        else if (rarity === "MR") { run([45, 26, 50, 26, 75, 26, 120], 4); shake(true); }
+      },
+      theater(rarity) {
+        if (rarity === "MR") { run([50, 35, 80, 35, 130], 3); shake(true); }
+        else if (rarity === "UR") { run([40, 30, 80], 2); shake(true); }
+        else { run([26, 24, 52], 2); shake(false); }
+      },
+      coin() { run([12, 20, 18], 1); },
+      heart() { run(14, 1); }
+    };
+  })();
+
+  // ==================== Canvas 粒子爆裂引擎（撕包闪爆 + 翻牌喷花） ====================
+  const FX = (() => {
+    const canvas = document.getElementById("fxCanvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    let rafId = null;
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    const PALETTES = {
+      N: ["#e2e8f0", "#cbd5e1", "#f8fafc"],
+      R: ["#38bdf8", "#7dd3fc", "#ffffff"],
+      SR: ["#c084fc", "#a855f7", "#f5d0fe", "#ffffff"],
+      SSR: ["#fde047", "#f59e0b", "#fef08a", "#ffffff"],
+      UR: ["#f472b6", "#ec4899", "#c084fc", "#fde047", "#ffffff"],
+      MR: ["#fbbf24", "#ec4899", "#38bdf8", "#a855f7", "#34d399", "#ffffff"]
+    };
+
+    function loop() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const next = [];
+      for (const p of particles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.g;
+        p.vx *= 0.985;
+        p.rot += p.vr;
+        p.life -= p.decay;
+        if (p.life <= 0) continue;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(1, p.life));
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.color;
+        if (p.shape === "star") {
+          ctx.beginPath();
+          for (let k = 0; k < 5; k++) {
+            const a = (k * 4 * Math.PI) / 5 - Math.PI / 2;
+            const r = p.size;
+            ctx[k === 0 ? "moveTo" : "lineTo"](Math.cos(a) * r, Math.sin(a) * r);
+          }
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.ellipse(0, 0, p.size, p.size * 0.52, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+        next.push(p);
+      }
+      particles = next;
+      if (particles.length) {
+        rafId = requestAnimationFrame(loop);
+      } else {
+        rafId = null;
+      }
+    }
+
+    function burst(x, y, tier = "SR", count = 28, spread = 8.5) {
+      const cols = PALETTES[tier] || PALETTES.SR;
+      for (let i = 0; i < count; i++) {
+        const ang = Math.random() * Math.PI * 2;
+        const spd = (0.35 + Math.random() * 0.85) * spread;
+        particles.push({
+          x, y,
+          vx: Math.cos(ang) * spd,
+          vy: Math.sin(ang) * spd - 2.2,
+          g: 0.16,
+          size: 3.5 + Math.random() * 5.5,
+          rot: Math.random() * Math.PI * 2,
+          vr: -0.18 + Math.random() * 0.36,
+          life: 1.0,
+          decay: 0.016 + Math.random() * 0.018,
+          color: cols[Math.floor(Math.random() * cols.length)],
+          shape: Math.random() < 0.45 ? "star" : "petal"
+        });
+      }
+      if (!rafId) rafId = requestAnimationFrame(loop);
+    }
+
+    return { burst };
   })();
 
   let currentBatch = []; // [{ card, isNew, refund, flipped }]
@@ -1728,9 +2174,213 @@
     if (count === 10 && newCount >= 8) state.stats.tenMostlyNew += 1;
 
     SFX.summon(count === 10);
+    Haptics.tap();
     saveState();
     renderAll();
-    openGachaFlipModal(batch);
+    openRipPackStage(batch);
+  }
+
+  // ==================== 亲手撕卡包交互控制 ====================
+  let pendingRipBatch = null;
+  let ripCompleted = false;
+
+  function getBatchTopTier(batch) {
+    let best = "N";
+    for (const it of batch) {
+      if ((RARITY_ORDER[it.card.rarity] || 1) > (RARITY_ORDER[best] || 1)) {
+        best = it.card.rarity;
+      }
+    }
+    return best;
+  }
+
+  function openRipPackStage(batch) {
+    pendingRipBatch = batch;
+    ripCompleted = false;
+    const topTier = getBatchTopTier(batch);
+    const ov = document.getElementById("ripOverlay");
+    const arena = document.getElementById("ripPackArena");
+    const foil = document.getElementById("ripTopFoil");
+    const seam = document.getElementById("ripSeamGlow");
+    const handle = document.getElementById("ripHandle");
+    const fill = document.getElementById("ripProgressFill");
+    const aura = document.getElementById("ripAura");
+
+    arena.className = "rip-pack-arena";
+    arena.setAttribute("data-tier", topTier);
+    foil.className = "rip-top-foil";
+    foil.style.transform = "";
+    foil.style.opacity = "";
+    seam.style.width = "0%";
+    seam.style.opacity = "0";
+    handle.className = "rip-handle";
+    handle.style.left = "6px";
+    fill.style.width = "0%";
+    aura.style.opacity = "0.45";
+
+    const isTen = batch.length === 10;
+    document.getElementById("ripTitle").textContent = isTen
+      ? "🌸 十连典藏卡包 · 滑动撕开封条"
+      : "🎴 单抽命运卡包 · 滑动撕开封条";
+    document.getElementById("ripHint").textContent =
+      "从左向右划过顶部虚线，撕开铝箔感受透光与震动！";
+
+    ov.classList.add("show");
+  }
+
+  function finishRipPack() {
+    if (ripCompleted || !pendingRipBatch) return;
+    ripCompleted = true;
+
+    const batch = pendingRipBatch;
+    const topTier = getBatchTopTier(batch);
+    const ov = document.getElementById("ripOverlay");
+    const arena = document.getElementById("ripPackArena");
+    const foil = document.getElementById("ripTopFoil");
+    const seam = document.getElementById("ripSeamGlow");
+    const fill = document.getElementById("ripProgressFill");
+    const flash = document.getElementById("ripFlash");
+
+    fill.style.width = "100%";
+    seam.style.width = "94%";
+    seam.style.opacity = "1";
+    foil.classList.remove("tearing");
+    foil.classList.add("ripped-off");
+
+    SFX.ripBurst(topTier);
+    Haptics.ripBurst(topTier);
+
+    const rect = arena.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height * 0.22;
+    const pCount = topTier === "MR" ? 85 : topTier === "UR" ? 65 : topTier === "SSR" ? 50 : 32;
+    FX.burst(cx, cy, topTier, pCount, topTier === "MR" ? 13 : 10);
+
+    flash.classList.add("burst");
+    setTimeout(() => flash.classList.remove("burst"), 160);
+    setTimeout(() => arena.classList.add("bursting"), 140);
+
+    setTimeout(() => {
+      ov.classList.remove("show");
+      arena.classList.remove("bursting");
+      openGachaFlipModal(batch);
+    }, 460);
+  }
+
+  function setupRipInteractions() {
+    const zone = document.getElementById("ripTearZone");
+    const arena = document.getElementById("ripPackArena");
+    const body = document.getElementById("ripPackBody");
+    const foil = document.getElementById("ripTopFoil");
+    const seam = document.getElementById("ripSeamGlow");
+    const handle = document.getElementById("ripHandle");
+    const fill = document.getElementById("ripProgressFill");
+    const aura = document.getElementById("ripAura");
+
+    let dragging = false;
+    let startX = 0;
+    let progress = 0;
+    let lastTickBucket = 0;
+    let zoneWidth = 240;
+
+    function applyProgress(p) {
+      progress = Math.max(0, Math.min(1, p));
+      const pct = (progress * 100).toFixed(1);
+      fill.style.width = `${pct}%`;
+      handle.style.left = `${6 + progress * (zoneWidth - 56)}px`;
+      seam.style.width = `${Math.min(94, progress * 98)}%`;
+      seam.style.opacity = String(Math.min(1, progress * 1.4));
+      aura.style.opacity = String(0.45 + progress * 0.55);
+
+      // 物理撕拉变形：顶部封条向右上掀起，包身轻微紧绷晃动
+      const liftY = -progress * 28;
+      const rot = progress * 16;
+      const shiftX = progress * 18;
+      foil.style.transform = `translate(${shiftX.toFixed(1)}px, ${liftY.toFixed(1)}px) rotate(${rot.toFixed(1)}deg)`;
+      const jitter = Math.sin(progress * 45) * (progress * 2.2);
+      body.style.transform = `scale(${(1 + progress * 0.04).toFixed(3)}) rotate(${(jitter * 0.5).toFixed(2)}deg)`;
+
+      // 每撕开 8% 触发一次颗粒撕纸声 + 细微震动
+      const bucket = Math.floor(progress * 12);
+      if (bucket > lastTickBucket) {
+        lastTickBucket = bucket;
+        SFX.ripTick(progress);
+        Haptics.ripStep();
+        const r = zone.getBoundingClientRect();
+        const tier = arena.getAttribute("data-tier") || "N";
+        FX.burst(r.left + 20 + progress * (r.width - 40), r.top + r.height * 0.5, tier, 5, 4.2);
+      }
+
+      if (progress >= 0.88) {
+        dragging = false;
+        body.style.transform = "";
+        finishRipPack();
+      }
+    }
+
+    function onStart(clientX) {
+      if (ripCompleted) return;
+      dragging = true;
+      const rect = zone.getBoundingClientRect();
+      zoneWidth = Math.max(180, rect.width);
+      startX = clientX - progress * (zoneWidth - 56);
+      lastTickBucket = Math.floor(progress * 12);
+      foil.classList.add("tearing");
+      handle.classList.add("dragging");
+      SFX.click();
+      Haptics.tap();
+    }
+
+    function onMove(clientX) {
+      if (!dragging || ripCompleted) return;
+      const delta = clientX - startX;
+      applyProgress(delta / Math.max(140, zoneWidth - 56));
+    }
+
+    function onEnd() {
+      if (!dragging || ripCompleted) return;
+      dragging = false;
+      foil.classList.remove("tearing");
+      handle.classList.remove("dragging");
+      body.style.transform = "";
+      if (progress >= 0.68) {
+        finishRipPack();
+      } else {
+        // 没撕够则弹性回弹
+        progress = 0;
+        lastTickBucket = 0;
+        foil.style.transform = "";
+        seam.style.width = "0%";
+        seam.style.opacity = "0";
+        handle.style.left = "6px";
+        fill.style.width = "0%";
+        aura.style.opacity = "0.45";
+      }
+    }
+
+    zone.addEventListener("pointerdown", e => {
+      e.preventDefault();
+      try { zone.setPointerCapture(e.pointerId); } catch {}
+      onStart(e.clientX);
+    });
+    zone.addEventListener("pointermove", e => {
+      if (!dragging) return;
+      e.preventDefault();
+      onMove(e.clientX);
+    });
+    zone.addEventListener("pointerup", onEnd);
+    zone.addEventListener("pointercancel", onEnd);
+
+    document.getElementById("quickRipBtn").addEventListener("click", () => {
+      if (ripCompleted) return;
+      // 快速自动滑完撕开，同样保留撕拉与爆裂爽感
+      let step = 0;
+      const iv = setInterval(() => {
+        step += 1;
+        applyProgress(step / 6);
+        if (step >= 6 || ripCompleted) clearInterval(iv);
+      }, 36);
+    });
   }
 
   function openGachaFlipModal(batch) {
@@ -1745,7 +2395,7 @@
       const imgUrl = getCardImageUrl(item.card);
       const fallbackUrl = makeSvgPlaceholder(item.card.name, r);
       return `
-        <div class="flip-slot ${glowClass}" data-idx="${idx}">
+        <div class="flip-slot ${glowClass}" data-idx="${idx}" style="--deal-delay:${idx * 55}ms">
           <div class="flip-inner">
             <div class="flip-face flip-back ${hintClass}">
               <img class="pack-cover-img" src="${PACK_COVER_URL}" alt="卡背"
@@ -1806,6 +2456,8 @@
       }
 
       SFX.theaterCue(r);
+      Haptics.theater(r);
+      FX.burst(window.innerWidth / 2, window.innerHeight * 0.44, r, r === "MR" ? 65 : r === "UR" ? 45 : 30, 9.5);
 
       // 极短防误触保护（SSR 380ms / UR 520ms / MR 620ms），之后严格等待玩家点击任意位置才进入下一步
       let canProceed = false;
@@ -1845,6 +2497,13 @@
     item.flipped = true;
     slot.classList.add("flipped");
     SFX.flip(item.card.rarity);
+    Haptics.flip(item.card.rarity);
+    const sRect = slot.getBoundingClientRect();
+    const rTier = item.card.rarity;
+    if (["SR", "SSR", "UR", "MR"].includes(rTier)) {
+      const cnt = rTier === "MR" ? 48 : rTier === "UR" ? 36 : rTier === "SSR" ? 26 : 14;
+      FX.burst(sRect.left + sRect.width / 2, sRect.top + sRect.height / 2, rTier, cnt, rTier === "MR" ? 10 : 7.5);
+    }
     state.stats.cardsFlipped += 1;
     saveState();
     updateTopbarAndStats();
@@ -1955,6 +2614,7 @@
     frame.addEventListener("click", e => {
       state.stats.mascotClicks += 1;
       SFX.heart();
+      Haptics.heart();
       const bonus = 5;
       addStardust(bonus, true);
       state.stats.mascotDust += bonus;
@@ -2349,6 +3009,7 @@
     saveState();
     renderAll();
     SFX.coin();
+    Haptics.coin();
     if (card.rarity === "MR" && res.isNew) {
       showToast(`👑 成功直购 MR「${card.name}」，已同步解锁专属主题「${card.themeName}」！`);
     } else {
@@ -2402,6 +3063,7 @@
     saveState();
     renderAll();
     SFX.coin();
+    Haptics.coin();
     showToast(`🏆 领取「${def.name} · ${STAGE_NAMES[st.claimed]}」奖励 +${reward} 星尘！`);
   }
 
@@ -2432,6 +3094,7 @@
     saveState();
     renderAll();
     SFX.coin();
+    Haptics.coin();
     showToast(`✨ 一键领取了 ${totalStages} 项奖杯里程碑，共获得 +${totalDust} 星尘！`);
   }
 
@@ -2512,6 +3175,8 @@
 
     const sBtn = document.getElementById("soundToggleBtn");
     if (sBtn) sBtn.textContent = state.soundEnabled === false ? "🔇 静音" : "🔊 音效";
+    const hBtn = document.getElementById("hapticToggleBtn");
+    if (hBtn) hBtn.textContent = state.hapticEnabled === false ? "📴 关震" : "📳 震动";
 
     const today = new Date().toISOString().slice(0, 10);
     const ckBtn = document.getElementById("dailyCheckinBtn");
@@ -2552,6 +3217,15 @@
       updateTopbarAndStats();
       if (state.soundEnabled) SFX.click();
       showToast(state.soundEnabled ? "🔊 已开启抽卡与交互音效" : "🔇 已静音");
+    });
+
+    // 震动动感总开关
+    document.getElementById("hapticToggleBtn").addEventListener("click", () => {
+      state.hapticEnabled = state.hapticEnabled === false ? true : false;
+      saveState();
+      updateTopbarAndStats();
+      if (state.hapticEnabled) Haptics.tap();
+      showToast(state.hapticEnabled ? "📳 已开启震动与动感反馈" : "📴 已关闭震动反馈");
     });
 
     // 底部导航切换
@@ -2605,6 +3279,7 @@
       saveState();
       renderAll();
       SFX.coin();
+      Haptics.coin();
       showToast("🎁 每日签到成功！获赠 +1,200 星尘！");
     });
 
@@ -2728,6 +3403,7 @@
     });
 
     setupMascotInteractions();
+    setupRipInteractions();
   }
 
   // ==================== 飘落樱花 Canvas ====================

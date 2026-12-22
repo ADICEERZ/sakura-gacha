@@ -321,26 +321,6 @@
       "quote": "来自《魔法使之夜》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_29049",
-      "name": "鲁格·贝奥武夫",
-      "work": "《魔法使之夜》",
-      "studio": "TypeMoon",
-      "year": 2012,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/c5/02/29049_crt_D4E4Y.jpg",
-      "quote": "来自《魔法使之夜》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_71752",
-      "name": "罗宾",
-      "work": "《魔法使之夜》",
-      "studio": "TypeMoon",
-      "year": 2012,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/c0/55/71752_crt_vEe2D.jpg",
-      "quote": "来自《魔法使之夜》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_5",
       "name": "一之濑琴美",
       "work": "《CLANNAD》",
@@ -448,16 +428,6 @@
       "year": 2004,
       "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/47/5a/14218_crt_8m9s0.jpg",
-      "quote": "来自《CLANNAD》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41985",
-      "name": "牡丹",
-      "work": "《CLANNAD》",
-      "studio": "key",
-      "year": 2004,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/86/50/41985_crt_WUbxQ.jpg",
       "quote": "来自《CLANNAD》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -611,16 +581,6 @@
       "quote": "来自《夏日口袋》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_61459",
-      "name": "稻荷",
-      "work": "《夏日口袋》",
-      "studio": "key",
-      "year": 2018,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/44/9f/61459_crt_79M9D.jpg",
-      "quote": "来自《夏日口袋》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_72528",
       "name": "空门蓝",
       "work": "《夏日口袋》",
@@ -648,26 +608,6 @@
       "year": 2018,
       "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/19/50/172886_crt_zGpgT.jpg",
-      "quote": "来自《夏日口袋》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_175824",
-      "name": "久岛鹭",
-      "work": "《夏日口袋》",
-      "studio": "key",
-      "year": 2018,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/d6/5a/175824_crt_mc6p1.jpg",
-      "quote": "来自《夏日口袋》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_181356",
-      "name": "鸣濑瞳",
-      "work": "《夏日口袋》",
-      "studio": "key",
-      "year": 2018,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f0/5f/181356_crt_UOiO3.jpg",
       "quote": "来自《夏日口袋》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -738,36 +678,6 @@
       "year": 2011,
       "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/22/eb/43025_crt_ohIWR.jpg?r=1467493844",
-      "quote": "来自《Rewrite》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43026",
-      "name": "琪比摩斯",
-      "work": "《Rewrite》",
-      "studio": "key",
-      "year": 2011,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e6/bc/43026_crt_E26om.jpg?r=1467494280",
-      "quote": "来自《Rewrite》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43027",
-      "name": "吉耳",
-      "work": "《Rewrite》",
-      "studio": "key",
-      "year": 2011,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f8/3a/43027_crt_Hcgtr.jpg?r=1467494654",
-      "quote": "来自《Rewrite》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43028",
-      "name": "帕尼",
-      "work": "《Rewrite》",
-      "studio": "key",
-      "year": 2011,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/63/4b/43028_crt_OPhHd.jpg?r=1467494836",
       "quote": "来自《Rewrite》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -961,26 +871,6 @@
       "quote": "来自《eden* They were only two, on the planet.》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_10729",
-      "name": "夏目",
-      "work": "《eden* They were only two, on the planet.》",
-      "studio": "minori",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/04/bd/10729_crt_KY889.jpg?r=1376005726",
-      "quote": "来自《eden* They were only two, on the planet.》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_10730",
-      "name": "塔野真夜",
-      "work": "《eden* They were only two, on the planet.》",
-      "studio": "minori",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/b1/8a/10730_crt_u09mg.jpg?r=1376005678",
-      "quote": "来自《eden* They were only two, on the planet.》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_20956",
       "name": "足利茶茶丸",
       "work": "《装甲恶鬼村正》",
@@ -1041,16 +931,6 @@
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_24565",
-      "name": "舞殿宫·春熙亲王",
-      "work": "《装甲恶鬼村正》",
-      "studio": "Nitro+",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/d1/86/24565_crt_U6I6g.jpg",
-      "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_24566",
       "name": "永仓纱代",
       "work": "《装甲恶鬼村正》",
@@ -1091,16 +971,6 @@
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_24580",
-      "name": "风魔小太郎",
-      "work": "《装甲恶鬼村正》",
-      "studio": "Nitro+",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/81/56/24580_crt_ql7dU.jpg",
-      "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_24588",
       "name": "冈部樱子",
       "work": "《装甲恶鬼村正》",
@@ -1111,26 +981,6 @@
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_24594",
-      "name": "锻造雷弹",
-      "work": "《装甲恶鬼村正》",
-      "studio": "Nitro+",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/fe/30/24594_crt_8br1e.jpg",
-      "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_25965",
-      "name": "瑞阳",
-      "work": "《装甲恶鬼村正》",
-      "studio": "Nitro+",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/ab/4a/25965_crt_8HSe5.jpg",
-      "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_47338",
       "name": "大鸟花枝",
       "work": "《装甲恶鬼村正》",
@@ -1138,16 +988,6 @@
       "year": 2009,
       "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/75/21/47338_crt_c8sw9.jpg",
-      "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_47344",
-      "name": "金神／魔王尊",
-      "work": "《装甲恶鬼村正》",
-      "studio": "Nitro+",
-      "year": 2009,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/2f/bd/47344_crt_KKmMh.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -1208,16 +1048,6 @@
       "year": 2004,
       "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/7a/a1/12262_crt_Ub110.jpg",
-      "quote": "来自《Fate/stay night》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_15075",
-      "name": "藤村大河",
-      "work": "《Fate/stay night》",
-      "studio": "Type-Moon",
-      "year": 2004,
-      "rarity": "SSR",
-      "image": "https://lain.bgm.tv/pic/crt/l/a2/7d/15075_crt_xiuqB.jpg",
       "quote": "来自《Fate/stay night》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -1506,7 +1336,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/17/6d/28728_crt_T337k.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1516,7 +1346,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/90/ca/28729_crt_WUHIU.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1526,7 +1356,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/55/b0/28730_crt_aJMjN.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1536,7 +1366,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/2c/1a/28731_crt_0GUVK.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1546,7 +1376,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/69/88/28733_crt_N9699.jpg?r=1638435444",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1556,7 +1386,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/81/d5/29015_crt_S1ikM.jpg?r=1421162363",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1566,7 +1396,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/0f/8c/33610_crt_W8481.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1576,7 +1406,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/4f/65/92579_crt_0Q3SC.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1586,7 +1416,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/4a/9c/92582_crt_gSGad.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1596,7 +1426,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/fc/15/92586_crt_s1RR7.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1606,7 +1436,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/6a/0a/92587_crt_2VlRb.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1616,7 +1446,7 @@
       "work": "《Muv-Luv Alternative》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/22/e8/92588_crt_1Rx1x.jpg",
       "quote": "来自《Muv-Luv Alternative》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1626,7 +1456,7 @@
       "work": "《夏日口袋 REFLECTION BLUE》",
       "studio": "key",
       "year": 2020,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/43/c3/73834_crt_a2CxC.jpg?r=1726452078",
       "quote": "来自《夏日口袋 REFLECTION BLUE》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1636,18 +1466,8 @@
       "work": "《超级弹丸论破2 再见了绝望学园》",
       "studio": "推理",
       "year": 2012,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/8e/9c/12887_crt_hchbB.jpg?r=1534940092",
-      "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_18027",
-      "name": "黑白熊",
-      "work": "《超级弹丸论破2 再见了绝望学园》",
-      "studio": "推理",
-      "year": 2012,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f3/d2/18027_crt_J5gu2.jpg",
       "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -1656,7 +1476,7 @@
       "work": "《超级弹丸论破2 再见了绝望学园》",
       "studio": "推理",
       "year": 2012,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/a4/76/18038_crt_TM9ca.jpg?r=1535009572",
       "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1666,7 +1486,7 @@
       "work": "《超级弹丸论破2 再见了绝望学园》",
       "studio": "推理",
       "year": 2012,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/74/b7/18043_crt_Nm9M4.jpg?r=1534933104",
       "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1676,7 +1496,7 @@
       "work": "《超级弹丸论破2 再见了绝望学园》",
       "studio": "推理",
       "year": 2012,
-      "rarity": "SR",
+      "rarity": "SSR",
       "image": "https://lain.bgm.tv/pic/crt/l/62/d8/18045_crt_E6PT7.jpg?r=1534933007",
       "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
     },
@@ -1738,16 +1558,6 @@
       "year": 2012,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/2a/51/18055_crt_2TTTv.jpg?r=1534933827",
-      "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_18056",
-      "name": "黑白美/兔美",
-      "work": "《超级弹丸论破2 再见了绝望学园》",
-      "studio": "推理",
-      "year": 2012,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/3a/0e/18056_crt_y7yYI.jpg?r=1534933476",
       "quote": "来自《超级弹丸论破2 再见了绝望学园》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -1881,196 +1691,6 @@
       "quote": "来自《弹丸论破 希望的学园和绝望高中生》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_18237",
-      "name": "灭族者翔",
-      "work": "《弹丸论破 希望的学园和绝望高中生》",
-      "studio": "推理",
-      "year": 2010,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/cc/d1/18237_crt_ldb36.jpg?r=1377409651",
-      "quote": "来自《弹丸论破 希望的学园和绝望高中生》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_35592",
-      "name": "高卷杏",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/d6/48/35592_crt_F9Jfj.jpg?r=1462456692",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_35593",
-      "name": "摩尔加纳",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/ce/97/35593_crt_883mc.jpg?r=1462456665",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41512",
-      "name": "新岛真",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/a4/40/41512_crt_z0Xz0.jpg?r=1463431745",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41515",
-      "name": "佐仓双叶",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e9/b4/41515_crt_rCwNU.jpg?r=1463431702",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41520",
-      "name": "奥村春",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/b9/4c/41520_crt_4ihKI.jpg?r=1463432377",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41521",
-      "name": "卡萝莉娜",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/4b/a5/41521_crt_vWbwY.jpg?r=1472451971",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41522",
-      "name": "芮丝汀娜",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/3a/8f/41522_crt_Y3oBP.jpg?r=1472451829",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41523",
-      "name": "新岛冴",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/88/79/41523_crt_EDEF6.jpg?r=1718955670",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42555",
-      "name": "武见妙",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/63/ad/42555_crt_nb5dD.jpg?r=1718962941",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43477",
-      "name": "明智吾郎",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/04/a4/43477_crt_aDrdc.jpg?r=1473008743",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43504",
-      "name": "御船千早",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/75/5e/43504_crt_5x099.jpg?r=1718954523",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43505",
-      "name": "大宅一子",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/02/64/43505_crt_DzdhG.jpg?r=1718954907",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43508",
-      "name": "川上贞代",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e6/01/43508_crt_fDBRp.jpg?r=1718954847",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43510",
-      "name": "东乡一二三",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/53/28/43510_crt_267b2.jpg?r=1718955184",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_58433",
-      "name": "铃井志帆",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/68/fa/58433_crt_1ZPwz.jpg",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_102247",
-      "name": "一色若叶",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f0/58/102247_crt_Nx95q.jpg",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_143657",
-      "name": "拉雯妲",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/71/63/143657_crt_P6060.jpg?r=1718958526",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_188287",
-      "name": "亚尔达拜特",
-      "work": "《女神异闻录5》",
-      "studio": "女神异闻录",
-      "year": 2016,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/48/0e/188287_crt_5zzep.jpg",
-      "quote": "来自《女神异闻录5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_59775",
       "name": "小黑",
       "work": "《樱花、萌放。-as the Night's, Reincarnation-》",
@@ -2179,256 +1799,6 @@
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/6e/d8/12280_crt_0jj8a.jpg",
       "quote": "来自《星之梦》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_397",
-      "name": "绫里千寻",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/2e/72/397_crt_JZlGc.jpg?r=1467823152",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_398",
-      "name": "绫里真宵",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/af/47/398_crt_OxeeQ.jpg?r=1467823084",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_40586",
-      "name": "松竹梅世",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/62/b5/40586_crt_6L6Ct.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41103",
-      "name": "高日美佳",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/5d/93/41103_crt_8d6Zp.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41105",
-      "name": "绫里舞子",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/37/43/41105_crt_ZeZd3.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41108",
-      "name": "大场熏",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e9/ba/41108_crt_EFHB0.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41111",
-      "name": "姬神樱",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/b7/c6/41111_crt_h81M1.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_41915",
-      "name": "大泽木夏美",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/92/70/41915_crt_q29pP.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43362",
-      "name": "间宫由美子",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/12/93/43362_crt_Zk9is.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43418",
-      "name": "飞弹",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/df/75/43418_crt_9OGNq.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43419",
-      "name": "小百合",
-      "work": "《逆转裁判》",
-      "studio": "逆转裁判",
-      "year": 2001,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/c1/f2/43419_crt_1sPgP.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_399",
-      "name": "绫里春美",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/63/22/399_crt_5R8iJ.jpg?r=1532847064",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_404",
-      "name": "狩魔冥",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/81/43/404_crt_B9MbJ.jpg?r=1467823640",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42896",
-      "name": "须须木真子",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/ca/8e/42896_crt_2A7BS.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42900",
-      "name": "绫里贵美子",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/38/e4/42900_crt_OW09B.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42914",
-      "name": "华宫雾绪",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/82/64/42914_crt_MQGRv.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43824",
-      "name": "美柳千奈美",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/3c/95/43824_crt_AGv1R.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43826",
-      "name": "彩芽",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/c1/88/43826_crt_4ls20.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44552",
-      "name": "天杉希华",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/5e/ac/44552_crt_5n5K6.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44554",
-      "name": "毒岛黑兵卫",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/51/b8/44554_crt_Ur974.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44562",
-      "name": "鹿羽怨美",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/13/bb/44562_crt_PFrpI.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44565",
-      "name": "小池惠子",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/99/d7/44565_crt_RXrlr.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44569",
-      "name": "美柳勇希",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/41/21/44569_crt_77MiV.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_44571",
-      "name": "毗忌尼",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/b7/46/44571_crt_D7dNu.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_77213",
-      "name": "天流斋绘里守",
-      "work": "《逆转裁判3》",
-      "studio": "逆转裁判",
-      "year": 2004,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/46/ce/77213_crt_jqrJG.jpg",
-      "quote": "来自《逆转裁判3》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "bgm_35456",
@@ -2761,16 +2131,6 @@
       "quote": "来自《星空列车与白的旅行》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_90101",
-      "name": "黑猫",
-      "work": "《星空列车与白的旅行》",
-      "studio": "Galgame",
-      "year": 2020,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/cd/46/90101_crt_030y4.jpg",
-      "quote": "来自《星空列车与白的旅行》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_14275",
       "name": "琳奈",
       "work": "《幽灵诡计》",
@@ -2788,16 +2148,6 @@
       "year": 2010,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/4e/d0/14276_crt_TtT7J.jpg",
-      "quote": "来自《幽灵诡计》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_14278",
-      "name": "库内里",
-      "work": "《幽灵诡计》",
-      "studio": "巧舟",
-      "year": 2010,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f7/64/14278_crt_CEx45.jpg",
       "quote": "来自《幽灵诡计》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -3141,46 +2491,6 @@
       "quote": "来自《海猫鸣泣之时》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_42901",
-      "name": "叶中和香",
-      "work": "《逆转裁判2》",
-      "studio": "逆转裁判",
-      "year": 2002,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/38/cf/42901_crt_OtmnR.jpg",
-      "quote": "来自《逆转裁判2》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42904",
-      "name": "绫里供子",
-      "work": "《逆转裁判2》",
-      "studio": "逆转裁判",
-      "year": 2002,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/5f/1d/42904_crt_G5T5T.jpg",
-      "quote": "来自《逆转裁判2》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42907",
-      "name": "立见里香",
-      "work": "《逆转裁判2》",
-      "studio": "逆转裁判",
-      "year": 2002,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/0a/05/42907_crt_ux0uL.jpg",
-      "quote": "来自《逆转裁判2》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_42915",
-      "name": "天野由利惠",
-      "work": "《逆转裁判2》",
-      "studio": "逆转裁判",
-      "year": 2002,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e8/34/42915_crt_8Q7ES.jpg",
-      "quote": "来自《逆转裁判2》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_358",
       "name": "神北小毬",
       "work": "《Little Busters! EX》",
@@ -3268,16 +2578,6 @@
       "year": 2008,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/cd/ec/54491_crt_3Dt8A.jpg",
-      "quote": "来自《Little Busters! EX》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_101996",
-      "name": "多鲁基",
-      "work": "《Little Busters! EX》",
-      "studio": "key",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/57/3d/101996_crt_y4k1X.jpg?r=1634913180",
       "quote": "来自《Little Busters! EX》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -3448,46 +2748,6 @@
       "year": 2020,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/ba/24/75860_crt_ahhAi.jpg",
-      "quote": "来自《丸子与银河龙》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_87113",
-      "name": "紧急食品",
-      "work": "《丸子与银河龙》",
-      "studio": "Galgame",
-      "year": 2020,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/a8/da/87113_crt_nN3AJ.jpg",
-      "quote": "来自《丸子与银河龙》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_87115",
-      "name": "阿斯塔录",
-      "work": "《丸子与银河龙》",
-      "studio": "Galgame",
-      "year": 2020,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/79/b4/87115_crt_zeSR7.jpg",
-      "quote": "来自《丸子与银河龙》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_87116",
-      "name": "艾尔·骷髅",
-      "work": "《丸子与银河龙》",
-      "studio": "Galgame",
-      "year": 2020,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/1e/f7/87116_crt_pLvMo.jpg?r=1605340542",
-      "quote": "来自《丸子与银河龙》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_87142",
-      "name": "咚斯葛洛",
-      "work": "《丸子与银河龙》",
-      "studio": "Galgame",
-      "year": 2020,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e8/1b/87142_crt_U5boV.jpg?r=1605410949",
       "quote": "来自《丸子与银河龙》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -3681,16 +2941,6 @@
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_37130",
-      "name": "戏骸",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/74/1e/37130_crt_LL9si.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_38981",
       "name": "毛利照",
       "work": "《战国兰斯》",
@@ -3801,16 +3051,6 @@
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_189483",
-      "name": "八岐大蛇",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/fc/6c/189483_crt_R882f.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_189492",
       "name": "阿树姬",
       "work": "《战国兰斯》",
@@ -3818,16 +3058,6 @@
       "year": 2006,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/19/b3/189492_crt_ZNBM2.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189496",
-      "name": "德川家康",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/7c/3e/189496_crt_TPKgR.jpg",
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -3881,16 +3111,6 @@
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_189597",
-      "name": "坂本龙马",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f8/21/189597_crt_BGZD4.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_189691",
       "name": "川之江美弥",
       "work": "《战国兰斯》",
@@ -3928,56 +3148,6 @@
       "year": 2006,
       "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/be/b7/189717_crt_o90J8.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189729",
-      "name": "本多忠胜",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/19/b1/189729_crt_8MBB9.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189730",
-      "name": "服部半藏",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/96/86/189730_crt_HuqhH.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189737",
-      "name": "酒井忠次",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/de/35/189737_crt_L5BeK.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189738",
-      "name": "井伊直政",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e5/f4/189738_crt_fKBbt.jpg",
-      "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_189742",
-      "name": "榊原康政",
-      "work": "《战国兰斯》",
-      "studio": "alicesoft",
-      "year": 2006,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/6f/08/189742_crt_Gf5iw.jpg",
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -4481,16 +3651,6 @@
       "quote": "来自《死月妖花～四月八日～》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_92543",
-      "name": "新村绘梨花",
-      "work": "《死月妖花～四月八日～》",
-      "studio": "悬疑",
-      "year": 2019,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/8d/8f/92543_crt_nqn74.jpg?r=1615752300",
-      "quote": "来自《死月妖花～四月八日～》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_92545",
       "name": "新村茅萱",
       "work": "《死月妖花～四月八日～》",
@@ -4681,16 +3841,6 @@
       "quote": "来自《灰色的果实》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_27587",
-      "name": "喵美尔",
-      "work": "《灰色的果实》",
-      "studio": "Galgame",
-      "year": 2011,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/0a/55/27587_crt_rm694.jpg",
-      "quote": "来自《灰色的果实》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_28112",
       "name": "入巢沙里菜",
       "work": "《灰色的果实》",
@@ -4851,252 +4001,12 @@
       "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_98516",
-      "name": "主人公",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/36/a9/98516_crt_ZBP1w.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98518",
-      "name": "帕里斯",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/21/37/98518_crt_Djll2.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98519",
-      "name": "妮露",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/eb/33/98519_crt_J456u.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98520",
-      "name": "拉邦",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e6/94/98520_crt_1iqCO.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98521",
-      "name": "希冯",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/4c/07/98521_crt_SyiOI.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98522",
-      "name": "艾尔森",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/d3/7d/98522_crt_iIIsx.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98523",
-      "name": "芙兰",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/33/c1/98523_crt_JGLq2.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98524",
-      "name": "泰蕾莎",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/e5/0b/98524_crt_dFFNb.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98525",
-      "name": "梅罗达克",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/00/ca/98525_crt_nORAT.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98664",
-      "name": "秋娜",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/87/5d/98664_crt_icail.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98665",
-      "name": "泰奥罗",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/1d/9a/98665_crt_VU593.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98666",
-      "name": "奥哈拉",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/cb/89/98666_crt_30hlA.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98667",
-      "name": "卡穆罗",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/aa/89/98667_crt_K6sGw.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98670",
-      "name": "阿妲",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/06/20/98670_crt_SzzZF.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98671",
-      "name": "泽派克",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "SR",
-      "image": "https://lain.bgm.tv/pic/crt/l/f3/ca/98671_crt_m2Xcq.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98673",
-      "name": "狄尼洛斯",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/22/e8/98673_crt_k116q.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98674",
-      "name": "平戈",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/27/1a/98674_crt_kJsKZ.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98676",
-      "name": "古斯坦",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/6f/ff/98676_crt_gcRDr.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98677",
-      "name": "巴鲁斯穆斯",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/11/46/98677_crt_igl0G.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98679",
-      "name": "巴夏",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/e4/24/98679_crt_k7s3z.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98682",
-      "name": "金色猫",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/1a/0d/98682_crt_W0M0S.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98685",
-      "name": "夜种王",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a3/6a/98685_crt_8R9p9.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98686",
-      "name": "尤利娅",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/40/fc/98686_crt_l38Y4.jpg",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_98687",
-      "name": "迪多斯",
-      "work": "《Ruina 废都物语》",
-      "studio": "RPG",
-      "year": 2008,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/cc/0d/98687_crt_0q35R.jpg?r=1626781506",
-      "quote": "来自《Ruina 废都物语》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_12967",
       "name": "白河萤",
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/03/b4/12967_crt_3Jg7b.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5106,7 +4016,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/a3/8c/14016_crt_jjass.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5116,7 +4026,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/63/03/16184_crt_5N5oL.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5126,7 +4036,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/92/d1/20702_crt_VarKk.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5136,7 +4046,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/ad/9b/23187_crt_uPO8k.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5146,7 +4056,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/81/9d/25373_crt_Xy7WI.jpg",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5156,7 +4066,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/e4/99/50762_crt_gagzR.jpg?r=1485848249",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5166,7 +4076,7 @@
       "work": "《秋之回忆2》",
       "studio": "KID",
       "year": 2001,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b1/8d/52706_crt_N48Ks.jpg?r=1490652243",
       "quote": "来自《秋之回忆2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5176,7 +4086,7 @@
       "work": "《白色相簿2 幸福的彼端》",
       "studio": "Galgame",
       "year": 2012,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/fb/f7/14469_crt_2S8QS.jpg",
       "quote": "来自《白色相簿2 幸福的彼端》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5186,7 +4096,7 @@
       "work": "《白色相簿2 幸福的彼端》",
       "studio": "Galgame",
       "year": 2012,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/fd/bd/14470_crt_DJSiW.jpg",
       "quote": "来自《白色相簿2 幸福的彼端》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5196,7 +4106,7 @@
       "work": "《白色相簿2 幸福的彼端》",
       "studio": "Galgame",
       "year": 2012,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b7/82/14471_crt_aX79z.jpg",
       "quote": "来自《白色相簿2 幸福的彼端》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5206,7 +4116,7 @@
       "work": "《白色相簿2 幸福的彼端》",
       "studio": "Galgame",
       "year": 2012,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/7c/d0/21671_crt_zOXZP.jpg",
       "quote": "来自《白色相簿2 幸福的彼端》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5216,7 +4126,7 @@
       "work": "《白色相簿2 幸福的彼端》",
       "studio": "Galgame",
       "year": 2012,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/24/d7/21939_crt_33rx0.jpg",
       "quote": "来自《白色相簿2 幸福的彼端》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5226,7 +4136,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/3d/cd/46923_crt_V7Nrg.jpg?r=1543752596",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5236,7 +4146,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/a8/ce/47200_crt_CiblO.jpg?r=1543754369",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5246,7 +4156,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/ad/45/47205_crt_hXr65.jpg?r=1543755215",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5256,7 +4166,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/26/e0/47207_crt_0nRH6.jpg?r=1543754939",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5266,7 +4176,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/30/42/47208_crt_6PgSD.jpg?r=1543753736",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5276,7 +4186,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/70/37/47209_crt_GxNKx.jpg?r=1543754137",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5286,7 +4196,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/0c/1a/47212_crt_PG4P0.jpg?r=1543753235",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5296,18 +4206,8 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c2/09/47213_crt_QOWGz.jpg?r=1543752662",
-      "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_48416",
-      "name": "黑白熊仔",
-      "work": "《新弹丸论破V3 大家的自相残杀新学期》",
-      "studio": "弹丸论破",
-      "year": 2017,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/be/91/48416_crt_O2xoo.jpg",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5316,7 +4216,7 @@
       "work": "《新弹丸论破V3 大家的自相残杀新学期》",
       "studio": "弹丸论破",
       "year": 2017,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/55/1f/67549_crt_0069j.jpg?r=1543762660",
       "quote": "来自《新弹丸论破V3 大家的自相残杀新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5326,7 +4226,7 @@
       "work": "《甜蜜女友2+》",
       "studio": "Galgame",
       "year": 2023,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/01/a6/74097_crt_YvD84.jpg",
       "quote": "来自《甜蜜女友2+》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5336,7 +4236,7 @@
       "work": "《甜蜜女友2+》",
       "studio": "Galgame",
       "year": 2023,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/af/e5/74098_crt_8zcbN.jpg",
       "quote": "来自《甜蜜女友2+》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5346,7 +4246,7 @@
       "work": "《甜蜜女友2+》",
       "studio": "Galgame",
       "year": 2023,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/ac/a1/74099_crt_zNZn4.jpg",
       "quote": "来自《甜蜜女友2+》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5356,7 +4256,7 @@
       "work": "《甜蜜女友2+》",
       "studio": "Galgame",
       "year": 2023,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/6f/b6/122300_crt_46J4H.jpg",
       "quote": "来自《甜蜜女友2+》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5366,7 +4266,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/a0/2f/379_NQVui.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5376,7 +4276,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/bc/a8/380_sRNgw.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5386,7 +4286,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/00/ec/381_5J09W.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5396,7 +4296,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/4f/6f/382_ASeVb.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5406,7 +4306,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/05/84/384_fqEHc.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5416,7 +4316,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/dc/91/385_ecRvN.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5426,7 +4326,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/d9/fc/388_0CpRy.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5436,18 +4336,8 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c8/6a/389_z2s56.jpg",
-      "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_390",
-      "name": "恩利尔",
-      "work": "《I/O》",
-      "studio": "中泽工",
-      "year": 2006,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a0/1a/390_dnU2o.jpg",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5456,7 +4346,7 @@
       "work": "《I/O》",
       "studio": "中泽工",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/5a/4b/391_hiekM.jpg?r=1615879295",
       "quote": "来自《I/O》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5466,7 +4356,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b8/22/1065_crt_a4TcC.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5476,7 +4366,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c5/25/1066_crt_F0IqJ.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5486,7 +4376,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/dd/dd/1067_crt_d5q6I.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5496,7 +4386,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/a8/99/1068_crt_XHYLV.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5506,7 +4396,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/a5/fb/1069_crt_QV0v7.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5516,7 +4406,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/36/d3/1070_crt_PcW9z.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5526,7 +4416,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/d5/f0/1071_crt_rO14r.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5536,18 +4426,8 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/fb/1f/1072_crt_D1ZSl.jpg",
-      "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_1073",
-      "name": "结城千岁",
-      "work": "《遥仰凰华》",
-      "studio": "Galgame",
-      "year": 2006,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/e6/92/1073_crt_ky3aK.jpg?r=1734229503",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5556,18 +4436,8 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/2f/48/1074_crt_GNVz7.jpg?r=1734229427",
-      "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_1075",
-      "name": "莉妲",
-      "work": "《遥仰凰华》",
-      "studio": "Galgame",
-      "year": 2006,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/6e/4f/1075_crt_T72m7.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5576,7 +4446,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b7/b4/77758_crt_q737E.jpg",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5586,7 +4456,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/7d/0c/77923_crt_ZwPK5.jpg?r=1593108578",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5596,7 +4466,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/65/5d/131019_crt_6v026.jpg?r=1734229351",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5606,7 +4476,7 @@
       "work": "《遥仰凰华》",
       "studio": "Galgame",
       "year": 2006,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/cc/79/131020_crt_868Og.jpg?r=1734229277",
       "quote": "来自《遥仰凰华》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5616,18 +4486,8 @@
       "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
       "studio": "竜騎士07",
       "year": 2021,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/11/59/10817_crt_62Di3.jpg?r=1677579169",
-      "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_10818",
-      "name": "右代宫理御",
-      "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
-      "studio": "竜騎士07",
-      "year": 2021,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/8f/9a/10818_crt_0iIM5.jpg?r=1677579388",
       "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5636,7 +4496,7 @@
       "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
       "studio": "竜騎士07",
       "year": 2021,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/e6/3e/91466_crt_5wwDb.jpg?r=1677579663",
       "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5646,7 +4506,7 @@
       "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
       "studio": "竜騎士07",
       "year": 2021,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/fc/e6/126073_crt_2MZZ8.jpg?r=1677579803",
       "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5656,28 +4516,8 @@
       "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
       "studio": "竜騎士07",
       "year": 2021,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c8/d4/126074_crt_rl92T.jpg?r=1677579816",
-      "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_126075",
-      "name": "赛帕尔",
-      "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
-      "studio": "竜騎士07",
-      "year": 2021,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/c9/7e/126075_crt_DYLyf.jpg?r=1677579831",
-      "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_126076",
-      "name": "芙尔芙尔",
-      "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
-      "studio": "竜騎士07",
-      "year": 2021,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/ac/24/126076_crt_tFRT0.jpg?r=1677579841",
       "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -5686,7 +4526,7 @@
       "work": "《海猫鸣泣之时咲～猫箱和梦想的交响曲～》",
       "studio": "竜騎士07",
       "year": 2021,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/4c/f4/163718_crt_YzhvI.jpg",
       "quote": "来自《海猫鸣泣之时咲～猫箱和梦想的交响曲～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5696,7 +4536,7 @@
       "work": "《Fate/hollow ataraxia》",
       "studio": "Type-Moon",
       "year": 2005,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/f5/46/299_crt_80DuN.jpg",
       "quote": "来自《Fate/hollow ataraxia》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5706,7 +4546,7 @@
       "work": "《Fate/hollow ataraxia》",
       "studio": "Type-Moon",
       "year": 2005,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/f8/af/300_crt_WwGqi.jpg",
       "quote": "来自《Fate/hollow ataraxia》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5716,7 +4556,7 @@
       "work": "《Fate/hollow ataraxia》",
       "studio": "Type-Moon",
       "year": 2005,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/43/6b/15026_crt_3qv53.jpg?r=1566720464",
       "quote": "来自《Fate/hollow ataraxia》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5726,39 +4566,9 @@
       "work": "《Fate/hollow ataraxia》",
       "studio": "Type-Moon",
       "year": 2005,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/03/31/63213_crt_uslYD.jpg",
       "quote": "来自《Fate/hollow ataraxia》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_411",
-      "name": "宝月茜",
-      "work": "《逆转裁判：复苏的逆转》",
-      "studio": "逆转裁判",
-      "year": 2005,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/0c/fb/411_crt_6QiT3.jpg",
-      "quote": "来自《逆转裁判：复苏的逆转》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_43148",
-      "name": "宝月巴",
-      "work": "《逆转裁判：复苏的逆转》",
-      "studio": "逆转裁判",
-      "year": 2005,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/2c/9a/43148_crt_Wk4K8.jpg",
-      "quote": "来自《逆转裁判：复苏的逆转》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_63252",
-      "name": "市之谷响华",
-      "work": "《逆转裁判：复苏的逆转》",
-      "studio": "逆转裁判",
-      "year": 2005,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/55/b2/63252_crt_unt69.jpg",
-      "quote": "来自《逆转裁判：复苏的逆转》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "bgm_22546",
@@ -5766,7 +4576,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/5e/47/22546_crt_OYTgU.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5776,7 +4586,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/9d/5b/22547_crt_5cB7x.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5786,7 +4596,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c9/6c/22548_crt_z9HE4.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5796,7 +4606,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/33/c9/22549_crt_pBUIB.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5806,7 +4616,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/59/84/22550_crt_42wk1.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5816,7 +4626,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/76/c3/22551_crt_N5hsz.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5826,7 +4636,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/d6/72/22552_crt_0li7S.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5836,7 +4646,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/2c/d3/22553_crt_iCMSP.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5846,7 +4656,7 @@
       "work": "《FLOWERS 春篇》",
       "studio": "百合",
       "year": 2014,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/31/95/22554_crt_Op5Oo.jpg",
       "quote": "来自《FLOWERS 春篇》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5856,7 +4666,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/90/dd/69219_crt_Wjco5.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5866,7 +4676,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/cc/ca/69220_crt_A0Ncx.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5876,7 +4686,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/db/bd/70088_crt_NBLOB.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5886,7 +4696,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/72/6e/70091_crt_Uedo4.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5896,7 +4706,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/da/05/71034_crt_JJ3IX.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5906,7 +4716,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/7d/47/71036_crt_HuYug.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5916,7 +4726,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b8/f7/71037_crt_rdtyY.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5926,7 +4736,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/4c/de/71040_crt_3mqMD.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5936,7 +4746,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/7e/52/71042_crt_1fzHW.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5946,7 +4756,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/b0/82/71044_crt_01ySw.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5956,7 +4766,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/56/6e/71046_crt_1mcrZ.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5966,7 +4776,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/1e/6f/71048_crt_Qw0Cd.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5976,7 +4786,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/9b/f0/71049_crt_UzddR.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5986,7 +4796,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/24/fc/71052_crt_6l9dt.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -5996,7 +4806,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/be/bd/71056_crt_1miMH.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6006,7 +4816,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/9c/69/71059_crt_8CzdI.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6016,7 +4826,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/0f/2a/74101_crt_EskKX.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6026,7 +4836,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/6c/e0/75715_crt_wJB73.jpg?r=1606145703",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6036,7 +4846,7 @@
       "work": "《火焰之纹章 风花雪月》",
       "studio": "Switch",
       "year": 2019,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/9f/7f/123434_crt_mElgX.jpg",
       "quote": "来自《火焰之纹章 风花雪月》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6046,18 +4856,8 @@
       "work": "《海市蜃楼之馆 -A Requiem for Innocence-》",
       "studio": "Galgame",
       "year": 2015,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/3c/65/86788_crt_66E7o.jpg?r=1604468727",
-      "quote": "来自《海市蜃楼之馆 -A Requiem for Innocence-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_86791",
-      "name": "伊梅恩",
-      "work": "《海市蜃楼之馆 -A Requiem for Innocence-》",
-      "studio": "Galgame",
-      "year": 2015,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a6/32/86791_crt_115n5.jpg?r=1604469459",
       "quote": "来自《海市蜃楼之馆 -A Requiem for Innocence-》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -6066,7 +4866,7 @@
       "work": "《寒蝉鸣泣之时》",
       "studio": "Galgame",
       "year": 2004,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/4c/d6/2427_crt_Xap2T.jpg?r=1602214027",
       "quote": "来自《寒蝉鸣泣之时》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6076,7 +4876,7 @@
       "work": "《寒蝉鸣泣之时》",
       "studio": "Galgame",
       "year": 2004,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/9b/69/3186_crt_Le3aS.jpg?r=1602213857",
       "quote": "来自《寒蝉鸣泣之时》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6086,7 +4886,7 @@
       "work": "《寒蝉鸣泣之时》",
       "studio": "Galgame",
       "year": 2004,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/6e/26/3188_crt_3vvIg.jpg?r=1602214055",
       "quote": "来自《寒蝉鸣泣之时》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6096,7 +4896,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/ac/88/35098_crt_YpWeV.jpg?r=1470749462",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6106,7 +4906,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/c6/78/35099_crt_U3gKx.jpg",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6116,7 +4916,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/62/92/35100_crt_34Hc4.jpg?r=1470749290",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6126,7 +4926,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/fb/4d/35101_crt_eaCNW.jpg?r=1470748922",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6136,7 +4936,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/d2/b4/35590_crt_WA9a5.jpg?r=1472138177",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6146,7 +4946,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/0d/e9/35965_crt_nZ9Ii.jpg?r=1470751161",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6156,7 +4956,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/12/23/35969_crt_OTwvn.jpg?r=1470749837",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6166,18 +4966,8 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/be/aa/35970_crt_3K0gl.jpg?r=1472138001",
-      "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_36232",
-      "name": "可可波",
-      "work": "《传颂之物-二人之白皇-》",
-      "studio": "传颂之物",
-      "year": 2016,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/74/d0/36232_crt_52tO7.jpg?r=1446914916",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -6186,7 +4976,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/3e/d5/36982_crt_7088m.jpg?r=1451063403",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6196,7 +4986,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/bf/cc/37883_crt_zUrSI.jpg?r=1452348593",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6206,7 +4996,7 @@
       "work": "《传颂之物-二人之白皇-》",
       "studio": "传颂之物",
       "year": 2016,
-      "rarity": "R",
+      "rarity": "SR",
       "image": "https://lain.bgm.tv/pic/crt/l/34/b2/44228_crt_TYazm.jpg?r=1470749199",
       "quote": "来自《传颂之物-二人之白皇-》的命运邂逅，很高兴能与你相遇。"
     },
@@ -6271,16 +5061,6 @@
       "quote": "来自《Hira Hira Hihiru》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_150217",
-      "name": "千種絹江",
-      "work": "《Hira Hira Hihiru》",
-      "studio": "瀬戸口廉也",
-      "year": 2023,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/01/cb/150217_crt_em3M2.jpg",
-      "quote": "来自《Hira Hira Hihiru》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_151291",
       "name": "佐藤鶴子",
       "work": "《Hira Hira Hihiru》",
@@ -6288,16 +5068,6 @@
       "year": 2023,
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/ec/59/151291_crt_rx481.jpg",
-      "quote": "来自《Hira Hira Hihiru》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_151292",
-      "name": "美代",
-      "work": "《Hira Hira Hihiru》",
-      "studio": "瀬戸口廉也",
-      "year": 2023,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/fe/55/151292_crt_G8ERf.jpg",
       "quote": "来自《Hira Hira Hihiru》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -6391,16 +5161,6 @@
       "quote": "来自《Kanon》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_109870",
-      "name": "皮洛",
-      "work": "《Kanon》",
-      "studio": "key",
-      "year": 1999,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/ca/05/109870_crt_3CMUP.jpg?r=1650655259",
-      "quote": "来自《Kanon》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_134067",
       "name": "银花",
       "work": "《GINKA》",
@@ -6438,16 +5198,6 @@
       "year": 2023,
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/81/18/138221_crt_XV79l.jpg?r=1694770888",
-      "quote": "来自《GINKA》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_138224",
-      "name": "贡太",
-      "work": "《GINKA》",
-      "studio": "Galgame",
-      "year": 2023,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/31/a0/138224_crt_IgGjg.jpg",
       "quote": "来自《GINKA》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -6881,16 +5631,6 @@
       "quote": "来自《幻灵镇魂曲》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_1169",
-      "name": "莉兹·加兰德",
-      "work": "《幻灵镇魂曲》",
-      "studio": "虚渊玄",
-      "year": 2012,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a0/73/1169_crt_vXdnV.jpg",
-      "quote": "来自《幻灵镇魂曲》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_1174",
       "name": "藤枝美绪",
       "work": "《幻灵镇魂曲》",
@@ -6961,16 +5701,6 @@
       "quote": "来自《AI：梦境档案》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_70977",
-      "name": "真津下真弓",
-      "work": "《AI：梦境档案》",
-      "studio": "打越鋼太郎",
-      "year": 2019,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/41/0d/70977_crt_LIS2q.jpg?r=1563781945",
-      "quote": "来自《AI：梦境档案》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_112351",
       "name": "土居亜麻芽",
       "work": "《AI：梦境档案》",
@@ -6999,226 +5729,6 @@
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/0b/10/40768_crt_y5VLa.jpg",
       "quote": "来自《120日元之冬》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_59655",
-      "name": "尼娅",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/86/e1/59655_crt_ZlN11.jpg?r=1754914903",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_68036",
-      "name": "梅莉亚",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/61/e4/68036_crt_phOAM.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_106138",
-      "name": "弥央",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/52/04/106138_crt_2cAkd.jpg?r=1661627900",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_106139",
-      "name": "兰兹",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/d5/c3/106139_crt_b59E6.jpg?r=1644996954",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_106140",
-      "name": "优妮",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/1e/94/106140_crt_YYi3H.jpg?r=1644449628",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_106141",
-      "name": "泰恩",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/1b/6c/106141_crt_CZBWr.jpg?r=1644449327",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_106142",
-      "name": "圣奈",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/fd/09/106142_crt_E1sb6.jpg?r=1644501343",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109784",
-      "name": "艾赛尔",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/db/cd/109784_crt_Anqd1.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109785",
-      "name": "石动",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/b0/b6/109785_crt_36p2e.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109786",
-      "name": "神南火",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/55/f7/109786_crt_tPt16.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109787",
-      "name": "盖尔尼卡·范戴姆",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/f8/90/109787_crt_j5hjr.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109788",
-      "name": "里克",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/34/1e/109788_crt_k75N5.jpg?r=1682071771",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_109789",
-      "name": "玛娜娜",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/74/1d/109789_crt_47sK1.jpg?r=1657334212",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_112949",
-      "name": "让叶",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/ca/b5/112949_crt_EDfdB.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_112950",
-      "name": "泽恩",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/56/74/112950_crt_80E2E.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_112951",
-      "name": "鲁迪",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/e1/b1/112951_crt_3B6oa.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_112952",
-      "name": "新名",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a8/b5/112952_crt_siq7X.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_113394",
-      "name": "格雷",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a5/b6/113394_crt_DDGIH.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_113689",
-      "name": "亚榭菈",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/e8/80/113689_crt_CXvvY.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_123693",
-      "name": "美雅",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/cb/a0/123693_crt_Krfbu.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_123694",
-      "name": "奈美",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/78/07/123694_crt_qk402.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_222186",
-      "name": "迦具夜",
-      "work": "《异度神剑3》",
-      "studio": "JRPG",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/a2/f9/222186_crt_1xX8h.jpg",
-      "quote": "来自《异度神剑3》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "bgm_23402",
@@ -8051,86 +6561,6 @@
       "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_168646",
-      "name": "小森健",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/01/30/168646_crt_34mOH.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_168648",
-      "name": "鱼丸",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/44/ba/168648_crt_5rz72.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_182484",
-      "name": "敦泽诚",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/53/69/182484_crt_k8e8a.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_182485",
-      "name": "总羽凑",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/13/df/182485_crt_7VmMV.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_209832",
-      "name": "速川穗乃夏",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/43/d2/209832_crt_AIVSd.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_209833",
-      "name": "守屋绘美",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/e5/22/209833_crt_dYfMf.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_209834",
-      "name": "敦泽豪",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/c7/6f/209834_crt_2osM6.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_210305",
-      "name": "白渡勇美",
-      "work": "《anemoi -アネモイ-》",
-      "studio": "Galgame",
-      "year": 2026,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/db/6b/210305_crt_cZzKq.jpg",
-      "quote": "来自《anemoi -アネモイ-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_41014",
       "name": "露莉亚",
       "work": "《碧蓝幻想 Relink》",
@@ -8601,16 +7031,6 @@
       "quote": "来自《黑羊镇》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_112562",
-      "name": "卡洛塔",
-      "work": "《黑羊镇》",
-      "studio": "瀬戸口廉也",
-      "year": 2022,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/60/92/112562_crt_9bJnw.jpg",
-      "quote": "来自《黑羊镇》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_117527",
       "name": "熨田樱",
       "work": "《黑羊镇》",
@@ -8881,36 +7301,6 @@
       "quote": "来自《播种之谣》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_154380",
-      "name": "姉姫",
-      "work": "《播种之谣》",
-      "studio": "Galgame",
-      "year": 2024,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/00/22/154380_crt_d8a8R.jpg",
-      "quote": "来自《播种之谣》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_154381",
-      "name": "妹姫",
-      "work": "《播种之谣》",
-      "studio": "Galgame",
-      "year": 2024,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/30/a5/154381_crt_CHHyr.jpg",
-      "quote": "来自《播种之谣》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_154384",
-      "name": "望盐",
-      "work": "《播种之谣》",
-      "studio": "Galgame",
-      "year": 2024,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/fc/1a/154384_crt_9OPX1.jpg",
-      "quote": "来自《播种之谣》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_122459",
       "name": "爱丽丝",
       "work": "《离开的人们》",
@@ -9071,16 +7461,6 @@
       "quote": "来自《在这苍穹展翅》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_136383",
-      "name": "帽子",
-      "work": "《在这苍穹展翅》",
-      "studio": "Galgame",
-      "year": 2012,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/7c/ae/136383_crt_G8Z8J.jpg?r=1693007700",
-      "quote": "来自《在这苍穹展翅》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_59480",
       "name": "墨小菊",
       "work": "《三色△绘恋》",
@@ -9148,16 +7528,6 @@
       "year": 2012,
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/56/a9/38792_crt_cF7AF.jpg?r=1489938799",
-      "quote": "来自《极限脱出ADV 善人死亡》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_38795",
-      "name": "零3世",
-      "work": "《极限脱出ADV 善人死亡》",
-      "studio": "打越钢太郎",
-      "year": 2012,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/2c/71/38795_crt_zzFJP.jpg",
       "quote": "来自《极限脱出ADV 善人死亡》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -9231,16 +7601,6 @@
       "quote": "来自《纯白交响曲 SANA EDITION》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "bgm_14710",
-      "name": "熊喵",
-      "work": "《纯白交响曲 SANA EDITION》",
-      "studio": "Galgame",
-      "year": 2023,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/2c/90/14710_crt_51H5A.jpg",
-      "quote": "来自《纯白交响曲 SANA EDITION》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "bgm_127628",
       "name": "福永叶子",
       "work": "《灵视异闻 FILE23 本所七大不可思议》",
@@ -9268,16 +7628,6 @@
       "year": 2023,
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/81/45/127631_crt_M3qzp.jpg",
-      "quote": "来自《灵视异闻 FILE23 本所七大不可思议》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_129341",
-      "name": "指引人",
-      "work": "《灵视异闻 FILE23 本所七大不可思议》",
-      "studio": "悬疑",
-      "year": 2023,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/66/af/129341_crt_JC2x2.jpg",
       "quote": "来自《灵视异闻 FILE23 本所七大不可思议》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -9378,16 +7728,6 @@
       "year": 2019,
       "rarity": "R",
       "image": "https://lain.bgm.tv/pic/crt/l/83/ae/74215_crt_4gFgz.jpg",
-      "quote": "来自《Christmas Tina -泡沫冬景-》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "bgm_74219",
-      "name": "蒂娜",
-      "work": "《Christmas Tina -泡沫冬景-》",
-      "studio": "片岡とも",
-      "year": 2019,
-      "rarity": "R",
-      "image": "https://lain.bgm.tv/pic/crt/l/39/5f/74219_crt_92uL2.jpg",
       "quote": "来自《Christmas Tina -泡沫冬景-》的命运邂逅，很高兴能与你相遇。"
     },
     {
@@ -11451,26 +9791,6 @@
       "quote": "来自《海猫鸣泣之时散》的命运邂逅，很高兴能与你相遇。"
     },
     {
-      "id": "vndb_c3942",
-      "name": "綾里千尋",
-      "work": "《逆转裁判》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2001,
-      "rarity": "R",
-      "image": "https://t.vndb.org/ch/39/188839.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "vndb_c3944",
-      "name": "綾里真宵",
-      "work": "《逆转裁判》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2001,
-      "rarity": "R",
-      "image": "https://t.vndb.org/ch/75/95675.jpg",
-      "quote": "来自《逆转裁判》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
       "id": "vndb_c3507",
       "name": "川神百代",
       "work": "《认真和我谈恋爱！！》",
@@ -11506,7 +9826,7 @@
       "work": "《认真和我谈恋爱！！》",
       "studio": "Minato Soft",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/82/85882.jpg",
       "quote": "来自《认真和我谈恋爱！！》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11516,7 +9836,7 @@
       "work": "《Little Busters!》",
       "studio": "Key",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/49/37049.jpg",
       "quote": "来自《Little Busters!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11526,7 +9846,7 @@
       "work": "《Little Busters!》",
       "studio": "Key",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/51/37051.jpg",
       "quote": "来自《Little Busters!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11536,7 +9856,7 @@
       "work": "《Little Busters!》",
       "studio": "Key",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/38/37038.jpg",
       "quote": "来自《Little Busters!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11546,7 +9866,7 @@
       "work": "《Little Busters!》",
       "studio": "Key",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/39/37039.jpg",
       "quote": "来自《Little Busters!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11556,7 +9876,7 @@
       "work": "《Little Busters!》",
       "studio": "Key",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/52/37052.jpg",
       "quote": "来自《Little Busters!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11566,7 +9886,7 @@
       "work": "《极限脱出 9小时9人9扇门》",
       "studio": "Chunsoft Co., Ltd.",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/88/71688.jpg",
       "quote": "来自《极限脱出 9小时9人9扇门》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11576,7 +9896,7 @@
       "work": "《极限脱出 9小时9人9扇门》",
       "studio": "Chunsoft Co., Ltd.",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/34/22234.jpg",
       "quote": "来自《极限脱出 9小时9人9扇门》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11586,7 +9906,7 @@
       "work": "《新枪弹辩驳V3 大家自相残杀的新学期》",
       "studio": "Spike Chunsoft Co., Ltd.",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/77/65577.jpg",
       "quote": "来自《新枪弹辩驳V3 大家自相残杀的新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11596,7 +9916,7 @@
       "work": "《新枪弹辩驳V3 大家自相残杀的新学期》",
       "studio": "Spike Chunsoft Co., Ltd.",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/91/65991.jpg",
       "quote": "来自《新枪弹辩驳V3 大家自相残杀的新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11606,7 +9926,7 @@
       "work": "《新枪弹辩驳V3 大家自相残杀的新学期》",
       "studio": "Spike Chunsoft Co., Ltd.",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/73/66473.jpg",
       "quote": "来自《新枪弹辩驳V3 大家自相残杀的新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11616,7 +9936,7 @@
       "work": "《新枪弹辩驳V3 大家自相残杀的新学期》",
       "studio": "Spike Chunsoft Co., Ltd.",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/78/65578.jpg",
       "quote": "来自《新枪弹辩驳V3 大家自相残杀的新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11626,7 +9946,7 @@
       "work": "《新枪弹辩驳V3 大家自相残杀的新学期》",
       "studio": "Spike Chunsoft Co., Ltd.",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/79/65579.jpg",
       "quote": "来自《新枪弹辩驳V3 大家自相残杀的新学期》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11636,7 +9956,7 @@
       "work": "《时空轮回》",
       "studio": "KID",
       "year": 2002,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/92/119992.jpg",
       "quote": "来自《时空轮回》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11646,7 +9966,7 @@
       "work": "《时空轮回》",
       "studio": "KID",
       "year": 2002,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/91/119991.jpg",
       "quote": "来自《时空轮回》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11656,7 +9976,7 @@
       "work": "《时空轮回》",
       "studio": "KID",
       "year": 2002,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/90/119990.jpg",
       "quote": "来自《时空轮回》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11666,7 +9986,7 @@
       "work": "《你和她和她的恋爱。》",
       "studio": "NITRO PLUS",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/60/33760.jpg",
       "quote": "来自《你和她和她的恋爱。》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11676,7 +9996,7 @@
       "work": "《Rewrite》",
       "studio": "Key",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/08/12908.jpg",
       "quote": "来自《Rewrite》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11686,7 +10006,7 @@
       "work": "《寒蝉鸣泣之时解》",
       "studio": "07th Expansion",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/10/113110.jpg",
       "quote": "来自《寒蝉鸣泣之时解》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11696,7 +10016,7 @@
       "work": "《寒蝉鸣泣之时解》",
       "studio": "07th Expansion",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/02/113102.jpg",
       "quote": "来自《寒蝉鸣泣之时解》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11706,7 +10026,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/61/149361.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11716,7 +10036,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/59/149359.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11726,7 +10046,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/60/149360.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11736,7 +10056,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/64/149364.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11746,7 +10066,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/62/149362.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11756,7 +10076,7 @@
       "work": "《壳之少女》",
       "studio": "Innocent Grey",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/57/149357.jpg",
       "quote": "来自《壳之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11766,19 +10086,9 @@
       "work": "《水仙》",
       "studio": "Stage-nana",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/03/46503.jpg",
       "quote": "来自《水仙》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "vndb_c14355",
-      "name": "綾里春美",
-      "work": "《逆转裁判2》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2002,
-      "rarity": "N",
-      "image": "https://t.vndb.org/ch/41/189141.jpg",
-      "quote": "来自《逆转裁判2》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "vndb_c191",
@@ -11786,7 +10096,7 @@
       "work": "《车轮之国，向日葵的少女》",
       "studio": "AKABEiSOFT2",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/96/75996.jpg",
       "quote": "来自《车轮之国，向日葵的少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11796,7 +10106,7 @@
       "work": "《车轮之国，向日葵的少女》",
       "studio": "AKABEiSOFT2",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/93/75993.jpg",
       "quote": "来自《车轮之国，向日葵的少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11806,7 +10116,7 @@
       "work": "《车轮之国，向日葵的少女》",
       "studio": "AKABEiSOFT2",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/92/75992.jpg",
       "quote": "来自《车轮之国，向日葵的少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11816,7 +10126,7 @@
       "work": "《苍之彼方的四重奏》",
       "studio": "sprite",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/12/28112.jpg",
       "quote": "来自《苍之彼方的四重奏》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11826,7 +10136,7 @@
       "work": "《苍之彼方的四重奏》",
       "studio": "sprite",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/14/28114.jpg",
       "quote": "来自《苍之彼方的四重奏》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11836,7 +10146,7 @@
       "work": "《Chaos;Head》",
       "studio": "NITRO PLUS",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/16/4716.jpg",
       "quote": "来自《Chaos;Head》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11846,7 +10156,7 @@
       "work": "《Chaos;Head》",
       "studio": "NITRO PLUS",
       "year": 2008,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/18/4718.jpg",
       "quote": "来自《Chaos;Head》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11856,7 +10166,7 @@
       "work": "《装甲恶鬼村正》",
       "studio": "NITRO PLUS",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/95/206295.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11866,7 +10176,7 @@
       "work": "《装甲恶鬼村正》",
       "studio": "NITRO PLUS",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/94/206294.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11876,7 +10186,7 @@
       "work": "《装甲恶鬼村正》",
       "studio": "NITRO PLUS",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/29/210229.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11886,7 +10196,7 @@
       "work": "《装甲恶鬼村正》",
       "studio": "NITRO PLUS",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/05/26005.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11896,7 +10206,7 @@
       "work": "《装甲恶鬼村正》",
       "studio": "NITRO PLUS",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/36/120836.jpg",
       "quote": "来自《装甲恶鬼村正》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11906,7 +10216,7 @@
       "work": "《euphoria》",
       "studio": "CLOCKUP",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/27/44227.jpg",
       "quote": "来自《euphoria》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11916,7 +10226,7 @@
       "work": "《euphoria》",
       "studio": "CLOCKUP",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/07/106307.jpg",
       "quote": "来自《euphoria》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11926,7 +10236,7 @@
       "work": "《euphoria》",
       "studio": "CLOCKUP",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/24/44224.jpg",
       "quote": "来自《euphoria》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11936,7 +10246,7 @@
       "work": "《euphoria》",
       "studio": "CLOCKUP",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/26/44226.jpg",
       "quote": "来自《euphoria》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11946,7 +10256,7 @@
       "work": "《euphoria》",
       "studio": "CLOCKUP",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/23/44223.jpg",
       "quote": "来自《euphoria》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11956,7 +10266,7 @@
       "work": "《在这苍穹展翅》",
       "studio": "PULLTOP",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/82/10182.jpg",
       "quote": "来自《在这苍穹展翅》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11966,7 +10276,7 @@
       "work": "《在这苍穹展翅》",
       "studio": "PULLTOP",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/85/10185.jpg",
       "quote": "来自《在这苍穹展翅》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11976,7 +10286,7 @@
       "work": "《在这苍穹展翅》",
       "studio": "PULLTOP",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/86/10186.jpg",
       "quote": "来自《在这苍穹展翅》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11986,7 +10296,7 @@
       "work": "《夢見之藥》",
       "studio": "rúf",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/16/76216.jpg",
       "quote": "来自《夢見之藥》的命运邂逅，很高兴能与你相遇。"
     },
@@ -11996,7 +10306,7 @@
       "work": "《战国兰斯》",
       "studio": "Alice Soft",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/30/117530.jpg",
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12006,7 +10316,7 @@
       "work": "《战国兰斯》",
       "studio": "Alice Soft",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/72/149572.jpg",
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12016,7 +10326,7 @@
       "work": "《战国兰斯》",
       "studio": "Alice Soft",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/01/121201.jpg",
       "quote": "来自《战国兰斯》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12026,7 +10336,7 @@
       "work": "《魔女的夜宴》",
       "studio": "Yuzusoft",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/35/128435.jpg",
       "quote": "来自《魔女的夜宴》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12036,7 +10346,7 @@
       "work": "《魔女的夜宴》",
       "studio": "Yuzusoft",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/39/128439.jpg",
       "quote": "来自《魔女的夜宴》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12046,7 +10356,7 @@
       "work": "《魔女的夜宴》",
       "studio": "Yuzusoft",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/50/92850.jpg",
       "quote": "来自《魔女的夜宴》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12056,7 +10366,7 @@
       "work": "《魔法使之夜》",
       "studio": "TYPE-MOON",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/04/54504.jpg",
       "quote": "来自《魔法使之夜》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12066,7 +10376,7 @@
       "work": "《魔法使之夜》",
       "studio": "TYPE-MOON",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/02/54502.jpg",
       "quote": "来自《魔法使之夜》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12076,7 +10386,7 @@
       "work": "《星空的记忆 -Wish upon a shooting star》",
       "studio": "FAVORITE",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/65/40665.jpg",
       "quote": "来自《星空的记忆 -Wish upon a shooting star》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12086,7 +10396,7 @@
       "work": "《星空的记忆 -Wish upon a shooting star》",
       "studio": "FAVORITE",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/64/40664.jpg",
       "quote": "来自《星空的记忆 -Wish upon a shooting star》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12096,7 +10406,7 @@
       "work": "《星空的记忆 -Wish upon a shooting star》",
       "studio": "FAVORITE",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/60/40660.jpg",
       "quote": "来自《星空的记忆 -Wish upon a shooting star》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12106,7 +10416,7 @@
       "work": "《星空的记忆 -Wish upon a shooting star》",
       "studio": "FAVORITE",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/63/40663.jpg",
       "quote": "来自《星空的记忆 -Wish upon a shooting star》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12116,7 +10426,7 @@
       "work": "《千恋＊万花》",
       "studio": "Yuzusoft",
       "year": 2016,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/02/95002.jpg",
       "quote": "来自《千恋＊万花》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12126,7 +10436,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/04/48404.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12136,7 +10446,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/06/48406.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12146,7 +10456,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/08/48408.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12156,7 +10466,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/09/48409.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12166,7 +10476,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/05/48405.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12176,7 +10486,7 @@
       "work": "《混沌之子》",
       "studio": "MAGES.",
       "year": 2014,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/11/48411.jpg",
       "quote": "来自《混沌之子》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12186,7 +10496,7 @@
       "work": "《9-nine-九次九日九重色》",
       "studio": "Palette",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/87/62187.jpg",
       "quote": "来自《9-nine-九次九日九重色》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12196,7 +10506,7 @@
       "work": "《真剣で私に恋しなさい！S》",
       "studio": "Minato Soft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/71/85871.jpg",
       "quote": "来自《真剣で私に恋しなさい！S》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12206,7 +10516,7 @@
       "work": "《真剣で私に恋しなさい！S》",
       "studio": "Minato Soft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/81/85881.jpg",
       "quote": "来自《真剣で私に恋しなさい！S》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12216,7 +10526,7 @@
       "work": "《真剣で私に恋しなさい！S》",
       "studio": "Minato Soft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/76/85876.jpg",
       "quote": "来自《真剣で私に恋しなさい！S》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12226,7 +10536,7 @@
       "work": "《真剣で私に恋しなさい！S》",
       "studio": "Minato Soft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/75/85875.jpg",
       "quote": "来自《真剣で私に恋しなさい！S》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12236,7 +10546,7 @@
       "work": "《真剣で私に恋しなさい！S》",
       "studio": "Minato Soft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/79/85879.jpg",
       "quote": "来自《真剣で私に恋しなさい！S》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12246,7 +10556,7 @@
       "work": "《CROSS†CHANNEL》",
       "studio": "FlyingShine",
       "year": 2003,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/48/74648.jpg",
       "quote": "来自《CROSS†CHANNEL》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12256,7 +10566,7 @@
       "work": "《CROSS†CHANNEL》",
       "studio": "FlyingShine",
       "year": 2003,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/50/74650.jpg",
       "quote": "来自《CROSS†CHANNEL》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12266,7 +10576,7 @@
       "work": "《CROSS†CHANNEL》",
       "studio": "FlyingShine",
       "year": 2003,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/51/74651.jpg",
       "quote": "来自《CROSS†CHANNEL》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12276,7 +10586,7 @@
       "work": "《CROSS†CHANNEL》",
       "studio": "FlyingShine",
       "year": 2003,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/49/74649.jpg",
       "quote": "来自《CROSS†CHANNEL》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12286,7 +10596,7 @@
       "work": "《CROSS†CHANNEL》",
       "studio": "FlyingShine",
       "year": 2003,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/47/74647.jpg",
       "quote": "来自《CROSS†CHANNEL》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12296,7 +10606,7 @@
       "work": "《Summer Pockets》",
       "studio": "Key",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/36/82436.jpg",
       "quote": "来自《Summer Pockets》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12306,7 +10616,7 @@
       "work": "《Summer Pockets》",
       "studio": "Key",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/38/82438.jpg",
       "quote": "来自《Summer Pockets》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12316,7 +10626,7 @@
       "work": "《Summer Pockets》",
       "studio": "Key",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/36/199636.jpg",
       "quote": "来自《Summer Pockets》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12326,7 +10636,7 @@
       "work": "《Summer Pockets》",
       "studio": "Key",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/10/108310.jpg",
       "quote": "来自《Summer Pockets》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12336,7 +10646,7 @@
       "work": "《灰色的迷宫》",
       "studio": "Frontwing",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/68/76368.jpg",
       "quote": "来自《灰色的迷宫》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12346,7 +10656,7 @@
       "work": "《灰色的迷宫》",
       "studio": "Frontwing",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/69/76369.jpg",
       "quote": "来自《灰色的迷宫》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12356,7 +10666,7 @@
       "work": "《白色相簿2》",
       "studio": "Leaf",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/93/150593.jpg",
       "quote": "来自《白色相簿2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12366,7 +10676,7 @@
       "work": "《白色相簿2》",
       "studio": "Leaf",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/92/150592.jpg",
       "quote": "来自《白色相簿2》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12376,7 +10686,7 @@
       "work": "《猫娘乐园 Vol.0 水无月猫娘们的日常》",
       "studio": "NEKO WORKs",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/88/61588.jpg",
       "quote": "来自《猫娘乐园 Vol.0 水无月猫娘们的日常》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12386,7 +10696,7 @@
       "work": "《School Days》",
       "studio": "0verflow",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/83/7883.jpg",
       "quote": "来自《School Days》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12396,7 +10706,7 @@
       "work": "《School Days》",
       "studio": "0verflow",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/82/7882.jpg",
       "quote": "来自《School Days》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12406,7 +10716,7 @@
       "work": "《Riddle Joker》",
       "studio": "Yuzusoft",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/74/79574.jpg",
       "quote": "来自《Riddle Joker》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12416,7 +10726,7 @@
       "work": "《Riddle Joker》",
       "studio": "Yuzusoft",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/75/79575.jpg",
       "quote": "来自《Riddle Joker》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12426,7 +10736,7 @@
       "work": "《Riddle Joker》",
       "studio": "Yuzusoft",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/77/79577.jpg",
       "quote": "来自《Riddle Joker》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12436,7 +10746,7 @@
       "work": "《Kanon》",
       "studio": "Key",
       "year": 1999,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/25/38225.jpg",
       "quote": "来自《Kanon》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12446,7 +10756,7 @@
       "work": "《Kanon》",
       "studio": "Key",
       "year": 1999,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/27/38227.jpg",
       "quote": "来自《Kanon》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12456,7 +10766,7 @@
       "work": "《9-nine-天色天歌天籁音》",
       "studio": "Palette",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/98/62198.jpg",
       "quote": "来自《9-nine-天色天歌天籁音》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12466,7 +10776,7 @@
       "work": "《9-nine-天色天歌天籁音》",
       "studio": "Palette",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/97/62197.jpg",
       "quote": "来自《9-nine-天色天歌天籁音》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12476,7 +10786,7 @@
       "work": "《DRACU-RIOT!》",
       "studio": "Yuzusoft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/78/5078.jpg",
       "quote": "来自《DRACU-RIOT!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12486,7 +10796,7 @@
       "work": "《DRACU-RIOT!》",
       "studio": "Yuzusoft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/79/5079.jpg",
       "quote": "来自《DRACU-RIOT!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12496,7 +10806,7 @@
       "work": "《DRACU-RIOT!》",
       "studio": "Yuzusoft",
       "year": 2012,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/80/5080.jpg",
       "quote": "来自《DRACU-RIOT!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12506,7 +10816,7 @@
       "work": "《突然＊恋人》",
       "studio": "SMEE",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/87/195187.jpg",
       "quote": "来自《突然＊恋人》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12516,7 +10826,7 @@
       "work": "《突然＊恋人》",
       "studio": "SMEE",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/08/195208.jpg",
       "quote": "来自《突然＊恋人》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12526,7 +10836,7 @@
       "work": "《突然＊恋人》",
       "studio": "SMEE",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/11/195211.jpg",
       "quote": "来自《突然＊恋人》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12536,7 +10846,7 @@
       "work": "《SHUFFLE!》",
       "studio": "Navel",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/31/4731.jpg",
       "quote": "来自《SHUFFLE!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12546,7 +10856,7 @@
       "work": "《SHUFFLE!》",
       "studio": "Navel",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/32/4732.jpg",
       "quote": "来自《SHUFFLE!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12556,7 +10866,7 @@
       "work": "《SHUFFLE!》",
       "studio": "Navel",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/36/4736.jpg",
       "quote": "来自《SHUFFLE!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12566,7 +10876,7 @@
       "work": "《SHUFFLE!》",
       "studio": "Navel",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/18/24318.jpg",
       "quote": "来自《SHUFFLE!》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12576,7 +10886,7 @@
       "work": "《Dies irae ~Acta est Fabula~》",
       "studio": "light",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/42/75242.jpg",
       "quote": "来自《Dies irae ~Acta est Fabula~》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12586,7 +10896,7 @@
       "work": "《Dies irae ~Acta est Fabula~》",
       "studio": "light",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/46/75246.jpg",
       "quote": "来自《Dies irae ~Acta est Fabula~》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12596,7 +10906,7 @@
       "work": "《Dies irae ~Acta est Fabula~》",
       "studio": "light",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/41/75241.jpg",
       "quote": "来自《Dies irae ~Acta est Fabula~》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12606,7 +10916,7 @@
       "work": "《金辉恋曲四重奏》",
       "studio": "SAGA PLANETS",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/54/149554.jpg",
       "quote": "来自《金辉恋曲四重奏》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12616,7 +10926,7 @@
       "work": "《金辉恋曲四重奏》",
       "studio": "SAGA PLANETS",
       "year": 2017,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/55/149555.jpg",
       "quote": "来自《金辉恋曲四重奏》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12626,7 +10936,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/66/149366.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12636,7 +10946,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/94/149394.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12646,7 +10956,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/98/149398.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12656,7 +10966,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/93/149393.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12666,7 +10976,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/89/149389.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12676,7 +10986,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/95/149395.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12686,7 +10996,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/97/149397.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12696,7 +11006,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/90/149390.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12706,7 +11016,7 @@
       "work": "《虚之少女》",
       "studio": "Innocent Grey",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/88/149388.jpg",
       "quote": "来自《虚之少女》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12716,7 +11026,7 @@
       "work": "《人狼村之谜》",
       "studio": "Kemco Corporation",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/34/105834.jpg",
       "quote": "来自《人狼村之谜》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12726,7 +11036,7 @@
       "work": "《人狼村之谜》",
       "studio": "Kemco Corporation",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/33/105833.jpg",
       "quote": "来自《人狼村之谜》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12736,7 +11046,7 @@
       "work": "《人狼村之谜》",
       "studio": "Kemco Corporation",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/75/105875.jpg",
       "quote": "来自《人狼村之谜》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12746,7 +11056,7 @@
       "work": "《SWAN SONG》",
       "studio": "FlyingShine",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/32/4032.jpg",
       "quote": "来自《SWAN SONG》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12756,7 +11066,7 @@
       "work": "《わんことくらそう》",
       "studio": "ivory",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/05/4705.jpg",
       "quote": "来自《わんことくらそう》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12766,7 +11076,7 @@
       "work": "《わんことくらそう》",
       "studio": "ivory",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/06/4706.jpg",
       "quote": "来自《わんことくらそう》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12776,7 +11086,7 @@
       "work": "《尸体派对：血之复盖 - 无止境的恐惧》",
       "studio": "MAGES.",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/95/18195.jpg",
       "quote": "来自《尸体派对：血之复盖 - 无止境的恐惧》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12786,7 +11096,7 @@
       "work": "《尸体派对：血之复盖 - 无止境的恐惧》",
       "studio": "MAGES.",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/03/18203.jpg",
       "quote": "来自《尸体派对：血之复盖 - 无止境的恐惧》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12796,7 +11106,7 @@
       "work": "《尸体派对：血之复盖 - 无止境的恐惧》",
       "studio": "MAGES.",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/97/18197.jpg",
       "quote": "来自《尸体派对：血之复盖 - 无止境的恐惧》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12806,7 +11116,7 @@
       "work": "《尸体派对：血之复盖 - 无止境的恐惧》",
       "studio": "MAGES.",
       "year": 2006,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/01/18201.jpg",
       "quote": "来自《尸体派对：血之复盖 - 无止境的恐惧》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12816,7 +11126,7 @@
       "work": "《NOBLE☆WORKS》",
       "studio": "Yuzusoft",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/14/98714.jpg",
       "quote": "来自《NOBLE☆WORKS》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12826,7 +11136,7 @@
       "work": "《NOBLE☆WORKS》",
       "studio": "Yuzusoft",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/18/98718.jpg",
       "quote": "来自《NOBLE☆WORKS》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12836,7 +11146,7 @@
       "work": "《NOBLE☆WORKS》",
       "studio": "Yuzusoft",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/17/98717.jpg",
       "quote": "来自《NOBLE☆WORKS》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12846,7 +11156,7 @@
       "work": "《NOBLE☆WORKS》",
       "studio": "Yuzusoft",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/16/98716.jpg",
       "quote": "来自《NOBLE☆WORKS》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12856,7 +11166,7 @@
       "work": "《福音天使》",
       "studio": "MOONSTONE",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/10/76610.jpg",
       "quote": "来自《福音天使》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12866,7 +11176,7 @@
       "work": "《福音天使》",
       "studio": "MOONSTONE",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/09/76609.jpg",
       "quote": "来自《福音天使》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12876,7 +11186,7 @@
       "work": "《福音天使》",
       "studio": "MOONSTONE",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/08/76608.jpg",
       "quote": "来自《福音天使》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12886,7 +11196,7 @@
       "work": "《福音天使》",
       "studio": "MOONSTONE",
       "year": 2011,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/11/76611.jpg",
       "quote": "来自《福音天使》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12896,7 +11206,7 @@
       "work": "《幼驯染成了大总统》",
       "studio": "ALcot",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/71/47171.jpg",
       "quote": "来自《幼驯染成了大总统》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12906,7 +11216,7 @@
       "work": "《幼驯染成了大总统》",
       "studio": "ALcot",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/69/47169.jpg",
       "quote": "来自《幼驯染成了大总统》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12916,7 +11226,7 @@
       "work": "《星光咖啡馆与死神之蝶》",
       "studio": "Yuzusoft",
       "year": 2019,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/78/103478.jpg",
       "quote": "来自《星光咖啡馆与死神之蝶》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12926,7 +11236,7 @@
       "work": "《星光咖啡馆与死神之蝶》",
       "studio": "Yuzusoft",
       "year": 2019,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/76/103476.jpg",
       "quote": "来自《星光咖啡馆与死神之蝶》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12936,7 +11246,7 @@
       "work": "《星光咖啡馆与死神之蝶》",
       "studio": "Yuzusoft",
       "year": 2019,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/12/103412.jpg",
       "quote": "来自《星光咖啡馆与死神之蝶》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12946,7 +11256,7 @@
       "work": "《恋狱～月狂病～》",
       "studio": "Innocent Grey",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/82/148782.jpg",
       "quote": "来自《恋狱～月狂病～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12956,7 +11266,7 @@
       "work": "《恋狱～月狂病～》",
       "studio": "Innocent Grey",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/93/148793.jpg",
       "quote": "来自《恋狱～月狂病～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12966,7 +11276,7 @@
       "work": "《恋狱～月狂病～》",
       "studio": "Innocent Grey",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/83/148783.jpg",
       "quote": "来自《恋狱～月狂病～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12976,7 +11286,7 @@
       "work": "《恋狱～月狂病～》",
       "studio": "Innocent Grey",
       "year": 2005,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/86/148786.jpg",
       "quote": "来自《恋狱～月狂病～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12986,7 +11296,7 @@
       "work": "《柯罗的怀表》",
       "studio": "Purple software",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/67/61767.jpg",
       "quote": "来自《柯罗的怀表》的命运邂逅，很高兴能与你相遇。"
     },
@@ -12996,7 +11306,7 @@
       "work": "《柯罗的怀表》",
       "studio": "Purple software",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/65/61765.jpg",
       "quote": "来自《柯罗的怀表》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13006,7 +11316,7 @@
       "work": "《柯罗的怀表》",
       "studio": "Purple software",
       "year": 2015,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/69/61769.jpg",
       "quote": "来自《柯罗的怀表》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13016,7 +11326,7 @@
       "work": "《无限轮回的时光》",
       "studio": "KID",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/06/6806.jpg",
       "quote": "来自《无限轮回的时光》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13026,7 +11336,7 @@
       "work": "《无限轮回的时光》",
       "studio": "KID",
       "year": 2004,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/13/6813.jpg",
       "quote": "来自《无限轮回的时光》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13036,7 +11346,7 @@
       "work": "《BALDR SKY Dive1 \"Lost Memory\"》",
       "studio": "Team Baldrhead",
       "year": 2009,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/56/44956.jpg",
       "quote": "来自《BALDR SKY Dive1 \"Lost Memory\"》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13046,7 +11356,7 @@
       "work": "《NUKITASHI》",
       "studio": "Qruppo",
       "year": 2018,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/09/86509.jpg",
       "quote": "来自《NUKITASHI》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13056,7 +11366,7 @@
       "work": "《フレラバ ～Friend to Lover～》",
       "studio": "SMEE",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/02/118602.jpg",
       "quote": "来自《フレラバ ～Friend to Lover～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13066,7 +11376,7 @@
       "work": "《フレラバ ～Friend to Lover～》",
       "studio": "SMEE",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/01/118601.jpg",
       "quote": "来自《フレラバ ～Friend to Lover～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13076,7 +11386,7 @@
       "work": "《フレラバ ～Friend to Lover～》",
       "studio": "SMEE",
       "year": 2013,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/03/118603.jpg",
       "quote": "来自《フレラバ ～Friend to Lover～》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13086,7 +11396,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/58/5058.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13096,7 +11406,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/59/5059.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13106,7 +11416,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/60/5060.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13116,7 +11426,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/61/5061.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13126,7 +11436,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/62/5062.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13136,7 +11446,7 @@
       "work": "《恋爱与选举与巧克力》",
       "studio": "Vridge Inc.",
       "year": 2010,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/63/5063.jpg",
       "quote": "来自《恋爱与选举与巧克力》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13146,7 +11456,7 @@
       "work": "《KIRA☆KIRA 煌煌舞台》",
       "studio": "OVERDRIVE",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/51/12951.jpg",
       "quote": "来自《KIRA☆KIRA 煌煌舞台》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13156,7 +11466,7 @@
       "work": "《KIRA☆KIRA 煌煌舞台》",
       "studio": "OVERDRIVE",
       "year": 2007,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/52/12952.jpg",
       "quote": "来自《KIRA☆KIRA 煌煌舞台》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13166,7 +11476,7 @@
       "work": "《AIR》",
       "studio": "Key",
       "year": 2000,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/52/195052.jpg",
       "quote": "来自《AIR》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13176,7 +11486,7 @@
       "work": "《AIR》",
       "studio": "Key",
       "year": 2000,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/53/195053.jpg",
       "quote": "来自《AIR》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13186,7 +11496,7 @@
       "work": "《AIR》",
       "studio": "Key",
       "year": 2000,
-      "rarity": "N",
+      "rarity": "R",
       "image": "https://t.vndb.org/ch/51/195051.jpg",
       "quote": "来自《AIR》的命运邂逅，很高兴能与你相遇。"
     },
@@ -13269,26 +11579,6 @@
       "rarity": "N",
       "image": "https://t.vndb.org/ch/71/45571.jpg",
       "quote": "来自《娇蛮任性HIGHSPEC》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "vndb_c17492",
-      "name": "希月心音",
-      "work": "《逆转裁判5》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2013,
-      "rarity": "N",
-      "image": "https://t.vndb.org/ch/70/95670.jpg",
-      "quote": "来自《逆转裁判5》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "vndb_c53623",
-      "name": "羽美野翔子",
-      "work": "《逆转裁判5》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2013,
-      "rarity": "N",
-      "image": "https://t.vndb.org/ch/36/64036.jpg",
-      "quote": "来自《逆转裁判5》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "vndb_c19045",
@@ -14289,16 +12579,6 @@
       "rarity": "N",
       "image": "https://t.vndb.org/ch/60/13060.jpg",
       "quote": "来自《斩魔大圣Demonbane》的命运邂逅，很高兴能与你相遇。"
-    },
-    {
-      "id": "vndb_c17645",
-      "name": "御琴羽寿沙都",
-      "work": "《大逆转裁判 －成步堂龙之介的冒险－》",
-      "studio": "CAPCOM Co., Ltd.",
-      "year": 2015,
-      "rarity": "N",
-      "image": "https://t.vndb.org/ch/58/26658.jpg",
-      "quote": "来自《大逆转裁判 －成步堂龙之介的冒险－》的命运邂逅，很高兴能与你相遇。"
     },
     {
       "id": "vndb_c22089",
@@ -19499,6 +17779,1726 @@
       "rarity": "N",
       "image": "https://t.vndb.org/ch/48/56148.jpg",
       "quote": "来自《千之刃涛，桃花染之皇姬》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c33072",
+      "name": "塔野真夜",
+      "work": "《eden* They were only two, on the planet.》",
+      "studio": "minori",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/77/116977.jpg",
+      "quote": "来自《eden* They were only two, on the planet.》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c14338",
+      "name": "狩魔冥",
+      "work": "《逆转检察官》",
+      "studio": "CAPCOM Co., Ltd.",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/42/189142.jpg",
+      "quote": "来自《逆转检察官》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c39035",
+      "name": "鴇田奏海",
+      "work": "《千之刃涛，桃花染之皇姬》",
+      "studio": "AUGUST",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/55/56155.jpg",
+      "quote": "来自《千之刃涛，桃花染之皇姬》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c39036",
+      "name": "椎葉古杜音",
+      "work": "《千之刃涛，桃花染之皇姬》",
+      "studio": "AUGUST",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/45/56145.jpg",
+      "quote": "来自《千之刃涛，桃花染之皇姬》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c39037",
+      "name": "稲生滸",
+      "work": "《千之刃涛，桃花染之皇姬》",
+      "studio": "AUGUST",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/53/56153.jpg",
+      "quote": "来自《千之刃涛，桃花染之皇姬》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c84586",
+      "name": "黒姫結灯",
+      "work": "《甜蜜女友2》",
+      "studio": "Azarashi Soft",
+      "year": 2020,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/92/106092.jpg",
+      "quote": "来自《甜蜜女友2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c84587",
+      "name": "氷見山玲",
+      "work": "《甜蜜女友2》",
+      "studio": "Azarashi Soft",
+      "year": 2020,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/91/106091.jpg",
+      "quote": "来自《甜蜜女友2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c15851",
+      "name": "相楽美佐枝",
+      "work": "《CLANNAD - 被光守望着的坡道》",
+      "studio": "Key",
+      "year": 2008,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/37/27937.jpg",
+      "quote": "来自《CLANNAD - 被光守望着的坡道》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c71410",
+      "name": "村上美咲",
+      "work": "《√Letter-方根書簡-》",
+      "studio": "Kadokawa Games",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/50/190950.jpg",
+      "quote": "来自《√Letter-方根書簡-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c71412",
+      "name": "佐々木理子",
+      "work": "《√Letter-方根書簡-》",
+      "studio": "Kadokawa Games",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/54/190954.jpg",
+      "quote": "来自《√Letter-方根書簡-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c161967",
+      "name": "文野亜弥",
+      "work": "《√Letter-方根書簡-》",
+      "studio": "Kadokawa Games",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/46/190946.jpg",
+      "quote": "来自《√Letter-方根書簡-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c161968",
+      "name": "石原由香里",
+      "work": "《√Letter-方根書簡-》",
+      "studio": "Kadokawa Games",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/48/190948.jpg",
+      "quote": "来自《√Letter-方根書簡-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c161969",
+      "name": "吉岡栞",
+      "work": "《√Letter-方根書簡-》",
+      "studio": "Kadokawa Games",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/58/190958.jpg",
+      "quote": "来自《√Letter-方根書簡-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c73709",
+      "name": "志鷹伊織",
+      "work": "《LOVE³ -爱立方-》",
+      "studio": "NEKO WORK H",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/70/89270.jpg",
+      "quote": "来自《LOVE³ -爱立方-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c73710",
+      "name": "天羽和花",
+      "work": "《LOVE³ -爱立方-》",
+      "studio": "NEKO WORK H",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/71/89271.jpg",
+      "quote": "来自《LOVE³ -爱立方-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c73711",
+      "name": "東坊城聖",
+      "work": "《LOVE³ -爱立方-》",
+      "studio": "NEKO WORK H",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/72/89272.jpg",
+      "quote": "来自《LOVE³ -爱立方-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c19141",
+      "name": "杜氏和華",
+      "work": "《ハーレム☆パーティー》",
+      "studio": "Tactics",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/40/23840.jpg",
+      "quote": "来自《ハーレム☆パーティー》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c19142",
+      "name": "久保田杏",
+      "work": "《ハーレム☆パーティー》",
+      "studio": "Tactics",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/41/23841.jpg",
+      "quote": "来自《ハーレム☆パーティー》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17302",
+      "name": "兜山美鳥",
+      "work": "《淑女同萌！-New Division-》",
+      "studio": "Akatsuki WORKS",
+      "year": 2014,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/69/23269.jpg",
+      "quote": "来自《淑女同萌！-New Division-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c54159",
+      "name": "永倉小夏",
+      "work": "《人气声优的养成方式》",
+      "studio": "MintCUBE",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/36/64636.jpg",
+      "quote": "来自《人气声优的养成方式》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c54160",
+      "name": "来栖祐果子",
+      "work": "《人气声优的养成方式》",
+      "studio": "MintCUBE",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/37/64637.jpg",
+      "quote": "来自《人气声优的养成方式》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c65602",
+      "name": "桜木橋理兎",
+      "work": "《寄宿之恋》",
+      "studio": "ASa Project",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/70/78870.jpg",
+      "quote": "来自《寄宿之恋》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c65603",
+      "name": "荒波杏",
+      "work": "《寄宿之恋》",
+      "studio": "ASa Project",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/71/78871.jpg",
+      "quote": "来自《寄宿之恋》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c65605",
+      "name": "世計絢花",
+      "work": "《寄宿之恋》",
+      "studio": "ASa Project",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/73/78873.jpg",
+      "quote": "来自《寄宿之恋》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c12462",
+      "name": "千堂柚香",
+      "work": "《マブラヴ アンリミテッド ザ・デイアフター》",
+      "studio": "âge",
+      "year": 2010,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/89/16089.jpg",
+      "quote": "来自《マブラヴ アンリミテッド ザ・デイアフター》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c12463",
+      "name": "美桜乃雫",
+      "work": "《マブラヴ アンリミテッド ザ・デイアフター》",
+      "studio": "âge",
+      "year": 2010,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/92/16092.jpg",
+      "quote": "来自《マブラヴ アンリミテッド ザ・デイアフター》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c26650",
+      "name": "名倉由依",
+      "work": "《MOON.》",
+      "studio": "Tactics",
+      "year": 1997,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/06/32606.jpg",
+      "quote": "来自《MOON.》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c26787",
+      "name": "巳間晴香",
+      "work": "《MOON.》",
+      "studio": "Tactics",
+      "year": 1997,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/50/32750.jpg",
+      "quote": "来自《MOON.》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c26842",
+      "name": "鹿沼葉子",
+      "work": "《MOON.》",
+      "studio": "Tactics",
+      "year": 1997,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/13/32813.jpg",
+      "quote": "来自《MOON.》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8533",
+      "name": "渡来明日香",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/01/149501.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8534",
+      "name": "玉泉日和子",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/00/149500.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8535",
+      "name": "鳳鳴",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/149499.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8536",
+      "name": "羽田小鳩",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/96/149496.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8537",
+      "name": "山科京",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/02/149502.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8541",
+      "name": "香田亜衣",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/98/149498.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8545",
+      "name": "林田美咲",
+      "work": "《我们没有翅膀》",
+      "studio": "Navel",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/97/149497.jpg",
+      "quote": "来自《我们没有翅膀》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c15721",
+      "name": "堀部安兵衛",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/46/76446.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c15723",
+      "name": "矢頭右衛門七",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/31/76331.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16520",
+      "name": "間新六",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/20/76420.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16521",
+      "name": "武林唯七",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/40/76440.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16522",
+      "name": "奥田孫太夫",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/76399.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16523",
+      "name": "早水藤左衛門",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/37/76337.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16545",
+      "name": "片岡源五右衛門",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/81/76381.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16636",
+      "name": "甲佐一魅",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/41/76341.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c60722",
+      "name": "大石内蔵助",
+      "work": "《ChuSinGura 46+1》",
+      "studio": "inre",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/98/76398.jpg",
+      "quote": "来自《ChuSinGura 46+1》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c11964",
+      "name": "早坂羽未",
+      "work": "《春恋＊乙女～乙女の園でごきげんよう。～》",
+      "studio": "BaseSon",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/68/14068.jpg",
+      "quote": "来自《春恋＊乙女～乙女の園でごきげんよう。～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c11965",
+      "name": "不動如耶",
+      "work": "《春恋＊乙女～乙女の園でごきげんよう。～》",
+      "studio": "BaseSon",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/69/14069.jpg",
+      "quote": "来自《春恋＊乙女～乙女の園でごきげんよう。～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c11966",
+      "name": "芹沢結衣佳",
+      "work": "《春恋＊乙女～乙女の園でごきげんよう。～》",
+      "studio": "BaseSon",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/70/14070.jpg",
+      "quote": "来自《春恋＊乙女～乙女の園でごきげんよう。～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c11968",
+      "name": "織戸莉流",
+      "work": "《春恋＊乙女～乙女の園でごきげんよう。～》",
+      "studio": "BaseSon",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/72/14072.jpg",
+      "quote": "来自《春恋＊乙女～乙女の園でごきげんよう。～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c11969",
+      "name": "楠原彩夏",
+      "work": "《春恋＊乙女～乙女の園でごきげんよう。～》",
+      "studio": "BaseSon",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/73/14073.jpg",
+      "quote": "来自《春恋＊乙女～乙女の園でごきげんよう。～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c21416",
+      "name": "十三月愛狩",
+      "work": "《尸体派对 驭血》",
+      "studio": "MAGES.",
+      "year": 2014,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/36/26536.jpg",
+      "quote": "来自《尸体派对 驭血》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1785",
+      "name": "蜜柑",
+      "work": "《みんなでニャンニャン》",
+      "studio": "Yamikumo-Communications",
+      "year": 2003,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/23/88023.jpg",
+      "quote": "来自《みんなでニャンニャン》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1788",
+      "name": "真珠",
+      "work": "《みんなでニャンニャン》",
+      "studio": "Yamikumo-Communications",
+      "year": 2003,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/24/88024.jpg",
+      "quote": "来自《みんなでニャンニャン》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1798",
+      "name": "小星",
+      "work": "《みんなでニャンニャン》",
+      "studio": "Yamikumo-Communications",
+      "year": 2003,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/22/88022.jpg",
+      "quote": "来自《みんなでニャンニャン》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c36821",
+      "name": "音羽",
+      "work": "《H2O -FOOTPRINTS IN THE SAND-》",
+      "studio": "Makura",
+      "year": 2006,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/49/44449.jpg",
+      "quote": "来自《H2O -FOOTPRINTS IN THE SAND-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8445",
+      "name": "吉備津宮灯",
+      "work": "《鬼的捉迷藏！》",
+      "studio": "ALcot",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/66/9666.jpg",
+      "quote": "来自《鬼的捉迷藏！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8446",
+      "name": "坂上加奈",
+      "work": "《鬼的捉迷藏！》",
+      "studio": "ALcot",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/67/9667.jpg",
+      "quote": "来自《鬼的捉迷藏！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8447",
+      "name": "住吉暮葉",
+      "work": "《鬼的捉迷藏！》",
+      "studio": "ALcot",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/60/9460.jpg",
+      "quote": "来自《鬼的捉迷藏！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c8448",
+      "name": "西園寺乙女",
+      "work": "《鬼的捉迷藏！》",
+      "studio": "ALcot",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/67/9467.jpg",
+      "quote": "来自《鬼的捉迷藏！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c34494",
+      "name": "篠崎菫",
+      "work": "《フリフレ2》",
+      "studio": "Noesis",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/10/41510.jpg",
+      "quote": "来自《フリフレ2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c63965",
+      "name": "七瀬桜",
+      "work": "《极乐妹土！3》",
+      "studio": "MOONSTONE Cherry",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/33/77133.jpg",
+      "quote": "来自《极乐妹土！3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c63966",
+      "name": "七瀬理香",
+      "work": "《极乐妹土！3》",
+      "studio": "MOONSTONE Cherry",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/32/77132.jpg",
+      "quote": "来自《极乐妹土！3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c63969",
+      "name": "七瀬日向",
+      "work": "《极乐妹土！3》",
+      "studio": "MOONSTONE Cherry",
+      "year": 2018,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/31/77131.jpg",
+      "quote": "来自《极乐妹土！3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5327",
+      "name": "神崎冴羅",
+      "work": "《ままん教室～未来のHなお勉強～》",
+      "studio": "Swaneye+",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/62/5462.jpg",
+      "quote": "来自《ままん教室～未来のHなお勉強～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5328",
+      "name": "杜実芽梨",
+      "work": "《ままん教室～未来のHなお勉強～》",
+      "studio": "Swaneye+",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/63/5463.jpg",
+      "quote": "来自《ままん教室～未来のHなお勉強～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5329",
+      "name": "水島穂花",
+      "work": "《ままん教室～未来のHなお勉強～》",
+      "studio": "Swaneye+",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/64/5464.jpg",
+      "quote": "来自《ままん教室～未来のHなお勉強～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c12070",
+      "name": "二階堂藍",
+      "work": "《五彩斑斓的曙光》",
+      "studio": "FAVORITE",
+      "year": 2012,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/20/38520.jpg",
+      "quote": "来自《五彩斑斓的曙光》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c154183",
+      "name": "蝶舞翠",
+      "work": "《几度相逢若初见》",
+      "studio": "Purple software",
+      "year": 2025,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/33/190833.jpg",
+      "quote": "来自《几度相逢若初见》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c3034",
+      "name": "蓬莱泉瑠奈",
+      "work": "《亲吻那片花瓣 甜蜜相思的融化之吻》",
+      "studio": "Fuguriya",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/8699.jpg",
+      "quote": "来自《亲吻那片花瓣 甜蜜相思的融化之吻》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c805",
+      "name": "稲羽結衣",
+      "work": "《Flyable Heart》",
+      "studio": "Unison Shift: Blossom",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/89/18589.jpg",
+      "quote": "来自《Flyable Heart》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c806",
+      "name": "皇天音",
+      "work": "《Flyable Heart》",
+      "studio": "Unison Shift: Blossom",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/18599.jpg",
+      "quote": "来自《Flyable Heart》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c807",
+      "name": "水無瀬桜子",
+      "work": "《Flyable Heart》",
+      "studio": "Unison Shift: Blossom",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/94/18594.jpg",
+      "quote": "来自《Flyable Heart》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c808",
+      "name": "白鷺茉百合",
+      "work": "《Flyable Heart》",
+      "studio": "Unison Shift: Blossom",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/97/18597.jpg",
+      "quote": "来自《Flyable Heart》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c353",
+      "name": "相沢保美",
+      "work": "《青城》",
+      "studio": "SUCCESS",
+      "year": 2008,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/64/28364.jpg",
+      "quote": "来自《青城》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c355",
+      "name": "喜屋武汀",
+      "work": "《青城》",
+      "studio": "SUCCESS",
+      "year": 2008,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/66/28366.jpg",
+      "quote": "来自《青城》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17288",
+      "name": "五更瑠璃",
+      "work": "《俺の妹がこんなに可愛いわけがない ポータブル》",
+      "studio": "guyzware Inc.",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/48/177848.jpg",
+      "quote": "来自《俺の妹がこんなに可愛いわけがない ポータブル》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17291",
+      "name": "高坂桐乃",
+      "work": "《俺の妹がこんなに可愛いわけがない ポータブル》",
+      "studio": "guyzware Inc.",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/60/177860.jpg",
+      "quote": "来自《俺の妹がこんなに可愛いわけがない ポータブル》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17292",
+      "name": "槇島沙織",
+      "work": "《俺の妹がこんなに可愛いわけがない ポータブル》",
+      "studio": "guyzware Inc.",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/49/177849.jpg",
+      "quote": "来自《俺の妹がこんなに可愛いわけがない ポータブル》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17293",
+      "name": "田村麻奈実",
+      "work": "《俺の妹がこんなに可愛いわけがない ポータブル》",
+      "studio": "guyzware Inc.",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/64/177864.jpg",
+      "quote": "来自《俺の妹がこんなに可愛いわけがない ポータブル》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17294",
+      "name": "来栖加奈子",
+      "work": "《俺の妹がこんなに可愛いわけがない ポータブル》",
+      "studio": "guyzware Inc.",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/47/177847.jpg",
+      "quote": "来自《俺の妹がこんなに可愛いわけがない ポータブル》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c30125",
+      "name": "稲村明菜",
+      "work": "《エッチなバニーさんは嫌い?》",
+      "studio": "ZyX",
+      "year": 2001,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/16/36216.jpg",
+      "quote": "来自《エッチなバニーさんは嫌い?》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c9708",
+      "name": "黒堂鏡花",
+      "work": "《晓之护卫～主角们的休息日～》",
+      "studio": "Syangrila",
+      "year": 2008,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/07/10607.jpg",
+      "quote": "来自《晓之护卫～主角们的休息日～》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c16817",
+      "name": "逢坂大河",
+      "work": "《とらドラ・ポータブル！》",
+      "studio": "guyzware Inc.",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/97/76197.jpg",
+      "quote": "来自《とらドラ・ポータブル！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c21063",
+      "name": "櫛枝実乃梨",
+      "work": "《とらドラ・ポータブル！》",
+      "studio": "guyzware Inc.",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/76199.jpg",
+      "quote": "来自《とらドラ・ポータブル！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c21064",
+      "name": "川嶋亜美",
+      "work": "《とらドラ・ポータブル！》",
+      "studio": "guyzware Inc.",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/98/76198.jpg",
+      "quote": "来自《とらドラ・ポータブル！》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c49061",
+      "name": "夙川恵璃",
+      "work": "《生命的备件》",
+      "studio": "AKABEiSOFT3",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/29/58729.jpg",
+      "quote": "来自《生命的备件》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c49062",
+      "name": "夙川璃亜",
+      "work": "《生命的备件》",
+      "studio": "AKABEiSOFT3",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/31/58731.jpg",
+      "quote": "来自《生命的备件》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c62408",
+      "name": "前園千尋",
+      "work": "《健全！変態生活のススメ》",
+      "studio": "CLOCKUP",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/65/195965.jpg",
+      "quote": "来自《健全！変態生活のススメ》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c62409",
+      "name": "前園千鶴",
+      "work": "《健全！変態生活のススメ》",
+      "studio": "CLOCKUP",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/17/116317.jpg",
+      "quote": "来自《健全！変態生活のススメ》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c62410",
+      "name": "前園千濤",
+      "work": "《健全！変態生活のススメ》",
+      "studio": "CLOCKUP",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/06/116406.jpg",
+      "quote": "来自《健全！変態生活のススメ》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c87520",
+      "name": "古館恋",
+      "work": "《一生推不如一生恋》",
+      "studio": "SukeraSomero",
+      "year": 2020,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/49/106149.jpg",
+      "quote": "来自《一生推不如一生恋》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c71927",
+      "name": "在田川鳰",
+      "work": "《ろけらぶ 電車×同級生》",
+      "studio": "Frontwing",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/38/87038.jpg",
+      "quote": "来自《ろけらぶ 電車×同級生》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1030",
+      "name": "大門清香",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/81/1081.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1031",
+      "name": "吉川沙希",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/82/1082.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1032",
+      "name": "吉川由希",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/83/1083.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1033",
+      "name": "御園忍",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/84/1084.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1035",
+      "name": "蓮見簾",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/85/1085.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1036",
+      "name": "坂下智",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/86/1086.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1037",
+      "name": "久家多香子",
+      "work": "《出血簿〜鮮赤の嗚咽〜》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/87/1087.jpg",
+      "quote": "来自《出血簿〜鮮赤の嗚咽〜》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c907",
+      "name": "卯花之佐久夜姫",
+      "work": "《天神乱漫 LUCKY or UNLUCKY!?》",
+      "studio": "Yuzusoft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/61/94761.jpg",
+      "quote": "来自《天神乱漫 LUCKY or UNLUCKY!?》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c910",
+      "name": "千歳佐奈",
+      "work": "《天神乱漫 LUCKY or UNLUCKY!?》",
+      "studio": "Yuzusoft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/55/94655.jpg",
+      "quote": "来自《天神乱漫 LUCKY or UNLUCKY!?》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c911",
+      "name": "山吹葵",
+      "work": "《天神乱漫 LUCKY or UNLUCKY!?》",
+      "studio": "Yuzusoft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/62/94762.jpg",
+      "quote": "来自《天神乱漫 LUCKY or UNLUCKY!?》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c920",
+      "name": "鳥羽紫",
+      "work": "《天神乱漫 LUCKY or UNLUCKY!?》",
+      "studio": "Yuzusoft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/56/94656.jpg",
+      "quote": "来自《天神乱漫 LUCKY or UNLUCKY!?》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c25530",
+      "name": "華花",
+      "work": "《少女理论及其周边 -École de Paris-》",
+      "studio": "Navel",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/91/31291.jpg",
+      "quote": "来自《少女理论及其周边 -École de Paris-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c50105",
+      "name": "宮風夕梨",
+      "work": "《特里诺兰》",
+      "studio": "minori",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/39/72039.jpg",
+      "quote": "来自《特里诺兰》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c50106",
+      "name": "紬木沙羅",
+      "work": "《特里诺兰》",
+      "studio": "minori",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/44/59944.jpg",
+      "quote": "来自《特里诺兰》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c4169",
+      "name": "蘭実梨",
+      "work": "《ブラス・レストレイション》",
+      "studio": "Twincle Drop",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/06/4206.jpg",
+      "quote": "来自《ブラス・レストレイション》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c4170",
+      "name": "五塚小瓜",
+      "work": "《ブラス・レストレイション》",
+      "studio": "Twincle Drop",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/07/4207.jpg",
+      "quote": "来自《ブラス・レストレイション》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c4171",
+      "name": "樫葉美音",
+      "work": "《ブラス・レストレイション》",
+      "studio": "Twincle Drop",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/08/4208.jpg",
+      "quote": "来自《ブラス・レストレイション》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c4173",
+      "name": "里中唯",
+      "work": "《ブラス・レストレイション》",
+      "studio": "Twincle Drop",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/10/4210.jpg",
+      "quote": "来自《ブラス・レストレイション》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1484",
+      "name": "安曇静子",
+      "work": "《仔猫同盟》",
+      "studio": "Sekilala",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/68/196968.jpg",
+      "quote": "来自《仔猫同盟》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1485",
+      "name": "三澤奈月",
+      "work": "《仔猫同盟》",
+      "studio": "Sekilala",
+      "year": 2004,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/70/196970.jpg",
+      "quote": "来自《仔猫同盟》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c2016",
+      "name": "結城千鳥",
+      "work": "《私に今夜☆会いに来て》",
+      "studio": "Sekilala",
+      "year": 2001,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/24/83524.jpg",
+      "quote": "来自《私に今夜☆会いに来て》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c81472",
+      "name": "安宅真魚",
+      "work": "《DEAD DAYS》",
+      "studio": "CLOCKUP",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/15/98915.jpg",
+      "quote": "来自《DEAD DAYS》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c81474",
+      "name": "布良麻奈美",
+      "work": "《DEAD DAYS》",
+      "studio": "CLOCKUP",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/13/98913.jpg",
+      "quote": "来自《DEAD DAYS》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1358",
+      "name": "鷹見沢菜月",
+      "work": "《更胜黎明前的琉璃色》",
+      "studio": "AUGUST",
+      "year": 2005,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/93/73893.jpg",
+      "quote": "来自《更胜黎明前的琉璃色》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1361",
+      "name": "朝霧麻衣",
+      "work": "《更胜黎明前的琉璃色》",
+      "studio": "AUGUST",
+      "year": 2005,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/88/73888.jpg",
+      "quote": "来自《更胜黎明前的琉璃色》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1369",
+      "name": "遠山翠",
+      "work": "《更胜黎明前的琉璃色》",
+      "studio": "AUGUST",
+      "year": 2005,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/95/73895.jpg",
+      "quote": "来自《更胜黎明前的琉璃色》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c59037",
+      "name": "平賀理夢",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/12/70212.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c59038",
+      "name": "遠山桜",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/13/70213.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c59039",
+      "name": "河合小梅",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/14/70214.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c59040",
+      "name": "沖田紫乃",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/15/70215.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c59041",
+      "name": "山南彩花",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/16/70216.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c92605",
+      "name": "山陰阿国",
+      "work": "《樱花裁决》",
+      "studio": "IRODORI",
+      "year": 2017,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/01/111601.jpg",
+      "quote": "来自《樱花裁决》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c85527",
+      "name": "川島響子",
+      "work": "《和妈妈来一场秘而不宣的性爱吧》",
+      "studio": "Atelier Kaguya BARE & BUNNY",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/08/132508.jpg",
+      "quote": "来自《和妈妈来一场秘而不宣的性爱吧》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c85529",
+      "name": "北川千景",
+      "work": "《和妈妈来一场秘而不宣的性爱吧》",
+      "studio": "Atelier Kaguya BARE & BUNNY",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/05/132505.jpg",
+      "quote": "来自《和妈妈来一场秘而不宣的性爱吧》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c85530",
+      "name": "川島雪舞",
+      "work": "《和妈妈来一场秘而不宣的性爱吧》",
+      "studio": "Atelier Kaguya BARE & BUNNY",
+      "year": 2019,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/09/132509.jpg",
+      "quote": "来自《和妈妈来一场秘而不宣的性爱吧》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1549",
+      "name": "小石川小羽",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/35/18735.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1550",
+      "name": "小野寺朝姫",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/38/18738.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1551",
+      "name": "弥月美由",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/41/18741.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1553",
+      "name": "加賀宮鈴",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/31/18731.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1554",
+      "name": "河崎幸奈",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/33/18733.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c1555",
+      "name": "沢渡琴",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/40/18740.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c6899",
+      "name": "沢渡葵",
+      "work": "《ピリオド》",
+      "studio": "Littlewitch",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/39/18739.jpg",
+      "quote": "来自《ピリオド》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c43230",
+      "name": "夏樹海夕里",
+      "work": "《妻中蜜 3》",
+      "studio": "Alice Soft",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/25/75925.jpg",
+      "quote": "来自《妻中蜜 3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c43232",
+      "name": "神野藍",
+      "work": "《妻中蜜 3》",
+      "studio": "Alice Soft",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/24/75924.jpg",
+      "quote": "来自《妻中蜜 3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c43233",
+      "name": "神野菫",
+      "work": "《妻中蜜 3》",
+      "studio": "Alice Soft",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/27/75927.jpg",
+      "quote": "来自《妻中蜜 3》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c99548",
+      "name": "優里",
+      "work": "《久那土国记》",
+      "studio": "Purple software",
+      "year": 2021,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/10/120510.jpg",
+      "quote": "来自《久那土国记》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c99551",
+      "name": "春姫",
+      "work": "《久那土国记》",
+      "studio": "Purple software",
+      "year": 2021,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/09/120509.jpg",
+      "quote": "来自《久那土国记》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c130393",
+      "name": "四季叶子",
+      "work": "《贽之匣庭》",
+      "studio": "Chatte Noire",
+      "year": 2024,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/41/153841.jpg",
+      "quote": "来自《贽之匣庭》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c130394",
+      "name": "九領希",
+      "work": "《贽之匣庭》",
+      "studio": "Chatte Noire",
+      "year": 2024,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/42/153842.jpg",
+      "quote": "来自《贽之匣庭》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c2055",
+      "name": "高杉千里",
+      "work": "《人妻姫倶楽部》",
+      "studio": "Sekilala",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/06/2106.jpg",
+      "quote": "来自《人妻姫倶楽部》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c2056",
+      "name": "川崎奈々",
+      "work": "《人妻姫倶楽部》",
+      "studio": "Sekilala",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/07/2107.jpg",
+      "quote": "来自《人妻姫倶楽部》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c107336",
+      "name": "相倉和葉",
+      "work": "《甜蜜夏日》",
+      "studio": "Azarashi Soft",
+      "year": 2022,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/90/129290.jpg",
+      "quote": "来自《甜蜜夏日》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c107338",
+      "name": "上梨夜雪",
+      "work": "《甜蜜夏日》",
+      "studio": "Azarashi Soft",
+      "year": 2022,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/92/129292.jpg",
+      "quote": "来自《甜蜜夏日》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c4063",
+      "name": "蓮華",
+      "work": "《美少女万华镜 -献给曾经是少女的你-》",
+      "studio": "ωstar",
+      "year": 2014,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/80/75480.jpg",
+      "quote": "来自《美少女万华镜 -献给曾经是少女的你-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c10002",
+      "name": "綾瀬美夜",
+      "work": "《亲吻那片花瓣 回忆邂逅时》",
+      "studio": "Sei Mikaeru Joshi Gakuen",
+      "year": 2015,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/36/10936.jpg",
+      "quote": "来自《亲吻那片花瓣 回忆邂逅时》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c6039",
+      "name": "斑鳩沙月",
+      "work": "《聖なるかな -The Spirit of Eternity Sword2-》",
+      "studio": "Xuse [Honjouzou]",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/85/51285.jpg",
+      "quote": "来自《聖なるかな -The Spirit of Eternity Sword2-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c6041",
+      "name": "永峰希美",
+      "work": "《聖なるかな -The Spirit of Eternity Sword2-》",
+      "studio": "Xuse [Honjouzou]",
+      "year": 2007,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/87/51287.jpg",
+      "quote": "来自《聖なるかな -The Spirit of Eternity Sword2-》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c34610",
+      "name": "神代葵",
+      "work": "《吸血姫のリブラ》",
+      "studio": "Onomatope*",
+      "year": 2015,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/60/75760.jpg",
+      "quote": "来自《吸血姫のリブラ》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c14490",
+      "name": "田中美咲",
+      "work": "《我的女友是蓝领／她的作为，我的遭遇／巨乳妻完全捕获计划／我老婆被那家伙睡了。》",
+      "studio": "elf",
+      "year": 2011,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/77/133677.jpg",
+      "quote": "来自《我的女友是蓝领／她的作为，我的遭遇／巨乳妻完全捕获计划／我老婆被那家伙睡了。》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c43542",
+      "name": "御影百合",
+      "work": "《双生百合~要对妈妈保密哦~》",
+      "studio": "eye★phon",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/06/53406.jpg",
+      "quote": "来自《双生百合~要对妈妈保密哦~》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c43543",
+      "name": "小日向沙希",
+      "work": "《双生百合~要对妈妈保密哦~》",
+      "studio": "eye★phon",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/05/53405.jpg",
+      "quote": "来自《双生百合~要对妈妈保密哦~》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c150",
+      "name": "篁唯依",
+      "work": "《マブラヴ オルタネイティヴ トータル・イクリプス》",
+      "studio": "âge",
+      "year": 2013,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/80/134880.jpg",
+      "quote": "来自《マブラヴ オルタネイティヴ トータル・イクリプス》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5913",
+      "name": "新城沙織",
+      "work": "《雫》",
+      "studio": "Leaf",
+      "year": 1996,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/45/6045.jpg",
+      "quote": "来自《雫》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5914",
+      "name": "藍原瑞穂",
+      "work": "《雫》",
+      "studio": "Leaf",
+      "year": 1996,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/46/6046.jpg",
+      "quote": "来自《雫》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5915",
+      "name": "月島瑠璃子",
+      "work": "《雫》",
+      "studio": "Leaf",
+      "year": 1996,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/47/6047.jpg",
+      "quote": "来自《雫》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c5916",
+      "name": "太田香奈子",
+      "work": "《雫》",
+      "studio": "Leaf",
+      "year": 1996,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/48/6048.jpg",
+      "quote": "来自《雫》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c560",
+      "name": "倉永梢",
+      "work": "《悠之空》",
+      "studio": "Sphere",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/86/70586.jpg",
+      "quote": "来自《悠之空》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c980",
+      "name": "桜菜々子",
+      "work": "《さくらさくら》",
+      "studio": "Hiqo Soft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/13/70113.jpg",
+      "quote": "来自《さくらさくら》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c983",
+      "name": "新田晶",
+      "work": "《さくらさくら》",
+      "studio": "Hiqo Soft",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/12/70112.jpg",
+      "quote": "来自《さくらさくら》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c46810",
+      "name": "阿久根志乃",
+      "work": "《日冕之华》",
+      "studio": "Frontwing",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/71/56271.jpg",
+      "quote": "来自《日冕之华》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c46815",
+      "name": "日置奏",
+      "work": "《日冕之华》",
+      "studio": "Frontwing",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/96/60396.jpg",
+      "quote": "来自《日冕之华》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17529",
+      "name": "深川恭子",
+      "work": "《Xchange2》",
+      "studio": "CROWD",
+      "year": 1999,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/94/76694.jpg",
+      "quote": "来自《Xchange2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c17532",
+      "name": "永田舞子",
+      "work": "《Xchange2》",
+      "studio": "CROWD",
+      "year": 1999,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/97/76697.jpg",
+      "quote": "来自《Xchange2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c33934",
+      "name": "渡辺美由紀",
+      "work": "《Xchange2》",
+      "studio": "CROWD",
+      "year": 1999,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/99/76699.jpg",
+      "quote": "来自《Xchange2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c33936",
+      "name": "大鳥静香",
+      "work": "《Xchange2》",
+      "studio": "CROWD",
+      "year": 1999,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/98/76698.jpg",
+      "quote": "来自《Xchange2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c63687",
+      "name": "河原千里",
+      "work": "《Xchange2》",
+      "studio": "CROWD",
+      "year": 1999,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/96/76696.jpg",
+      "quote": "来自《Xchange2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c938",
+      "name": "夢乃蘭",
+      "work": "《从晴朗的朝色泛起之际开始》",
+      "studio": "propeller",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/71/70971.jpg",
+      "quote": "来自《从晴朗的朝色泛起之际开始》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c947",
+      "name": "樫春告",
+      "work": "《从晴朗的朝色泛起之际开始》",
+      "studio": "propeller",
+      "year": 2009,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/68/70968.jpg",
+      "quote": "来自《从晴朗的朝色泛起之际开始》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c12815",
+      "name": "市川純香",
+      "work": "《エッチなバニーさんは嫌い？2》",
+      "studio": "ZyX",
+      "year": 2002,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/03/15503.jpg",
+      "quote": "来自《エッチなバニーさんは嫌い？2》的命运邂逅，很高兴能与你相遇。"
+    },
+    {
+      "id": "vndb_c55762",
+      "name": "如月零",
+      "work": "《月影魅像-解放之羽-》",
+      "studio": "Applique",
+      "year": 2016,
+      "rarity": "N",
+      "image": "https://t.vndb.org/ch/18/72718.jpg",
+      "quote": "来自《月影魅像-解放之羽-》的命运邂逅，很高兴能与你相遇。"
     }
   ]
 }
