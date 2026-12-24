@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>樱落千缘 · Galgame 盲盒集卡社 v8.2</title>
+<title>樱落千缘 · Galgame 盲盒集卡社 v9.0</title>
 <style>
   :root {
     --bg-1: #fff6fa;
@@ -311,33 +311,39 @@
   .altar-title { font-size: 19px; font-weight: 900; margin: 0 0 4px; }
   .altar-sub { font-size: 12px; color: var(--text-sub); margin: 0 0 18px; }
 
-  /* 精修剪影卡包容器（0.78 比例，精确裁切 01_樱落千缘_精修完整卡面.jpg 零白边零底字） */
+  /* 精修剪影卡包容器（实测内框 604×860 比例 0.702，精确居中裁切零白边零底字） */
   .pack-wrap {
     display: inline-flex; flex-direction: column; align-items: center; gap: 10px;
     margin-bottom: 20px;
   }
   .pack-card {
     position: relative;
-    width: 224px; aspect-ratio: 0.78;
+    width: 218px; aspect-ratio: 0.715;
     border-radius: 22px;
     overflow: hidden;
     cursor: pointer;
     background: linear-gradient(160deg, #fff1f5, #fce0ea);
-    border: 2px solid rgba(232, 190, 130, 0.85);
-    box-shadow: 0 16px 36px rgba(135, 58, 96, 0.24), 0 0 26px var(--frame-glow);
-    transition: transform 0.25s cubic-bezier(.22,1,.36,1), box-shadow 0.25s ease;
+    border: 2.5px solid rgba(232, 190, 130, 0.92);
+    box-shadow: 0 18px 40px rgba(135, 58, 96, 0.26), 0 0 28px var(--frame-glow), inset 0 0 0 1px rgba(255,255,255,0.65);
+    transition: transform 0.28s cubic-bezier(.22,1.18,.36,1), box-shadow 0.28s ease;
     user-select: none;
   }
-  .pack-card:hover {
-    transform: translateY(-6px) scale(1.025);
-    box-shadow: 0 24px 44px rgba(135, 58, 96, 0.30), 0 0 38px var(--frame-glow);
+  .pack-card::after {
+    content: ""; position: absolute; inset: -35%; pointer-events: none;
+    background: linear-gradient(118deg, transparent 38%, rgba(255,255,255,0.34) 50%, transparent 62%);
+    transform: translateX(-65%);
+    animation: sheenSweep 5.6s ease-in-out infinite;
   }
-  .pack-card:active { transform: scale(0.97); }
+  .pack-card:hover {
+    transform: translateY(-7px) scale(1.03) rotate(-0.6deg);
+    box-shadow: 0 26px 48px rgba(135, 58, 96, 0.32), 0 0 42px var(--frame-glow);
+  }
+  .pack-card:active { transform: scale(0.96); }
   .pack-cover-img {
     position: absolute;
     left: 50%; top: 50%;
-    width: 128%; height: auto; max-width: none;
-    transform: translate(-48.5%, -46.8%);
+    width: 145%; height: auto; max-width: none;
+    transform: translate(-47.45%, -47.40%);
     pointer-events: none;
     display: block;
   }
@@ -1016,6 +1022,449 @@
     opacity: 0.001; overflow: hidden; pointer-events: none; z-index: -1;
   }
 
+  /* ==================== v9 全面升级：卡面全息闪箔 / 信物展台 / 锯齿物理撕包 / 二段式华彩剧场 ==================== */
+  .g-thumb img, .flip-front-art img, .mascot-art-img { object-position: center 12%; }
+  .detail-art {
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 50% 35%, rgba(255,255,255,0.16), #1a1122 72%);
+    box-shadow: inset 0 0 28px rgba(0,0,0,0.45);
+  }
+  .detail-art img { object-fit: contain; object-position: center center; }
+
+  /* 看板娘画框专属信物悬浮徽章 */
+  .mascot-keepsake-badge {
+    position: absolute; right: 14px; top: 14px; z-index: 6;
+    width: 60px; height: 60px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.22), rgba(20,10,28,0.72));
+    border: 1.5px solid rgba(255, 232, 168, 0.72);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.38), 0 0 18px var(--frame-glow);
+    display: none; align-items: center; justify-content: center; padding: 6px;
+    backdrop-filter: blur(6px);
+    animation: ksFloat 3.6s ease-in-out infinite;
+    cursor: pointer;
+  }
+  .mascot-keepsake-badge.show { display: flex; }
+  .mascot-keepsake-badge .keepsake-svg { width: 100%; height: 100%; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
+  .mascot-keepsake-badge::after {
+    content: attr(data-tip);
+    position: absolute; top: 66px; right: 0; white-space: nowrap;
+    padding: 3px 9px; border-radius: 999px; font-size: 10px; font-weight: 800;
+    background: rgba(20, 10, 28, 0.88); color: #fde68a; border: 1px solid rgba(255,232,168,0.45);
+    opacity: 0; transform: translateY(-4px); pointer-events: none; transition: all .18s ease;
+  }
+  .mascot-keepsake-badge:hover::after { opacity: 1; transform: translateY(0); }
+
+  /* 详情页「命运信物」典藏展台 */
+  .detail-keepsake-box {
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 13px; border-radius: 16px;
+    background: linear-gradient(135deg, #24122e 0%, #140b1d 100%);
+    border: 1.5px solid rgba(251, 191, 36, 0.55);
+    color: #fff8e7; box-shadow: 0 8px 20px rgba(45, 16, 48, 0.22);
+  }
+  .detail-keepsake-box.r-UR { border-color: rgba(236, 72, 153, 0.72); background: linear-gradient(135deg, #321238 0%, #130b24 100%); }
+  .detail-keepsake-box.r-MR { border-color: rgba(56, 189, 248, 0.82); background: linear-gradient(135deg, #1b2248 0%, #2d1338 55%, #0c2238 100%); }
+  .detail-ks-icon {
+    width: 64px; height: 64px; flex-shrink: 0; border-radius: 16px; padding: 5px;
+    background: radial-gradient(circle, rgba(255,255,255,0.16), rgba(255,255,255,0.02));
+    border: 1px solid rgba(255,255,255,0.22);
+    display: grid; place-items: center;
+  }
+  .detail-ks-icon .keepsake-svg { width: 100%; height: 100%; filter: drop-shadow(0 0 10px rgba(253,224,71,0.45)); }
+  .detail-ks-tier { font-size: 10px; font-weight: 900; letter-spacing: 1.2px; color: #fde68a; opacity: 0.9; }
+  .detail-ks-name { font-size: 15px; font-weight: 900; margin-top: 2px; }
+  .detail-ks-sub { font-size: 11px; color: rgba(255,240,250,0.72); margin-top: 2px; }
+
+  /* 信物微动效 */
+  .keepsake-svg { display: block; overflow: visible; }
+  @keyframes ksFloat {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-7px) scale(1.03); }
+  }
+  .ks-hand-slow { transform-origin: 60px 66px; animation: ksClockSlow 24s linear infinite; }
+  .ks-hand-fast { transform-origin: 60px 66px; animation: ksClockFast 6s linear infinite; }
+  @keyframes ksClockSlow { to { transform: rotate(360deg); } }
+  @keyframes ksClockFast { to { transform: rotate(360deg); } }
+  .ks-sway { transform-origin: 60px 81px; animation: ksSway 2.8s ease-in-out infinite; }
+  @keyframes ksSway { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+
+  /* 屏幕边角品阶辉光脉冲 & 径向冲击波扩散环 */
+  #edgeFlash {
+    position: fixed; inset: 0; pointer-events: none; z-index: 138;
+    opacity: 0; transition: opacity .35s ease;
+    box-shadow: inset 0 0 90px 26px var(--ef-color, rgba(251,191,36,0.75));
+  }
+  #edgeFlash.pulse { opacity: 1; transition: opacity .04s ease; }
+  .shockwave-ring {
+    position: fixed; left: 0; top: 0; width: 24px; height: 24px;
+    border-radius: 50%; pointer-events: none; z-index: 141;
+    border: 4px solid var(--sw-color, #fde047);
+    box-shadow: 0 0 22px var(--sw-color, #fde047), inset 0 0 18px var(--sw-color, #fde047);
+    transform: translate(-50%, -50%) scale(0.3); opacity: 1;
+    animation: shockwaveOut 0.62s cubic-bezier(.16, .84, .32, 1) forwards;
+  }
+  @keyframes shockwaveOut {
+    0% { transform: translate(-50%, -50%) scale(0.4); opacity: 0.96; border-width: 6px; }
+    100% { transform: translate(-50%, -50%) scale(14.5); opacity: 0; border-width: 1px; }
+  }
+
+  /* ==================== 物理撕卡包舞台 v9 增强 ==================== */
+  .rip-pack-arena {
+    width: 248px; aspect-ratio: 0.715;
+  }
+  /* 升级伪装裂光提示字 */
+  .rip-upgrade-banner {
+    position: absolute; left: 50%; top: 15%; transform: translate(-50%, -50%) scale(0.6);
+    z-index: 18; pointer-events: none; white-space: nowrap;
+    padding: 5px 16px; border-radius: 999px;
+    font-size: 13px; font-weight: 900; letter-spacing: 2px;
+    color: #fff; background: linear-gradient(135deg, #f59e0b, #ec4899, #38bdf8);
+    box-shadow: 0 0 28px rgba(251, 191, 36, 0.9);
+    opacity: 0;
+  }
+  .rip-upgrade-banner.pop {
+    animation: upgradeBannerPop 0.95s cubic-bezier(.22, 1.25, .36, 1) forwards;
+  }
+  @keyframes upgradeBannerPop {
+    0% { opacity: 0; transform: translate(-50%, -40%) scale(0.5); }
+    18% { opacity: 1; transform: translate(-50%, -62%) scale(1.12); }
+    72% { opacity: 1; transform: translate(-50%, -74%) scale(1); }
+    100% { opacity: 0; transform: translate(-50%, -95%) scale(0.92); }
+  }
+  /* 锯齿撕口下半包体 + 顶部露出待拆卡叠 */
+  .rip-inner-stack {
+    position: absolute; left: 8%; right: 8%; top: 13.5%; height: 22%;
+    border-radius: 12px 12px 0 0; z-index: 1; pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(255,255,255,0.92) 0%, #f9dce9 40%, #d49642 100%);
+    box-shadow: 0 -4px 12px rgba(255,255,255,0.45), inset 0 2px 0 rgba(255,255,255,0.9);
+    opacity: 0; transform: translateY(10px);
+    transition: opacity .15s ease, transform .2s ease;
+  }
+  .rip-pack-arena.stack-peek .rip-inner-stack { opacity: 1; transform: translateY(-8px); }
+  .rip-pack-arena.bursting .rip-inner-stack {
+    transform: translateY(-88px) scale(1.12); opacity: 0;
+    transition: transform .36s cubic-bezier(.22, 1, .36, 1), opacity .34s ease;
+  }
+  .rip-lower {
+    clip-path: polygon(
+      0% 17.8%, 5% 15.8%, 10% 18.0%, 15% 16.0%, 20% 17.9%, 25% 15.9%,
+      30% 18.0%, 35% 15.8%, 40% 17.9%, 45% 16.0%, 50% 18.1%, 55% 15.9%,
+      60% 18.0%, 65% 15.8%, 70% 17.9%, 75% 16.0%, 80% 18.1%, 85% 15.9%,
+      90% 17.9%, 95% 15.8%, 100% 17.8%, 100% 100%, 0% 100%
+    );
+    border-radius: 0 0 22px 22px;
+    box-shadow: inset 0 0 0 2px rgba(244,206,145,0.85);
+  }
+  .rip-top-foil {
+    clip-path: polygon(
+      0% 0%, 100% 0%, 100% 17.6%, 95% 15.6%, 90% 17.7%, 85% 15.7%,
+      80% 17.9%, 75% 15.8%, 70% 17.7%, 65% 15.6%, 60% 17.8%, 55% 15.7%,
+      50% 17.9%, 45% 15.8%, 40% 17.7%, 35% 15.6%, 30% 17.8%, 25% 15.7%,
+      20% 17.7%, 15% 15.8%, 10% 17.8%, 5% 15.6%, 0% 17.6%
+    );
+    transform-origin: 96% 16%;
+    will-change: transform, opacity;
+  }
+  .rip-top-foil::before {
+    content: ""; position: absolute; inset: 0; z-index: 4; pointer-events: none;
+    background: linear-gradient(108deg, transparent 22%, rgba(255,255,255,0.48) 38%, rgba(255,232,168,0.28) 46%, transparent 62%);
+    opacity: 0.72;
+  }
+  .rip-seam-glow {
+    top: 14.8%; height: 22px; filter: blur(2px);
+    background: linear-gradient(90deg, #fff, #fde2f3, #fff);
+    box-shadow: 0 0 20px 7px rgba(255,240,248,0.9);
+  }
+  .rip-pack-arena[data-tier="R"] .rip-seam-glow {
+    background: linear-gradient(90deg, #fff, #7dd3fc, #fff);
+    box-shadow: 0 0 22px 8px rgba(56, 189, 248, 0.92);
+  }
+  .rip-pack-arena[data-tier="R"] .rip-aura {
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.65) 0%, transparent 70%);
+  }
+  .rip-pack-arena[data-tier="N"] .rip-aura {
+    background: radial-gradient(circle, rgba(255, 198, 224, 0.55) 0%, transparent 70%);
+  }
+  .rip-tear-zone { top: 4%; height: 28%; left: -24px; right: -24px; }
+  .rip-handle {
+    width: 48px; height: 48px; left: 14px; font-size: 20px;
+    background: linear-gradient(135deg, #fffbe8, #f59e0b 48%, #ec4899 100%);
+  }
+  .rip-pack-arena.is-tearing-light {
+    animation: packTensionBuzz 0.14s linear infinite;
+  }
+  @keyframes packTensionBuzz {
+    0%, 100% { transform: translate(0, 0); }
+    25% { transform: translate(-1.5px, 1px); }
+    75% { transform: translate(1.5px, -1px); }
+  }
+  .rip-light-pillar {
+    position: absolute; left: 50%; top: 18%; width: 0px; height: 220px;
+    transform: translate(-50%, -50%); pointer-events: none; z-index: 3;
+    background: linear-gradient(180deg, transparent, rgba(255,255,255,0.95), transparent);
+    filter: blur(10px); opacity: 0; border-radius: 50%;
+  }
+  .rip-pack-arena.bursting .rip-light-pillar {
+    animation: pillarShoot 0.48s cubic-bezier(.16, .84, .32, 1) forwards;
+  }
+  @keyframes pillarShoot {
+    0% { width: 40px; height: 80px; opacity: 1; }
+    50% { width: 320px; height: 520px; opacity: 0.95; }
+    100% { width: 460px; height: 700px; opacity: 0; }
+  }
+  .rip-pack-arena.bursting {
+    animation: packBurstOutV9 .48s cubic-bezier(.22, 1, .36, 1) forwards;
+  }
+  @keyframes packBurstOutV9 {
+    0% { transform: scale(1); opacity: 1; }
+    22% { transform: scale(1.09) rotate(-1.2deg); opacity: 1; }
+    100% { transform: scale(1.22) translateY(34px); opacity: 0; }
+  }
+
+  /* ==================== 翻牌舞台 v9 增强：出货统计条 / 一滑连翻 / 全息闪箔卡面 ==================== */
+  .batch-summary-bar {
+    display: flex; align-items: center; justify-content: center; gap: 7px; flex-wrap: wrap;
+    margin: 0 auto 14px; min-height: 28px;
+  }
+  .bs-pill {
+    padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800;
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+    color: rgba(255,245,252,0.88);
+    transition: transform .2s cubic-bezier(.22,1.25,.36,1), background .2s;
+  }
+  .bs-pill.bump { animation: pillBump .32s ease; }
+  @keyframes pillBump { 0%{transform:scale(1)} 50%{transform:scale(1.26)} 100%{transform:scale(1)} }
+  .bs-pill.MR { background: linear-gradient(135deg,#f59e0b,#ec4899,#38bdf8); color:#fff; border-color:transparent; }
+  .bs-pill.UR { background: linear-gradient(135deg,#ec4899,#8b5cf6); color:#fff; border-color:transparent; }
+  .bs-pill.SSR { background: linear-gradient(135deg,#f59e0b,#d97706); color:#241202; border-color:#fef08a; }
+  .bs-pill.SR { background: rgba(168,85,247,0.45); border-color:#c084fc; }
+  .bs-pill.new { background: rgba(16,185,129,0.4); border-color:#34d399; color:#d1fae5; }
+  .bs-pill.dust { background: rgba(253,224,71,0.22); border-color:rgba(253,224,71,0.55); color:#fef08a; }
+
+  .flip-grid { touch-action: pan-y; }
+  .flip-grid.single { grid-template-columns: 236px; }
+  .flip-slot { aspect-ratio: 0.715; }
+  .flip-slot:not(.flipped):hover .flip-inner {
+    transform: rotateY(var(--tilt-y, 0deg)) rotateX(var(--tilt-x, 0deg)) translateY(-5px) scale(1.03);
+    transition-duration: 0.14s;
+  }
+  .flip-slot.flipped .flip-inner {
+    transition: transform 0.62s cubic-bezier(.22, 1.24, .36, 1);
+    transform: rotateY(180deg) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y-f, 0deg));
+    animation: none;
+  }
+  /* 全息动态反光层（跟随指针角度） */
+  .holo-glare {
+    position: absolute; inset: 0; pointer-events: none; z-index: 5; opacity: 0;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 35%), rgba(255,255,255,0.48), transparent 55%);
+    mix-blend-mode: overlay; transition: opacity .22s ease;
+  }
+  .flip-slot:hover .holo-glare { opacity: 1; }
+
+  /* 高阶翻牌卡面：烫金/玫瑰紫晶/虹彩七星边框 + 专属信物角标 */
+  .flip-front.r-SSR {
+    border: 2.5px solid #fbbf24;
+    box-shadow: inset 0 0 0 1px #fff8d6, 0 0 18px rgba(251,191,36,0.45);
+  }
+  .flip-front.r-UR {
+    border: 2.5px solid transparent;
+    background-image: linear-gradient(#fff,#fff), linear-gradient(135deg,#ec4899,#a855f7,#fde047,#ec4899);
+    background-origin: border-box; background-clip: content-box, border-box;
+    box-shadow: 0 0 22px rgba(236,72,153,0.55);
+  }
+  /* MR 流光旋转虹彩边框 */
+  @property --mr-ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+  @keyframes mrBorderSpin { to { --mr-ang: 360deg; } }
+  .flip-front.r-MR {
+    border: 3px solid transparent;
+    background-image: linear-gradient(#fff,#fff), conic-gradient(from var(--mr-ang, 0deg), #fbbf24, #ec4899, #38bdf8, #a855f7, #34d399, #fbbf24);
+    background-origin: border-box; background-clip: content-box, border-box;
+    box-shadow: 0 0 28px rgba(56,189,248,0.68);
+    animation: mrBorderSpin 4.2s linear infinite;
+  }
+  .card-ks-corner {
+    position: absolute; right: 6px; bottom: 6px; z-index: 4;
+    width: 30px; height: 30px; border-radius: 50%; padding: 3px;
+    background: radial-gradient(circle, rgba(255,255,255,0.28), rgba(18,8,28,0.82));
+    border: 1px solid rgba(255,232,168,0.85);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.45);
+    display: grid; place-items: center;
+  }
+  .card-ks-corner .keepsake-svg { width: 100%; height: 100%; }
+  .flip-slot.ssr-glow .flip-back { animation: backPulseSSR 2.2s ease-in-out infinite; }
+  .flip-slot.ur-glow .flip-back { animation: backPulseUR 1.8s ease-in-out infinite; }
+  .flip-slot.mr-glow .flip-back { animation: backPulseMR 1.4s ease-in-out infinite; }
+  @keyframes backPulseSSR { 0%,100%{box-shadow:0 0 14px rgba(251,191,36,0.45)} 50%{box-shadow:0 0 28px rgba(251,191,36,0.9)} }
+  @keyframes backPulseUR { 0%,100%{box-shadow:0 0 18px rgba(236,72,153,0.55)} 50%{box-shadow:0 0 34px rgba(192,132,252,0.98)} }
+  @keyframes backPulseMR { 0%,100%{box-shadow:0 0 20px rgba(56,189,248,0.68)} 50%{box-shadow:0 0 38px rgba(236,72,153,1)} }
+  .flip-back::after {
+    content: ""; position: absolute; inset: -35%; pointer-events: none;
+    background: linear-gradient(122deg, transparent 40%, rgba(255,255,255,0.3) 50%, transparent 60%);
+    transform: translateX(-70%);
+  }
+  .flip-slot.ssr-glow .flip-back::after,
+  .flip-slot.ur-glow .flip-back::after,
+  .flip-slot.mr-glow .flip-back::after {
+    animation: holoSweep 2.4s ease-in-out infinite;
+  }
+
+  /* ==================== 二段式华彩信物剧场 (#theaterOverlay v9) ==================== */
+  #theaterOverlay {
+    overflow: hidden; padding: 20px 16px;
+  }
+  #theaterCanvas {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;
+  }
+  .theater-rays {
+    position: absolute; left: 50%; top: 44%; width: min(760px, 140vw); aspect-ratio: 1;
+    transform: translate(-50%, -50%); pointer-events: none; z-index: 1; opacity: 0.24;
+    background: repeating-conic-gradient(from 0deg, var(--th-ray, rgba(253,224,71,0.5)) 0deg 8deg, transparent 8deg 24deg);
+    -webkit-mask-image: radial-gradient(circle, #000 10%, transparent 68%);
+    mask-image: radial-gradient(circle, #000 10%, transparent 68%);
+    animation: ringSpin 26s linear infinite;
+  }
+  #theaterOverlay.ssr-theater {
+    --th-ray: rgba(251, 191, 36, 0.55); --th-glow: rgba(251, 191, 36, 0.65); --th-acc: #fbbf24;
+    background: radial-gradient(circle at 50% 44%, rgba(190, 114, 14, 0.52) 0%, #1c1006 48%, #060403 100%);
+  }
+  #theaterOverlay.ur-theater {
+    --th-ray: rgba(236, 72, 153, 0.56); --th-glow: rgba(236, 72, 153, 0.72); --th-acc: #f472b6;
+    background: radial-gradient(circle at 50% 44%, rgba(160, 26, 108, 0.48) 0%, #120720 48%, #030207 100%);
+  }
+  #theaterOverlay.mr-theater {
+    --th-ray: rgba(56, 189, 248, 0.62); --th-glow: rgba(244, 114, 182, 0.85); --th-acc: #7dd3fc;
+    background: radial-gradient(circle at 50% 44%, #5c1968 0%, #102a5c 45%, #03050c 100%);
+  }
+
+  /* 多层旋转圣印魔法阵 */
+  .theater-circle-wrap {
+    position: absolute; left: 50%; top: 43%; width: min(460px, 88vw); aspect-ratio: 1;
+    transform: translate(-50%, -50%); pointer-events: none; z-index: 2;
+    transition: transform .55s cubic-bezier(.22,1,.36,1), opacity .45s ease;
+  }
+  .theater-circle-wrap svg { width: 100%; height: 100%; overflow: visible; }
+  .th-ring-outer { transform-origin: 200px 200px; animation: ringSpin 22s linear infinite; }
+  .th-ring-mid { transform-origin: 200px 200px; animation: ringSpinRev 15s linear infinite; }
+  .th-ring-inner { transform-origin: 200px 200px; animation: ringSpin 9s linear infinite; }
+  @keyframes ringSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+
+  /* 第一幕：信物凝结 */
+  .theater-act1, .theater-act2 {
+    position: relative; z-index: 4; display: flex; flex-direction: column; align-items: center;
+    max-width: 640px; width: 100%;
+    transition: opacity .35s ease, transform .45s cubic-bezier(.22, 1.18, .36, 1);
+  }
+  .theater-act2 { display: none; }
+  #theaterOverlay.phase-reveal .theater-act1 { display: none; }
+  #theaterOverlay.phase-reveal .theater-act2 {
+    display: flex; animation: act2BurstIn .56s cubic-bezier(.16, 1.18, .36, 1) forwards;
+  }
+  #theaterOverlay.phase-reveal .theater-circle-wrap { transform: translate(-50%, -50%) scale(1.22); opacity: 0.48; }
+  @keyframes act2BurstIn {
+    0% { opacity: 0; transform: scale(0.76) translateY(18px); filter: brightness(2.1); }
+    45% { opacity: 1; transform: scale(1.03) translateY(0); filter: brightness(1.15); }
+    100% { opacity: 1; transform: scale(1) translateY(0); filter: brightness(1); }
+  }
+
+  .theater-ks-stage {
+    position: relative; width: 196px; height: 196px; margin: 4px 0 18px;
+    display: grid; place-items: center;
+    animation: ksSummonIn 0.72s cubic-bezier(.22, 1.28, .36, 1) forwards;
+  }
+  @keyframes ksSummonIn {
+    0% { opacity: 0; transform: scale(0.28) rotate(-18deg); filter: brightness(3); }
+    55% { opacity: 1; transform: scale(1.1) rotate(3deg); filter: brightness(1.25); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); filter: brightness(1); }
+  }
+  .theater-ks-halo {
+    position: absolute; inset: -16px; border-radius: 50%;
+    background: radial-gradient(circle, var(--th-glow), transparent 66%);
+    filter: blur(18px); opacity: 0.78;
+    animation: pulsePop 1.4s ease-in-out infinite alternate;
+  }
+  .theater-ks-inner {
+    position: relative; z-index: 2; width: 100%; height: 100%;
+    animation: ksFloat 3.4s ease-in-out infinite;
+    filter: drop-shadow(0 0 22px var(--th-glow));
+  }
+  .theater-ks-inner .keepsake-svg { width: 100%; height: 100%; }
+
+  .theater-ks-title {
+    font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #fde68a;
+    text-transform: uppercase; opacity: 0.9; margin-bottom: 8px;
+    text-shadow: 0 0 12px var(--th-glow);
+  }
+  .theater-quote {
+    min-height: 54px; font-size: 18px; font-weight: 700; line-height: 1.72;
+    max-width: 520px; padding: 0 10px;
+  }
+  .theater-name { font-size: 14px; margin-top: 12px; opacity: 0.92; }
+
+  /* 第二幕：高清立绘破光登场 */
+  .theater-portrait-card {
+    position: relative; width: min(300px, 72vw); aspect-ratio: 0.72;
+    border-radius: 24px; padding: 7px;
+    background: linear-gradient(135deg, #fde68a, #f59e0b, #fff8d6, #d97706);
+    box-shadow: 0 22px 60px rgba(0,0,0,0.65), 0 0 54px var(--th-glow);
+    margin: 6px 0 14px;
+  }
+  #theaterOverlay.ur-theater .theater-portrait-card {
+    background: linear-gradient(135deg, #f9a8d4, #ec4899, #a855f7, #fde047);
+  }
+  #theaterOverlay.mr-theater .theater-portrait-card {
+    background: linear-gradient(135deg, #fde047, #ec4899, #38bdf8, #a855f7, #fde047);
+  }
+  .theater-portrait-inner {
+    position: relative; width: 100%; height: 100%; border-radius: 18px; overflow: hidden;
+    background: radial-gradient(circle at 50% 34%, rgba(255,255,255,0.22), #150c1f 74%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .theater-portrait-inner img {
+    width: 100%; height: 100%; object-fit: contain; object-position: center center; display: block;
+    filter: drop-shadow(0 6px 18px rgba(0,0,0,0.5));
+  }
+  .theater-portrait-inner::after {
+    content: ""; position: absolute; inset: -35%; pointer-events: none;
+    background: linear-gradient(118deg, transparent 40%, rgba(255,255,255,0.34) 50%, transparent 60%);
+    animation: holoSweep 3.2s ease-in-out infinite;
+  }
+  .theater-portrait-ks {
+    position: absolute; right: -14px; bottom: -14px; z-index: 6;
+    width: 72px; height: 72px; border-radius: 50%; padding: 7px;
+    background: radial-gradient(circle, rgba(255,255,255,0.24), rgba(18,8,28,0.92));
+    border: 2px solid #fde68a;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.55), 0 0 22px var(--th-glow);
+    display: grid; place-items: center;
+    animation: ksFloat 3.2s ease-in-out infinite;
+  }
+  .theater-portrait-ks .keepsake-svg { width: 100%; height: 100%; }
+  .theater-reveal-name {
+    font-size: 28px; font-weight: 900; letter-spacing: 1px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.7), 0 0 20px var(--th-glow);
+  }
+  .theater-reveal-meta { font-size: 13px; color: rgba(255,240,250,0.86); margin-top: 4px; }
+  .theater-reveal-theme-pill {
+    margin-top: 8px; padding: 4px 14px; border-radius: 999px;
+    font-size: 12px; font-weight: 800; color: #fff;
+    background: linear-gradient(135deg, rgba(245,158,11,0.85), rgba(236,72,153,0.85), rgba(56,189,248,0.85));
+    box-shadow: 0 4px 16px rgba(56,189,248,0.45);
+  }
+  .theater-continue { margin-top: 20px; }
+  .theater-flash {
+    position: fixed; inset: 0; pointer-events: none; z-index: 128;
+    background: #fff; opacity: 0; transition: opacity .34s ease;
+  }
+  .theater-flash.burst { opacity: 0.9; transition: opacity .04s ease; }
+
+  /* 移动端小屏微调 */
+  @media (max-width: 520px) {
+    .theater-ks-stage { width: 162px; height: 162px; }
+    .theater-quote { font-size: 16px; }
+    .theater-reveal-name { font-size: 23px; }
+    .theater-portrait-ks { width: 60px; height: 60px; right: -8px; bottom: -10px; }
+  }
+
 </style>
 </head>
 <body data-theme="sakura">
@@ -1051,6 +1500,7 @@
         <span class="corner-ornament co-br"></span>
         <div class="mascot-recess">
           <div class="mascot-sheen"></div>
+          <div class="mascot-keepsake-badge" id="mascotKeepsakeBadge" data-tip=""></div>
           <div class="mascot-art-wrap" id="mascotArtWrap">
             <div class="mascot-empty-art">
               <span class="big-em">🌸</span>
@@ -1240,27 +1690,76 @@
 <!-- 抽卡翻牌弹窗 -->
 <div class="overlay" id="gachaOverlay">
   <div class="gacha-stage">
-    <h3 class="gacha-title">樱花幻梦 · 点击剪影卡背翻面</h3>
-    <p class="gacha-sub">SSR 金光黑屏 · UR 信物剧场 · MR 华彩演出（黑屏后点击屏幕继续下一步）</p>
+    <h3 class="gacha-title">樱花幻梦 · 轻触或横向划动连翻</h3>
+    <p class="gacha-sub">按住卡片左右滑动可一气连翻 · 遇 SSR / UR / MR 自动开启专属信物二段式剧场</p>
+    <div class="batch-summary-bar" id="batchSummaryBar"></div>
     <div class="flip-grid" id="flipGrid"></div>
     <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
       <button class="btn-soft" id="flipAllBtn">✨ 一键全翻</button>
-      <button class="btn-ten" id="pullAgainTenBtn">🌸 再来十连</button>
+      <button class="btn-ten" id="pullAgainTenBtn">🌸 再来十连 (950✨)</button>
       <button class="btn-primary" id="closeGachaBtn">收下返回</button>
     </div>
   </div>
 </div>
 
-<!-- SSR / UR / MR 黑屏剧场演出层（等待点击继续） -->
+<!-- SSR / UR / MR 二段式华彩信物剧场 -->
 <div id="theaterOverlay">
+  <canvas id="theaterCanvas"></canvas>
+  <div class="theater-rays"></div>
+  <div class="theater-circle-wrap" id="theaterCircleWrap">
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <g class="th-ring-outer" fill="none" stroke="var(--th-acc, #fde68a)">
+        <circle cx="200" cy="200" r="186" stroke-width="1.6" opacity="0.55"/>
+        <circle cx="200" cy="200" r="172" stroke-width="1" stroke-dasharray="6 8" opacity="0.7"/>
+        <circle cx="200" cy="200" r="154" stroke-width="2" stroke-dasharray="28 10 4 10" opacity="0.5"/>
+        <circle cx="200" cy="14" r="4" fill="var(--th-acc, #fde68a)"/>
+        <circle cx="200" cy="386" r="4" fill="var(--th-acc, #fde68a)"/>
+        <circle cx="14" cy="200" r="4" fill="var(--th-acc, #fde68a)"/>
+        <circle cx="386" cy="200" r="4" fill="var(--th-acc, #fde68a)"/>
+      </g>
+      <g class="th-ring-mid" fill="none" stroke="var(--th-acc, #fde68a)" opacity="0.48">
+        <polygon points="200,52 328,274 72,274" stroke-width="1.5"/>
+        <polygon points="200,348 72,126 328,126" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="118" stroke-width="1.2" stroke-dasharray="3 6"/>
+      </g>
+      <g class="th-ring-inner" fill="none" stroke="#fff8d6" opacity="0.42">
+        <rect x="136" y="136" width="128" height="128" stroke-width="1.2"/>
+        <rect x="136" y="136" width="128" height="128" transform="rotate(45 200 200)" stroke-width="1.2"/>
+      </g>
+    </svg>
+  </div>
   <button class="theater-skip-btn" id="theaterSkipQueueBtn" type="button">跳过后续演出 ⏭</button>
-  <div class="theater-ring"></div>
-  <div class="theater-tag" id="theaterTag">UR · 命运信物</div>
-  <div class="theater-emblem" id="theaterEmblem">💎</div>
-  <div class="theater-quote" id="theaterQuote"></div>
-  <div class="theater-name" id="theaterName"></div>
-  <div class="theater-continue" id="theaterContinueHint">✦ 点击屏幕任意位置继续 ✦</div>
+
+  <!-- 第一幕：信物凝结与台词悬念 -->
+  <div class="theater-act1">
+    <div class="theater-tag" id="theaterTag">UR · 命运信物</div>
+    <div class="theater-ks-stage">
+      <div class="theater-ks-halo"></div>
+      <div class="theater-ks-inner" id="theaterKeepsakeArt"></div>
+    </div>
+    <div class="theater-ks-title" id="theaterKsTitle">KEEPSAKE · 命运信物</div>
+    <div class="theater-quote" id="theaterQuote"></div>
+    <div class="theater-name" id="theaterName"></div>
+    <div class="theater-continue" id="theaterContinueHint">✦ 轻触屏幕破光 · 揭晓真容 ✦</div>
+  </div>
+
+  <!-- 第二幕：破光揭幕与立绘亮相 -->
+  <div class="theater-act2">
+    <div class="theater-tag" id="theaterRevealTag">UR · 典藏邂逅</div>
+    <div class="theater-portrait-card">
+      <div class="theater-portrait-inner">
+        <img id="theaterPortraitImg" referrerpolicy="no-referrer" alt="" />
+      </div>
+      <div class="theater-portrait-ks" id="theaterPortraitKs"></div>
+    </div>
+    <div class="theater-reveal-name" id="theaterRevealName"></div>
+    <div class="theater-reveal-meta" id="theaterRevealMeta"></div>
+    <div class="theater-reveal-theme-pill" id="theaterRevealThemePill" style="display:none"></div>
+    <div class="theater-continue" id="theaterRevealHint">✦ 点击屏幕收下邂逅 ✦</div>
+  </div>
 </div>
+<div class="theater-flash" id="theaterFlash"></div>
+<div id="edgeFlash"></div>
 
 <!-- 角色详情弹窗 -->
 <div class="overlay" id="detailOverlay" onclick="if(event.target===this) closeModal('detailOverlay')">
@@ -1311,7 +1810,10 @@
   </div>
   <div class="rip-pack-arena" id="ripPackArena" data-tier="N">
     <div class="rip-aura" id="ripAura"></div>
+    <div class="rip-light-pillar"></div>
+    <div class="rip-upgrade-banner" id="ripUpgradeBanner">✦ 命运升阶 · 辉光觉醒！</div>
     <div class="rip-pack-body" id="ripPackBody">
+      <div class="rip-inner-stack"></div>
       <div class="rip-lower">
         <img class="pack-cover-img" src="./assets/01_樱落千缘_精修完整卡面.jpg" alt="樱落千缘卡包"
              onerror="this.style.display='none'" />
@@ -1351,37 +1853,37 @@
   const MR_DEFS = [
     {
       id: "mr_01", name: "因幡巡", work: "《魔女的夜宴》", studio: "Yuzusoft", year: 2015,
-      swimsuit: "./assets/mr/01_因幡巡_Inaba_Meguru.jpg",
+      swimsuit: "./assets/mr/01_因幡巡_Inaba_Meguru.jpg", keepsake: "樱海汽水蝴蝶结",
       themeName: "初夏樱海", themeSwatch: "linear-gradient(135deg,#ff5b8d,#35b8e8)",
       emblem: "🎀", quote: "呐呐，今天的海风超级舒服！要不要跟我一起去买两支汽水味冰棒？"
     },
     {
       id: "mr_02", name: "椎名真由理", work: "《命运石之门》", studio: "5pb. / Nitroplus", year: 2009,
-      swimsuit: "./assets/mr/02_椎名真由理_Shiina_Mayuri.jpg",
+      swimsuit: "./assets/mr/02_椎名真由理_Shiina_Mayuri.jpg", keepsake: "星尘怀表",
       themeName: "星尘怀表", themeSwatch: "linear-gradient(135deg,#3d8bff,#93c5fd)",
       emblem: "⏱️", quote: "嘟嘟噜～真由氏觉得，只要大家还在一起看星星，怀表就永远不会停下哦。"
     },
     {
       id: "mr_03", name: "亚托莉", work: "《ATRI -My Dear Moments-》", studio: "Frontwing", year: 2020,
-      swimsuit: "./assets/mr/03_亚托莉_ATRI.jpg",
+      swimsuit: "./assets/mr/03_亚托莉_ATRI.jpg", keepsake: "蔚蓝海潮结晶",
       themeName: "蔚蓝海潮", themeSwatch: "linear-gradient(135deg,#0ea5e9,#67e8f9)",
       emblem: "🌊", quote: "因为我是高性能的！哪怕这片蔚蓝大海沉入时光尽头，我也会永远记住你。"
     },
     {
       id: "mr_04", name: "莫妮卡", work: "《心跳文学部》", studio: "Team Salvato", year: 2017,
-      swimsuit: "./assets/mr/04_莫妮卡_Monika.jpg",
+      swimsuit: "./assets/mr/04_莫妮卡_Monika.jpg", keepsake: "绿野金羽诗笔",
       themeName: "绿野日落", themeSwatch: "linear-gradient(135deg,#10b981,#f59e0b)",
       emblem: "✒️", quote: "夕阳把海面染成琥珀色的时候，这个世界里好像真的只剩下你和我了呢。"
     },
     {
       id: "mr_05", name: "古手梨花", work: "《寒蝉鸣泣之时》", studio: "07th Expansion", year: 2002,
-      swimsuit: "./assets/mr/05_古手梨花_Furude_Rika.jpg",
+      swimsuit: "./assets/mr/05_古手梨花_Furude_Rika.jpg", keepsake: "盛夏琉璃风铃",
       themeName: "盛夏祭典", themeSwatch: "linear-gradient(135deg,#7c4dff,#c084fc)",
       emblem: "🎐", quote: "咪啪～跨越无数个炎热的六月，终于迎来了和大家一起笑着看海的奇迹呢。"
     },
     {
       id: "mr_06", name: "阿尔托莉雅·潘德拉贡", work: "《Fate/stay night》", studio: "TYPE-MOON", year: 2004,
-      swimsuit: "./assets/mr/06_阿尔托莉雅_Artoria_Pendragon.jpg",
+      swimsuit: "./assets/mr/06_阿尔托莉雅_Artoria_Pendragon.jpg", keepsake: "誓约圣剑圣冠",
       themeName: "碧海圣剑", themeSwatch: "linear-gradient(135deg,#2563eb,#d99b26)",
       emblem: "⚔️", quote: "吾问汝，汝可是吾之御主？即便是在盛夏的海滨，誓约之剑亦将为你而闪耀。"
     }
@@ -1562,19 +2064,728 @@
   let dexPageLimit = 60;
   let marketFilterRarity = "ALL";
   let trophyFilterCat = "全部";
-  // ==================== 经典 Web Audio 音效引擎（回归 v7 核心抽卡/翻牌/交互音效，去除皮肤专属怪异音效） ====================
+  // ==================== 专属高精矢量信物图腾引擎 (6 MR + 50 UR + 6 SSR) ====================
+  const KeepsakeSVG = (() => {
+    // 统一 SVG 容器包裹（保证每件信物在剧场/展台/角标中都能独立渲染，避免渐变 ID 冲突）
+    let uidSeq = 0;
+    function wrap(body, primary = "#fde047", secondary = "#ec4899") {
+      uidSeq += 1;
+      const p = `ks${uidSeq}`;
+      const rendered = body.replace(/__ID__/g, p);
+      return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="keepsake-svg" data-c1="${primary}" data-c2="${secondary}">${rendered}</svg>`;
+    }
+
+    // 通用星芒闪光辅助
+    const spark = (x, y, s = 6, fill = "#fff8d6", op = 0.95) =>
+      `<path d="M${x} ${y-s} Q${x} ${y} ${x+s} ${y} Q${x} ${y} ${x} ${y+s} Q${x} ${y} ${x-s} ${y} Q${x} ${y} ${x} ${y-s}Z" fill="${fill}" opacity="${op}"/>`;
+
+    // 6 款 MR 盛夏华彩典藏专属超精信物
+    const MR_SVGS = {
+      // 因幡巡：樱海双翼波点蝴蝶结 + 汽水冰棒星辉徽
+      mr_01: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="45%" r="52%">
+            <stop offset="0%" stop-color="#fff0f6" stop-opacity="0.95"/>
+            <stop offset="65%" stop-color="#ff5b8d" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#35b8e8" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="__ID__pink" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffb3cd"/><stop offset="50%" stop-color="#ff5b8d"/><stop offset="100%" stop-color="#c91f59"/>
+          </linearGradient>
+          <linearGradient id="__ID__aqua" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#d2f7ff"/><stop offset="48%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0284c7"/>
+          </linearGradient>
+          <linearGradient id="__ID__gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff6cf"/><stop offset="55%" stop-color="#f5c056"/><stop offset="100%" stop-color="#b87429"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="52" fill="url(#__ID__bg)"/>
+        <circle cx="60" cy="60" r="44" fill="none" stroke="url(#__ID__gold)" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.8"/>
+        <!-- 汽水冰棒斜插在后 -->
+        <g transform="rotate(24 60 60)">
+          <rect x="55" y="72" width="10" height="28" rx="5" fill="#f3cfa0" stroke="#9e6d36" stroke-width="1.5"/>
+          <path d="M44 26 A16 16 0 0 1 76 26 L76 68 Q76 74 70 74 L50 74 Q44 74 44 68 Z" fill="url(#__ID__aqua)" stroke="#fff" stroke-width="2"/>
+          <rect x="49" y="29" width="6" height="32" rx="3" fill="#fff" opacity="0.45"/>
+          <circle cx="65" cy="40" r="3" fill="#fff" opacity="0.6"/><circle cx="68" cy="54" r="2.2" fill="#fff" opacity="0.5"/>
+        </g>
+        <!-- 双翼蝴蝶结 -->
+        <path d="M58 61 C42 40, 14 42, 16 62 C18 78, 42 78, 58 65 Z" fill="url(#__ID__pink)" stroke="#fff4f8" stroke-width="2"/>
+        <path d="M62 61 C78 40, 106 42, 104 62 C102 78, 78 78, 62 65 Z" fill="url(#__ID__pink)" stroke="#fff4f8" stroke-width="2"/>
+        <path d="M53 67 L34 94 L46 91 L52 99 L59 71 Z" fill="url(#__ID__pink)" stroke="#fff4f8" stroke-width="1.5"/>
+        <path d="M67 67 L86 94 L74 91 L68 99 L61 71 Z" fill="url(#__ID__pink)" stroke="#fff4f8" stroke-width="1.5"/>
+        <!-- 波点高光 -->
+        <circle cx="30" cy="56" r="3" fill="#fff" opacity="0.72"/><circle cx="39" cy="65" r="2.4" fill="#fff" opacity="0.65"/>
+        <circle cx="90" cy="56" r="3" fill="#fff" opacity="0.72"/><circle cx="81" cy="65" r="2.4" fill="#fff" opacity="0.65"/>
+        <!-- 中央金边宝石结 -->
+        <rect x="49" y="51" width="22" height="22" rx="8" fill="url(#__ID__gold)" stroke="#fffbe8" stroke-width="1.8"/>
+        <circle cx="60" cy="62" r="5.5" fill="#fff0f6"/>
+        <circle cx="58.5" cy="60.5" r="2" fill="#fff"/>
+        ${spark(26, 30, 8, "#fff2f7")}${spark(95, 34, 7, "#b8f2ff")}${spark(96, 86, 6, "#ffe89e")}
+      `, "#ff5b8d", "#35b8e8"),
+
+      // 椎名真由理：星尘怀表（齿轮与走动指针）
+      mr_02: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="50%" r="52%">
+            <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+            <stop offset="65%" stop-color="#3d8bff" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="__ID__rim" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/><stop offset="35%" stop-color="#93c5fd"/><stop offset="70%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#1d4ed8"/>
+          </linearGradient>
+          <radialGradient id="__ID__face" cx="40%" cy="35%" r="65%">
+            <stop offset="0%" stop-color="#1e3a8a"/><stop offset="65%" stop-color="#0f1e42"/><stop offset="100%" stop-color="#060c1f"/>
+          </radialGradient>
+          <linearGradient id="__ID__gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef9c3"/><stop offset="100%" stop-color="#ca8a04"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="62" r="52" fill="url(#__ID__bg)"/>
+        <!-- 怀表吊环与表冠 -->
+        <circle cx="60" cy="15" r="8" fill="none" stroke="url(#__ID__rim)" stroke-width="3.2"/>
+        <rect x="53" y="21" width="14" height="9" rx="3" fill="url(#__ID__gold)" stroke="#fff" stroke-width="1.2"/>
+        <!-- 外壳与刻度光环 -->
+        <circle cx="60" cy="66" r="39" fill="url(#__ID__rim)" stroke="#fff" stroke-width="2"/>
+        <circle cx="60" cy="66" r="33" fill="url(#__ID__face)" stroke="url(#__ID__gold)" stroke-width="2"/>
+        <!-- 星尘刻度点 -->
+        <circle cx="60" cy="39" r="2.2" fill="#fde047"/><circle cx="60" cy="93" r="2.2" fill="#fde047"/>
+        <circle cx="33" cy="66" r="2.2" fill="#fde047"/><circle cx="87" cy="66" r="2.2" fill="#fde047"/>
+        <circle cx="79" cy="47" r="1.4" fill="#93c5fd"/><circle cx="41" cy="47" r="1.4" fill="#93c5fd"/>
+        <circle cx="79" cy="85" r="1.4" fill="#93c5fd"/><circle cx="41" cy="85" r="1.4" fill="#93c5fd"/>
+        <!-- 世界线星轨弧 -->
+        <ellipse cx="60" cy="66" rx="22" ry="11" fill="none" stroke="#60a5fa" stroke-width="1.4" transform="rotate(-28 60 66)" opacity="0.8"/>
+        <!-- 怀表指针 -->
+        <line x1="60" y1="66" x2="60" y2="45" stroke="#fff8d6" stroke-width="3" stroke-linecap="round" class="ks-hand-slow"/>
+        <line x1="60" y1="66" x2="77" y2="74" stroke="#93c5fd" stroke-width="2.2" stroke-linecap="round" class="ks-hand-fast"/>
+        <circle cx="60" cy="66" r="4" fill="url(#__ID__gold)" stroke="#fff" stroke-width="1"/>
+        <!-- 玻璃反光 -->
+        <path d="M36 53 A28 28 0 0 1 70 39" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.38"/>
+        ${spark(22, 30, 8, "#e0f2fe")}${spark(98, 42, 7, "#fef08a")}${spark(92, 96, 6, "#93c5fd")}
+      `, "#3d8bff", "#fde047"),
+
+      // 亚托莉：蔚蓝海潮结晶（棱镜水滴 + 气泡双翼）
+      mr_03: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="48%" r="52%">
+            <stop offset="0%" stop-color="#e0f9ff" stop-opacity="0.95"/>
+            <stop offset="60%" stop-color="#14a3c7" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#0e7490" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="__ID__gem1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/><stop offset="35%" stop-color="#7dd3fc"/><stop offset="75%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0c4a6e"/>
+          </linearGradient>
+          <linearGradient id="__ID__gem2" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#cffafe"/><stop offset="55%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0369a1"/>
+          </linearGradient>
+          <linearGradient id="__ID__red" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fda4af"/><stop offset="100%" stop-color="#e11d48"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="52" fill="url(#__ID__bg)"/>
+        <!-- 潮汐圆环与羽翼丝带 -->
+        <path d="M16 64 Q36 96 60 98 Q84 96 104 64" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+        <path d="M22 52 Q6 42 18 28 Q30 34 38 50 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.6" opacity="0.88"/>
+        <path d="M98 52 Q114 42 102 28 Q90 34 82 50 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.6" opacity="0.88"/>
+        <!-- 水滴菱面结晶 -->
+        <polygon points="60,12 86,58 60,104 34,58" fill="url(#__ID__gem1)" stroke="#fff" stroke-width="2"/>
+        <polygon points="60,12 72,58 60,104 48,58" fill="url(#__ID__gem2)" opacity="0.82"/>
+        <polygon points="60,12 86,58 60,48" fill="#ffffff" opacity="0.45"/>
+        <polygon points="34,58 60,48 60,104" fill="#0c4a6e" opacity="0.28"/>
+        <!-- 亚托莉红瞳心核 -->
+        <circle cx="60" cy="56" r="9.5" fill="url(#__ID__red)" stroke="#fff" stroke-width="2"/>
+        <circle cx="57" cy="53" r="3" fill="#fff" opacity="0.85"/>
+        <!-- 浮升气泡 -->
+        <circle cx="30" cy="82" r="5" fill="#e0f9ff" stroke="#38bdf8" stroke-width="1.2" opacity="0.8"/>
+        <circle cx="91" cy="78" r="4" fill="#e0f9ff" stroke="#38bdf8" stroke-width="1.2" opacity="0.8"/>
+        <circle cx="88" cy="24" r="3.5" fill="#fff" opacity="0.8"/>
+        ${spark(28, 22, 7, "#cffafe")}${spark(94, 38, 7, "#fff")}
+      `, "#14a3c7", "#38bdf8"),
+
+      // 莫妮卡：绿野日落金羽钢笔 + 诗卷圆徽
+      mr_04: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="50%" r="52%">
+            <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.92"/>
+            <stop offset="58%" stop-color="#10b981" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#065f46" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="__ID__em" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#a7f3d0"/><stop offset="48%" stop-color="#10b981"/><stop offset="100%" stop-color="#047857"/>
+          </linearGradient>
+          <linearGradient id="__ID__gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef9c3"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="52" fill="url(#__ID__bg)"/>
+        <!-- 白色蝴蝶结光环衬底 -->
+        <path d="M58 28 C38 14, 18 24, 24 38 C32 42, 48 36, 58 32 Z" fill="#fff" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
+        <path d="M62 28 C82 14, 102 24, 96 38 C88 42, 72 36, 62 32 Z" fill="#fff" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
+        <!-- 诗卷羊皮纸 -->
+        <rect x="28" y="34" width="64" height="62" rx="10" fill="#fffbeb" stroke="url(#__ID__gold)" stroke-width="2.6"/>
+        <line x1="38" y1="49" x2="72" y2="49" stroke="#d97706" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+        <line x1="38" y1="60" x2="80" y2="60" stroke="#10b981" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+        <line x1="38" y1="71" x2="75" y2="71" stroke="#d97706" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+        <line x1="38" y1="82" x2="62" y2="82" stroke="#10b981" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+        <!-- 斜置金羽钢笔 -->
+        <g transform="rotate(36 62 58)">
+          <path d="M62 12 C80 28, 76 58, 62 78 C48 58, 44 28, 62 12 Z" fill="url(#__ID__em)" stroke="#fff" stroke-width="1.8"/>
+          <path d="M62 16 L62 96" stroke="#fef3c7" stroke-width="2"/>
+          <polygon points="55,78 69,78 62,102" fill="url(#__ID__gold)" stroke="#fffbeb" stroke-width="1.2"/>
+          <circle cx="62" cy="86" r="2.2" fill="#064e3b"/>
+        </g>
+        ${spark(22, 76, 7, "#fde68a")}${spark(98, 28, 8, "#a7f3d0")}${spark(94, 88, 6, "#fff")}
+      `, "#10b981", "#f59e0b"),
+
+      // 古手梨花：盛夏祭典琉璃风铃 + 短册
+      mr_05: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="42%" r="54%">
+            <stop offset="0%" stop-color="#f3e8ff" stop-opacity="0.95"/>
+            <stop offset="60%" stop-color="#7c4dff" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#4c1d95" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="__ID__glass" cx="38%" cy="32%" r="65%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+            <stop offset="45%" stop-color="#c4b5fd" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.92"/>
+          </radialGradient>
+          <linearGradient id="__ID__strip" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#fde68a"/><stop offset="50%" stop-color="#f472b6"/><stop offset="100%" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="58" r="52" fill="url(#__ID__bg)"/>
+        <!-- 祭典金绳 -->
+        <line x1="60" y1="6" x2="60" y2="26" stroke="#fde68a" stroke-width="2.5"/>
+        <circle cx="60" cy="24" r="4" fill="#ec4899" stroke="#fff" stroke-width="1.2"/>
+        <!-- 风铃琉璃罩 -->
+        <path d="M30 58 C30 28, 90 28, 90 58 C90 66, 82 70, 76 70 L44 70 C38 70, 30 66, 30 58 Z" fill="url(#__ID__glass)" stroke="#fff" stroke-width="2"/>
+        <!-- 花纹与反光 -->
+        <path d="M38 46 Q60 32 82 46" fill="none" stroke="#fff" stroke-width="2" opacity="0.55"/>
+        <ellipse cx="46" cy="43" rx="6" ry="11" fill="#fff" opacity="0.38" transform="rotate(22 46 43)"/>
+        <circle cx="72" cy="55" r="5" fill="#f472b6" opacity="0.8"/>
+        <circle cx="56" cy="60" r="3.5" fill="#fde047" opacity="0.85"/>
+        <!-- 铃舌与短册摇曳 -->
+        <line x1="60" y1="68" x2="60" y2="82" stroke="#fde68a" stroke-width="2"/>
+        <circle cx="60" cy="72" r="4" fill="#fef08a"/>
+        <g class="ks-sway">
+          <rect x="50" y="81" width="20" height="32" rx="3" fill="url(#__ID__strip)" stroke="#fff" stroke-width="1.6"/>
+          <circle cx="60" cy="91" r="2.2" fill="#fff" opacity="0.85"/>
+          <line x1="60" y1="96" x2="60" y2="106" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+        </g>
+        ${spark(22, 38, 7, "#e9d5ff")}${spark(98, 34, 8, "#fde68a")}${spark(88, 92, 6, "#c4b5fd")}
+      `, "#7c4dff", "#c084fc"),
+
+      // 阿尔托莉雅·潘德拉贡：誓约胜利之剑 + 黄金圣冠
+      mr_06: () => wrap(`
+        <defs>
+          <radialGradient id="__ID__bg" cx="50%" cy="48%" r="54%">
+            <stop offset="0%" stop-color="#fef9c3" stop-opacity="0.9"/>
+            <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.32"/>
+            <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="__ID__gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef9c3"/><stop offset="45%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#92400e"/>
+          </linearGradient>
+          <linearGradient id="__ID__blade" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#dbeafe"/><stop offset="50%" stop-color="#ffffff"/><stop offset="100%" stop-color="#60a5fa"/>
+          </linearGradient>
+          <linearGradient id="__ID__royal" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1e3a8a"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="53" fill="url(#__ID__bg)"/>
+        <!-- 圣光十字背景 -->
+        <polygon points="60,4 66,54 116,60 66,66 60,116 54,66 4,60 54,54" fill="#fef08a" opacity="0.22"/>
+        <!-- 黄金王冠衬顶 -->
+        <path d="M36 28 L42 15 L52 24 L60 11 L68 24 L78 15 L84 28 Z" fill="url(#__ID__gold)" stroke="#fff" stroke-width="1.4"/>
+        <!-- 誓约胜利之剑 -->
+        <polygon points="60,22 68,42 66,80 54,80 52,42" fill="url(#__ID__blade)" stroke="#fef08a" stroke-width="1.6"/>
+        <line x1="60" y1="26" x2="60" y2="79" stroke="#2563eb" stroke-width="2" opacity="0.75"/>
+        <!-- 华丽蓝金护手 -->
+        <path d="M32 76 L50 72 L60 70 L70 72 L88 76 L84 85 L68 83 L60 88 L52 83 L36 85 Z" fill="url(#__ID__gold)" stroke="#fff" stroke-width="1.6"/>
+        <circle cx="60" cy="79" r="5" fill="url(#__ID__royal)" stroke="#fef08a" stroke-width="1.4"/>
+        <!-- 剑柄与剑首 -->
+        <rect x="55" y="85" width="10" height="20" rx="2" fill="url(#__ID__royal)" stroke="url(#__ID__gold)" stroke-width="1.6"/>
+        <polygon points="60,113 53,105 60,101 67,105" fill="url(#__ID__gold)" stroke="#fff" stroke-width="1.2"/>
+        ${spark(28, 36, 9, "#fef08a")}${spark(92, 34, 8, "#dbeafe")}${spark(90, 92, 6, "#fef08a")}
+      `, "#2563eb", "#f59e0b"),
+    };
+
+    // 50 位 UR 专属定制 SVG 信物生成器（逐一映射原梗与主辅色调！）
+    const UR_SVG_BUILDERS = {
+      // 1 远坂凛：红宝石吊坠
+      ur_01: () => wrap(`<defs><radialGradient id="__ID__g"><stop offset="0%" stop-color="#ff85a1"/><stop offset="55%" stop-color="#e11d48"/><stop offset="100%" stop-color="#7f1d1d"/></radialGradient></defs>
+        <circle cx="60" cy="24" r="9" fill="none" stroke="#fde68a" stroke-width="3"/>
+        <path d="M60 32 L60 40" stroke="#fde68a" stroke-width="3"/>
+        <polygon points="60,36 88,62 60,102 32,62" fill="url(#__ID__g)" stroke="#fde68a" stroke-width="3"/>
+        <polygon points="60,36 74,62 60,86 46,62" fill="#fda4af" opacity="0.55"/>
+        <polygon points="60,36 88,62 60,55" fill="#fff" opacity="0.32"/>
+        <circle cx="52" cy="54" r="3.5" fill="#fff" opacity="0.85"/>${spark(28,36,8,"#fda4af")}${spark(94,42,7,"#fde68a")}`, "#e11d48", "#fde68a"),
+      // 2 古河渚：团子大家族
+      ur_02: () => wrap(`<defs><radialGradient id="__ID__p"><stop offset="0%" stop-color="#ffe4ee"/><stop offset="100%" stop-color="#f472b6"/></radialGradient><radialGradient id="__ID__b"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#38bdf8"/></radialGradient><radialGradient id="__ID__y"><stop offset="0%" stop-color="#fef9c3"/><stop offset="100%" stop-color="#facc15"/></radialGradient></defs>
+        <circle cx="42" cy="70" r="21" fill="url(#__ID__b)" stroke="#fff" stroke-width="2.2"/>
+        <circle cx="78" cy="70" r="21" fill="url(#__ID__y)" stroke="#fff" stroke-width="2.2"/>
+        <ellipse cx="60" cy="50" rx="26" ry="22" fill="url(#__ID__p)" stroke="#fff" stroke-width="2.5"/>
+        <line x1="51" y1="45" x2="51" y2="52" stroke="#5b2c43" stroke-width="3" stroke-linecap="round"/>
+        <line x1="69" y1="45" x2="69" y2="52" stroke="#5b2c43" stroke-width="3" stroke-linecap="round"/>
+        <line x1="35" y1="67" x2="35" y2="73" stroke="#1e3a5f" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="46" y1="67" x2="46" y2="73" stroke="#1e3a5f" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="74" y1="67" x2="74" y2="73" stroke="#713f12" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="85" y1="67" x2="85" y2="73" stroke="#713f12" stroke-width="2.6" stroke-linecap="round"/>
+        ${spark(26,32,7,"#fbcfe8")}${spark(94,30,8,"#fef08a")}${spark(60,98,6,"#bae6fd")}`, "#f472b6", "#fde047"),
+      // 3 立华奏：音速手刃与天使双翼
+      ur_03: () => wrap(`<defs><linearGradient id="__ID__w" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#bae6fd"/></linearGradient></defs>
+        <path d="M58 62 C36 28, 12 34, 10 56 C24 54, 34 62, 24 76 C38 74, 48 68, 58 68 Z" fill="url(#__ID__w)" stroke="#7dd3fc" stroke-width="1.8"/>
+        <path d="M62 62 C84 28, 108 34, 110 56 C96 54, 86 62, 96 76 C82 74, 72 68, 62 68 Z" fill="url(#__ID__w)" stroke="#7dd3fc" stroke-width="1.8"/>
+        <polygon points="60,12 72,62 60,104 48,62" fill="#e0f2fe" stroke="#fff" stroke-width="2"/>
+        <line x1="60" y1="16" x2="60" y2="96" stroke="#38bdf8" stroke-width="2.5"/>
+        <circle cx="60" cy="60" r="9" fill="#fff" stroke="#7dd3fc" stroke-width="2"/>${spark(60,16,8,"#fff")}${spark(26,28,6,"#e0f2fe")}`, "#38bdf8", "#f8fafc"),
+      // 4 丛雨：神刀丛雨丸
+      ur_04: () => wrap(`<defs><linearGradient id="__ID__b" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d8f5d6"/><stop offset="50%" stop-color="#ffffff"/><stop offset="100%" stop-color="#86efac"/></linearGradient></defs>
+        <g transform="rotate(-38 60 60)">
+          <path d="M56 8 Q62 12 64 70 L52 70 Z" fill="url(#__ID__b)" stroke="#34d399" stroke-width="1.8"/>
+          <rect x="44" y="68" width="28" height="7" rx="3" fill="#f59e0b" stroke="#fff" stroke-width="1.4"/>
+          <rect x="53" y="75" width="10" height="30" rx="2" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.4"/>
+          <path d="M53 82 L63 86 M53 90 L63 94 M53 98 L63 102" stroke="#fde68a" stroke-width="1.6"/>
+          <path d="M58 105 C68 110, 74 102, 70 94" fill="none" stroke="#ec4899" stroke-width="2.4" stroke-linecap="round"/>
+        </g>${spark(28,32,8,"#86efac")}${spark(92,40,7,"#fbcfe8")}${spark(86,88,6,"#fde68a")}`, "#34d399", "#a855f7"),
+      // 5 绫地宁宁：心之碎片
+      ur_05: () => wrap(`<defs><linearGradient id="__ID__h" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f5d0fe"/><stop offset="48%" stop-color="#c084fc"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient></defs>
+        <path d="M60 98 C22 72, 16 40, 38 28 C50 22, 58 34, 60 40 C62 34, 70 22, 82 28 C104 40, 98 72, 60 98 Z" fill="url(#__ID__h)" stroke="#fff" stroke-width="2.5"/>
+        <path d="M60 40 L48 64 L68 72 L56 96" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.85"/>
+        <circle cx="42" cy="44" r="6" fill="#fff" opacity="0.4"/>${spark(88,28,8,"#f5d0fe")}${spark(26,78,6,"#fff")}`, "#c084fc", "#f5d0fe"),
+      // 6 水上由岐：天空之向日葵
+      ur_06: () => wrap(`<g transform="translate(60,60)">
+        ${Array.from({length:12},(_,i)=>`<ellipse cx="0" cy="-34" rx="8" ry="18" fill="${i%2?'#facc15':'#fbbf24'}" stroke="#fff8d6" stroke-width="1" transform="rotate(${i*30})"/>`).join('')}
+        <circle r="19" fill="#78350f" stroke="#fde047" stroke-width="2.5"/>
+        <circle cx="-5" cy="-5" r="2.2" fill="#f59e0b"/><circle cx="6" cy="-4" r="2.2" fill="#f59e0b"/><circle cx="0" cy="5" r="2.2" fill="#f59e0b"/><circle cx="-7" cy="6" r="2" fill="#fbbf24"/><circle cx="7" cy="6" r="2" fill="#fbbf24"/>
+      </g>${spark(20,22,7,"#bae6fd")}${spark(100,26,7,"#fff")}`, "#fbbf24", "#38bdf8"),
+      // 7 冬马和纱：黑键琴谱
+      ur_07: () => wrap(`<rect x="18" y="34" width="84" height="52" rx="8" fill="#1e1b4b" stroke="#e2e8f0" stroke-width="2.5"/>
+        ${[0,1,2,3,4,5].map(i=>`<rect x="${24+i*12}" y="40" width="10.5" height="40" rx="2" fill="#fff"/>`).join('')}
+        ${[0,1,3,4].map(i=>`<rect x="${31+i*12}" y="40" width="7.5" height="24" rx="1.5" fill="#0f172a"/>`).join('')}
+        <path d="M24 22 Q48 10 72 22 T102 18" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.8"/>
+        <circle cx="88" cy="24" r="5" fill="#fde047"/><line x1="92" y1="24" x2="92" y2="11" stroke="#fde047" stroke-width="2.2"/>
+        ${spark(26,96,6,"#bae6fd")}${spark(96,94,7,"#fff")}`, "#60a5fa", "#1e1b4b"),
+      // 8 牧濑红莉栖：LabMem 徽章
+      ur_08: () => wrap(`<defs><linearGradient id="__ID__m" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f8fafc"/><stop offset="50%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#334155"/></linearGradient></defs>
+        <path d="M60 12 L94 26 L90 72 L60 106 L30 72 L26 26 Z" fill="url(#__ID__m)" stroke="#fde68a" stroke-width="2.6"/>
+        <path d="M60 22 L84 32 L81 68 L60 94 L39 68 L36 32 Z" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.4"/>
+        <text x="60" y="64" text-anchor="middle" font-size="22" font-weight="900" fill="#fde68a" font-family="monospace">004</text>
+        <ellipse cx="60" cy="58" rx="38" ry="14" fill="none" stroke="#38bdf8" stroke-width="1.5" transform="rotate(-20 60 58)" opacity="0.75"/>
+        ${spark(24,22,7,"#fca5a5")}${spark(96,86,7,"#38bdf8")}`, "#dc2626", "#fde68a"),
+      // 9 苍崎青子：第五法星光
+      ur_09: () => wrap(`<defs><radialGradient id="__ID__s"><stop offset="0%" stop-color="#fff"/><stop offset="45%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#1e40af" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="60" cy="60" r="46" fill="url(#__ID__s)"/>
+        <circle cx="60" cy="60" r="38" fill="none" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 4"/>
+        <polygon points="60,12 68,46 106,44 74,64 88,98 60,76 32,98 46,64 14,44 52,46" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+        <circle cx="60" cy="60" r="10" fill="#2563eb" stroke="#fde047" stroke-width="2"/>${spark(96,24,7,"#fde047")}${spark(24,90,6,"#bae6fd")}`, "#3b82f6", "#fde047"),
+      // 10 爱尔奎特：真祖之月
+      ur_10: () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="60%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#dc2626"/></linearGradient></defs>
+        <circle cx="60" cy="60" r="42" fill="none" stroke="#fca5a5" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.8"/>
+        <path d="M72 16 A42 42 0 1 0 98 84 A32 32 0 1 1 72 16 Z" fill="url(#__ID__g)" stroke="#fff" stroke-width="2"/>
+        <circle cx="76" cy="48" r="10" fill="#dc2626" opacity="0.9" stroke="#fde68a" stroke-width="1.6"/>
+        ${spark(84,26,8,"#fef08a")}${spark(32,92,6,"#fca5a5")}`, "#f59e0b", "#dc2626"),
+      // 11 间桐樱：樱色发带
+      ur_11: () => wrap(`<path d="M58 58 C34 30, 12 36, 16 58 C20 74, 42 74, 58 62 Z" fill="#f9a8d4" stroke="#fff" stroke-width="2"/>
+        <path d="M62 58 C86 30, 108 36, 104 58 C100 74, 78 74, 62 62 Z" fill="#f472b6" stroke="#fff" stroke-width="2"/>
+        <path d="M54 64 L34 100 L48 94 L55 104 L60 66 Z" fill="#ec4899" stroke="#fff" stroke-width="1.5"/>
+        <path d="M66 64 L86 100 L72 94 L65 104 L60 66 Z" fill="#f472b6" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="60" cy="60" r="11" fill="#db2777" stroke="#fce7f3" stroke-width="2.2"/>
+        ${spark(26,28,7,"#fbcfe8")}${spark(94,34,6,"#fff")}`, "#ec4899", "#fbcfe8"),
+      // 12 伊莉雅：冬之圣杯
+      ur_12: () => wrap(`<defs><linearGradient id="__ID__c" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="50%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs>
+        <path d="M32 28 L88 28 L80 62 Q76 76 60 76 Q44 76 40 62 Z" fill="url(#__ID__c)" stroke="#fde68a" stroke-width="2.4"/>
+        <rect x="54" y="75" width="12" height="18" fill="#e9d5ff" stroke="#fde68a" stroke-width="1.6"/>
+        <ellipse cx="60" cy="96" rx="22" ry="7" fill="#c084fc" stroke="#fde68a" stroke-width="2"/>
+        <ellipse cx="60" cy="28" rx="28" ry="6" fill="#fef08a" stroke="#fff" stroke-width="1.6"/>
+        ${spark(60,14,8,"#e0f2fe")}${spark(26,48,6,"#f5d0fe")}${spark(94,46,6,"#fff")}`, "#a855f7", "#e0f2fe"),
+      // 13 鸣濑白羽：七影蝶
+      ur_13: () => wrap(`<defs><linearGradient id="__ID__b1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#bae6fd"/><stop offset="50%" stop-color="#e0e7ff"/><stop offset="100%" stop-color="#fbcfe8"/></linearGradient></defs>
+        <path d="M58 58 C34 14, 6 24, 16 58 C24 72, 46 72, 58 62 Z" fill="url(#__ID__b1)" stroke="#fff" stroke-width="2" opacity="0.92"/>
+        <path d="M62 58 C86 14, 114 24, 104 58 C96 72, 74 72, 62 62 Z" fill="url(#__ID__b1)" stroke="#fff" stroke-width="2" opacity="0.92"/>
+        <path d="M58 64 C32 66, 20 90, 38 98 C50 100, 56 80, 58 68 Z" fill="#c4b5fd" stroke="#fff" stroke-width="1.6" opacity="0.9"/>
+        <path d="M62 64 C88 66, 100 90, 82 98 C70 100, 64 80, 62 68 Z" fill="#93c5fd" stroke="#fff" stroke-width="1.6" opacity="0.9"/>
+        <rect x="57" y="42" width="6" height="36" rx="3" fill="#fde68a"/>
+        ${spark(28,38,6,"#fef08a")}${spark(92,40,6,"#7dd3fc")}${spark(60,22,8,"#fff")}`, "#93c5fd", "#fbcfe8"),
+      // 14 神尾观铃：恐龙玩偶
+      ur_14: () => wrap(`<circle cx="62" cy="54" r="24" fill="#86efac" stroke="#fff" stroke-width="2"/>
+        <ellipse cx="64" cy="84" rx="22" ry="18" fill="#4ade80" stroke="#fff" stroke-width="2"/>
+        <path d="M36 96 L48 80 L48 96 Z" fill="#22c55e" stroke="#fff" stroke-width="1.5"/>
+        <path d="M62 28 L68 18 L74 28 L82 22 L84 34 L90 34 L86 44" fill="#fde047" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="52" cy="49" r="3.5" fill="#1e293b"/><circle cx="51" cy="47.8" r="1.2" fill="#fff"/>
+        <ellipse cx="62" cy="85" rx="10" ry="12" fill="#dcfce7"/>
+        ${spark(24,28,7,"#bae6fd")}${spark(96,26,6,"#fef08a")}`, "#4ade80", "#38bdf8"),
+      // 15 藤林杏：精装厚词典
+      ur_15: () => wrap(`<g transform="rotate(-12 60 60)">
+        <rect x="26" y="18" width="68" height="82" rx="6" fill="#7c3aed" stroke="#fde68a" stroke-width="2.5"/>
+        <rect x="26" y="18" width="14" height="82" rx="4" fill="#5b21b6" stroke="#fde68a" stroke-width="1.8"/>
+        <rect x="46" y="34" width="38" height="24" rx="4" fill="#f5d0fe" stroke="#fde68a" stroke-width="1.5"/>
+        <line x1="52" y1="43" x2="78" y2="43" stroke="#6d28d9" stroke-width="2.4"/>
+        <line x1="52" y1="51" x2="70" y2="51" stroke="#6d28d9" stroke-width="2"/>
+        <path d="M60 100 L60 112 L68 106 L76 112 L76 100" fill="#ec4899" stroke="#fff" stroke-width="1"/>
+      </g>${spark(96,28,8,"#fde047")}${spark(24,84,6,"#e9d5ff")}`, "#7c3aed", "#fde68a"),
+      // 16 坂上智代：樱花并木道花徽
+      ur_16: () => wrap(`<g transform="translate(60,60)">
+        ${[0,1,2,3,4].map(i=>`<path d="M0 0 C-14 -16, -12 -40, 0 -46 C4 -40, -2 -34, 0 -30 C2 -34, -4 -40, 0 -46 C12 -40, 14 -16, 0 0 Z" fill="#fbcfe8" stroke="#f472b6" stroke-width="1.8" transform="rotate(${i*72})"/>`).join('')}
+        <circle r="11" fill="#fde047" stroke="#fff" stroke-width="2"/>
+      </g>${spark(22,26,6,"#fbcfe8")}${spark(98,86,7,"#fff")}`, "#f472b6", "#fde047"),
+      // 17 月宫亚由：鲷鱼烧
+      ur_17: () => wrap(`<defs><linearGradient id="__ID__t" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fde68a"/><stop offset="55%" stop-color="#d97706"/><stop offset="100%" stop-color="#92400e"/></linearGradient></defs>
+        <path d="M22 60 C22 32, 68 28, 86 52 L106 36 L98 60 L106 84 L86 68 C68 92, 22 88, 22 60 Z" fill="url(#__ID__t)" stroke="#fff8d6" stroke-width="2.2"/>
+        <circle cx="40" cy="54" r="4" fill="#451a03"/>
+        <path d="M54 46 Q62 56 54 68 M66 46 Q74 56 66 68" fill="none" stroke="#fef3c7" stroke-width="2.4" stroke-linecap="round"/>
+        ${spark(26,26,7,"#fef08a")}${spark(96,24,6,"#fff")}`, "#f59e0b", "#fef08a"),
+      // 18 枣铃：白猫铃铛
+      ur_18: () => wrap(`<defs><radialGradient id="__ID__g" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="55%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></radialGradient></defs>
+        <path d="M26 30 Q60 12 94 30" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="60" cy="66" r="32" fill="url(#__ID__g)" stroke="#fff" stroke-width="2.4"/>
+        <path d="M28 66 Q60 58 92 66" fill="none" stroke="#fff8d6" stroke-width="3.5"/>
+        <circle cx="60" cy="78" r="6" fill="#451a03"/>
+        <line x1="60" y1="84" x2="60" y2="97" stroke="#451a03" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="46" cy="50" rx="7" ry="4" fill="#fff" opacity="0.55" transform="rotate(-25 46 50)"/>
+        ${spark(92,38,7,"#fef08a")}${spark(26,84,6,"#fca5a5")}`, "#f59e0b", "#ef4444"),
+      // 19 神户小鸟：秘密花房叶冠
+      ur_19: () => wrap(`<circle cx="60" cy="60" r="40" fill="#dcfce7" stroke="#22c55e" stroke-width="2.4" opacity="0.9"/>
+        <path d="M60 94 C60 66, 30 62, 28 36 C54 34, 62 56, 60 94 Z" fill="#4ade80" stroke="#fff" stroke-width="2"/>
+        <path d="M60 94 C60 62, 90 58, 92 32 C66 30, 58 54, 60 94 Z" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+        <path d="M60 44 C50 28, 56 16, 60 16 C64 16, 70 28, 60 44 Z" fill="#fef08a" stroke="#fff" stroke-width="1.6"/>
+        ${spark(24,24,6,"#bbf7d0")}${spark(96,78,7,"#fef08a")}`, "#22c55e", "#fef08a"),
+      // 20 在原七海：隐秘耳机
+      ur_20: () => wrap(`<path d="M24 68 C22 22, 98 22, 96 68" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+        <rect x="14" y="58" width="22" height="36" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.6"/>
+        <rect x="84" y="58" width="22" height="36" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.6"/>
+        <circle cx="25" cy="76" r="5" fill="#7dd3fc"/><circle cx="95" cy="76" r="5" fill="#7dd3fc"/>
+        <path d="M44 74 L52 62 L58 84 L66 56 L74 74" fill="none" stroke="#f472b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        ${spark(60,18,7,"#7dd3fc")}`, "#38bdf8", "#f472b6"),
+      // 21 朝武芳乃：穗织神铃
+      ur_21: () => wrap(`<path d="M24 24 L96 24 M34 38 L86 38 M38 24 L38 96 M82 24 L82 96" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="60" cy="64" r="19" fill="#fde047" stroke="#fff" stroke-width="2"/>
+        <circle cx="60" cy="64" r="11" fill="#f59e0b"/>
+        <path d="M52 82 L44 106 M68 82 L76 106" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+        ${spark(24,48,7,"#fef08a")}${spark(96,46,7,"#fca5a5")}`, "#dc2626", "#fde047"),
+      // 22 三司绫濑：星幽发卡
+      ur_22: () => wrap(`<g transform="rotate(-18 60 60)">
+        <rect x="16" y="48" width="88" height="24" rx="12" fill="#fbbf24" stroke="#fff" stroke-width="2.4"/>
+        <polygon points="36,42 41,54 54,54 44,62 48,74 36,66 24,74 28,62 18,54 31,54" fill="#ec4899" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="76" cy="60" r="8" fill="#a855f7" stroke="#fff" stroke-width="1.8"/>
+        <circle cx="92" cy="60" r="4.5" fill="#fff"/>
+      </g>${spark(60,22,8,"#f9a8d4")}${spark(92,88,6,"#fde047")}`, "#ec4899", "#fbbf24"),
+      // 23 明月栞那：死神之蝶
+      ur_23: () => wrap(`<path d="M58 60 C34 18, 6 30, 18 60 C26 74, 46 74, 58 64 Z" fill="#1e1b4b" stroke="#60a5fa" stroke-width="2.2"/>
+        <path d="M62 60 C86 18, 114 30, 102 60 C94 74, 74 74, 62 64 Z" fill="#1e1b4b" stroke="#c084fc" stroke-width="2.2"/>
+        <path d="M58 66 C34 70, 22 92, 42 98 C50 98, 56 80, 58 68 Z" fill="#312e81" stroke="#38bdf8" stroke-width="1.8"/>
+        <path d="M62 66 C86 70, 98 92, 78 98 C70 98, 64 80, 62 68 Z" fill="#312e81" stroke="#e879f9" stroke-width="1.8"/>
+        <rect x="57" y="42" width="6" height="36" rx="3" fill="#e0f2fe"/>
+        <circle cx="34" cy="48" r="4.5" fill="#38bdf8"/><circle cx="86" cy="48" r="4.5" fill="#e879f9"/>
+        ${spark(60,20,8,"#7dd3fc")}`, "#38bdf8", "#c084fc"),
+      // 24 四季夏目：拿铁拉花
+      ur_24: () => wrap(`<path d="M84 54 C104 54, 104 82, 82 82" fill="none" stroke="#fff" stroke-width="6"/>
+        <path d="M24 44 L88 44 L82 92 Q80 100 70 100 L42 100 Q32 100 30 92 Z" fill="#fff8f0" stroke="#d4a373" stroke-width="2.4"/>
+        <ellipse cx="56" cy="44" rx="32" ry="9" fill="#92400e" stroke="#fde68a" stroke-width="1.8"/>
+        <path d="M56 49 C48 43, 48 39, 54 41 C56 42, 56 42, 58 41 C64 39, 64 43, 56 49 Z" fill="#fef3c7"/>
+        <path d="M44 30 Q40 20 46 12 M62 28 Q58 18 64 10" fill="none" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+        ${spark(22,30,6,"#fde68a")}`, "#d4a373", "#fef3c7"),
+      // 25 常陆茉子：忍者围巾与手里剑
+      ur_25: () => wrap(`<g transform="translate(60,54) rotate(18)">
+        <path d="M0 -34 L9 -9 L34 0 L9 9 L0 34 L-9 9 L-34 0 L-9 -9 Z" fill="#334155" stroke="#34d399" stroke-width="2.2"/>
+        <circle r="9" fill="#0f172a" stroke="#fde68a" stroke-width="2"/>
+      </g>
+      <path d="M18 82 Q60 66 102 88 Q74 102 42 96 Z" fill="#10b981" stroke="#fff" stroke-width="1.8"/>
+      ${spark(26,28,7,"#6ee7b7")}${spark(94,28,6,"#fde68a")}`, "#10b981", "#334155"),
+      // 26 御樱禀：樱色画笔
+      ur_26: () => wrap(`<g transform="rotate(38 60 60)">
+        <rect x="54" y="34" width="12" height="66" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+        <rect x="53" y="26" width="14" height="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.4"/>
+        <path d="M53 26 C50 10, 62 4, 60 0 C64 8, 72 16, 67 26 Z" fill="#ec4899" stroke="#fbcfe8" stroke-width="1.5"/>
+      </g><path d="M22 86 Q44 64 70 86 T104 72" fill="none" stroke="#f9a8d4" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+      ${spark(28,34,7,"#fbcfe8")}${spark(92,38,7,"#fde047")}`, "#ec4899", "#fde047"),
+      // 27 夏目蓝：清晨茶盏
+      ur_27: () => wrap(`<path d="M24 52 C24 88, 36 98, 60 98 C84 98, 96 88, 96 52 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.4"/>
+        <ellipse cx="60" cy="52" rx="36" ry="10" fill="#86efac" stroke="#0284c7" stroke-width="2"/>
+        <path d="M36 74 Q60 62 84 74" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+        <path d="M50 34 Q46 22 52 14 M70 32 Q66 20 72 12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+        ${spark(26,28,6,"#bbf7d0")}`, "#38bdf8", "#86efac"),
+      // 28 小木曾雪菜：学园祭麦克风
+      ur_28: () => wrap(`<g transform="rotate(28 60 60)">
+        <rect x="52" y="54" width="16" height="48" rx="6" fill="#334155" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="60" cy="36" r="21" fill="#cbd5e1" stroke="#fff" stroke-width="2.4"/>
+        <line x1="42" y1="36" x2="78" y2="36" stroke="#475569" stroke-width="2.5"/>
+        <line x1="60" y1="15" x2="60" y2="57" stroke="#64748b" stroke-width="1.5"/>
+        <circle cx="60" cy="70" r="3" fill="#ec4899"/>
+      </g>${spark(24,26,8,"#fbcfe8")}${spark(96,42,7,"#fde047")}${spark(32,92,6,"#93c5fd")}`, "#ec4899", "#e2e8f0"),
+      // 29 森川由绮：冬日围巾
+      ur_29: () => wrap(`<path d="M20 44 Q60 28 100 44 L96 64 Q60 50 24 64 Z" fill="#f8fafc" stroke="#93c5fd" stroke-width="2.2"/>
+        <path d="M40 54 L34 102 L56 102 L58 58 Z" fill="#e0f2fe" stroke="#60a5fa" stroke-width="2"/>
+        <path d="M68 56 L78 96 L96 90 L82 52 Z" fill="#f8fafc" stroke="#60a5fa" stroke-width="2"/>
+        <line x1="36" y1="74" x2="56" y2="74" stroke="#f472b6" stroke-width="4"/>
+        <line x1="35" y1="88" x2="56" y2="88" stroke="#38bdf8" stroke-width="4"/>
+        ${spark(26,24,7,"#e0f2fe")}${spark(96,26,7,"#fff")}`, "#93c5fd", "#f472b6"),
+      // 30 久远：旅人发簪
+      ur_30: () => wrap(`<g transform="rotate(-32 60 60)">
+        <rect x="57" y="14" width="6" height="94" rx="3" fill="#d97706" stroke="#fef3c7" stroke-width="1.5"/>
+        <circle cx="60" cy="28" r="14" fill="#ef4444" stroke="#fef08a" stroke-width="2.5"/>
+        <circle cx="60" cy="28" r="6" fill="#fef08a"/>
+        <path d="M48 38 L38 66 M72 38 L82 66" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="38" cy="68" r="4" fill="#f8fafc"/><circle cx="82" cy="68" r="4" fill="#34d399"/>
+      </g>${spark(26,26,7,"#fde68a")}${spark(94,82,6,"#fca5a5")}`, "#ef4444", "#fde047"),
+      // 31 尤斯蒂娅：圣女之羽
+      ur_31: () => wrap(`<defs><linearGradient id="__ID__f" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="60%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#93c5fd"/></linearGradient></defs>
+        <path d="M24 98 C34 52, 62 18, 96 14 C92 50, 72 80, 24 98 Z" fill="url(#__ID__f)" stroke="#fde68a" stroke-width="2.2"/>
+        <path d="M20 104 Q58 64 96 14" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M56 54 L46 42 M66 44 L56 32 M76 34 L66 24" stroke="#93c5fd" stroke-width="1.6" opacity="0.7"/>
+        ${spark(32,32,8,"#fef08a")}${spark(92,82,7,"#bae6fd")}`, "#fef08a", "#93c5fd"),
+      // 32 千堂瑛里华：绯红玫瑰
+      ur_32: () => wrap(`<line x1="60" y1="60" x2="60" y2="106" stroke="#16a34a" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M60 88 Q36 82 32 68 Q48 70 60 84 Z" fill="#22c55e" stroke="#fff" stroke-width="1.4"/>
+        <circle cx="60" cy="46" r="26" fill="#be123c" stroke="#fda4af" stroke-width="2"/>
+        <circle cx="60" cy="46" r="18" fill="#e11d48" stroke="#fecdd3" stroke-width="1.6"/>
+        <path d="M50 44 C50 32, 70 32, 70 44 C70 54, 54 58, 52 46 C50 38, 64 38, 64 46" fill="none" stroke="#fff1f2" stroke-width="2.5" stroke-linecap="round"/>
+        ${spark(26,28,7,"#fda4af")}${spark(94,30,6,"#fde047")}`, "#e11d48", "#fda4af"),
+      // 33 白崎鸫：图书部书签
+      ur_33: () => wrap(`<path d="M36 16 L84 16 L84 104 L60 86 L36 104 Z" fill="#3b82f6" stroke="#fde68a" stroke-width="2.5"/>
+        <circle cx="60" cy="30" r="5" fill="#fff"/>
+        <path d="M60 25 Q60 6 76 12" fill="none" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/>
+        <polygon points="60,44 65,55 78,56 68,64 71,76 60,70 49,76 52,64 42,56 55,55" fill="#fde047"/>
+        ${spark(24,42,6,"#bae6fd")}${spark(96,52,6,"#fde68a")}`, "#3b82f6", "#fde047"),
+      // 34 菲娜：月之王冠
+      ur_34: () => wrap(`<defs><linearGradient id="__ID__c" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e0e7ff"/><stop offset="50%" stop-color="#fef08a"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient></defs>
+        <path d="M18 82 L26 36 L44 56 L60 22 L76 56 L94 36 L102 82 Z" fill="url(#__ID__c)" stroke="#fff" stroke-width="2.4"/>
+        <rect x="18" y="76" width="84" height="12" rx="4" fill="#2563eb" stroke="#fde68a" stroke-width="2"/>
+        <circle cx="60" cy="58" r="9" fill="#38bdf8" stroke="#fff" stroke-width="2"/>
+        <circle cx="38" cy="68" r="4.5" fill="#e0f2fe"/><circle cx="82" cy="68" r="4.5" fill="#e0f2fe"/>
+        ${spark(60,12,8,"#fef08a")}${spark(24,26,6,"#bae6fd")}`, "#60a5fa", "#fde047"),
+      // 35 沙耶：琉璃花瓣
+      ur_35: () => wrap(`<defs><radialGradient id="__ID__g"><stop offset="0%" stop-color="#ffffff"/><stop offset="45%" stop-color="#67e8f9"/><stop offset="100%" stop-color="#be123c"/></radialGradient></defs>
+        ${[0,1,2,3,4,5].map(i=>`<ellipse cx="60" cy="30" rx="11" ry="26" fill="${i%2?'#fb7185':'#67e8f9'}" opacity="0.78" stroke="#fff" stroke-width="1.4" transform="rotate(${i*60} 60 60)"/>`).join('')}
+        <circle cx="60" cy="60" r="14" fill="url(#__ID__g)" stroke="#fff" stroke-width="2"/>
+        ${spark(26,26,7,"#fda4af")}${spark(94,88,7,"#67e8f9")}`, "#67e8f9", "#fb7185"),
+      // 36 三世村正：赤红太刀
+      ur_36: () => wrap(`<g transform="rotate(-40 60 60)">
+        <path d="M55 8 Q62 10 65 72 L53 72 Z" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+        <line x1="60" y1="14" x2="60" y2="70" stroke="#ef4444" stroke-width="2.4"/>
+        <rect x="44" y="70" width="30" height="8" rx="2" fill="#1f2937" stroke="#f59e0b" stroke-width="1.8"/>
+        <rect x="54" y="78" width="10" height="30" rx="2" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+      </g>${spark(28,32,8,"#ef4444")}${spark(90,42,7,"#fde047")}`, "#dc2626", "#f59e0b"),
+      // 37 伊格尼斯：苍炎羽翼
+      ur_37: () => wrap(`<defs><linearGradient id="__ID__fl" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#dc2626"/><stop offset="55%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient></defs>
+        <path d="M60 104 C22 86, 18 46, 46 22 C44 40, 56 44, 60 14 C72 40, 78 36, 86 24 C104 54, 96 90, 60 104 Z" fill="url(#__ID__fl)" stroke="#fff" stroke-width="2"/>
+        <path d="M60 94 C44 82, 44 62, 60 44 C76 62, 76 82, 60 94 Z" fill="#e0f2fe" opacity="0.82"/>
+        ${spark(28,28,7,"#38bdf8")}${spark(92,32,7,"#fb7185")}`, "#38bdf8", "#dc2626"),
+      // 38 阿万音铃羽：时光机徽记
+      ur_38: () => wrap(`<circle cx="60" cy="60" r="40" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+        <circle cx="60" cy="60" r="28" fill="none" stroke="#fde047" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M36 74 L60 28 L84 74 Z" fill="none" stroke="#38bdf8" stroke-width="3"/>
+        <circle cx="60" cy="60" r="7" fill="#34d399" stroke="#fff" stroke-width="1.6"/>
+        <path d="M60 14 L60 26 M60 94 L60 106 M14 60 L26 60 M94 60 L106 60" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+        ${spark(88,24,7,"#34d399")}`, "#34d399", "#38bdf8"),
+      // 39 岸本绫濑：幻光之剑
+      ur_39: () => wrap(`<g transform="rotate(30 60 60)">
+        <polygon points="60,8 69,76 60,84 51,76" fill="#e0e7ff" stroke="#a855f7" stroke-width="2.2"/>
+        <rect x="42" y="76" width="36" height="8" rx="4" fill="#c084fc" stroke="#fff" stroke-width="1.6"/>
+        <rect x="55" y="84" width="10" height="24" rx="3" fill="#1e1b4b" stroke="#38bdf8" stroke-width="1.6"/>
+      </g>${spark(34,26,9,"#e879f9")}${spark(92,48,7,"#38bdf8")}`, "#a855f7", "#38bdf8"),
+      // 40 榊由美子：黑发丝带与精装书
+      ur_40: () => wrap(`<path d="M58 46 C36 22, 16 32, 20 52 C28 62, 46 58, 58 50 Z" fill="#1e1b4b" stroke="#c084fc" stroke-width="2"/>
+        <path d="M62 46 C84 22, 104 32, 100 52 C92 62, 74 58, 62 50 Z" fill="#1e1b4b" stroke="#c084fc" stroke-width="2"/>
+        <path d="M54 52 L34 98 L48 92 L58 56 Z" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/>
+        <path d="M66 52 L86 98 L72 92 L62 56 Z" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/>
+        <circle cx="60" cy="48" r="9" fill="#a855f7" stroke="#fff" stroke-width="2"/>
+        ${spark(26,28,6,"#c084fc")}${spark(94,78,6,"#fff")}`, "#a855f7", "#1e1b4b"),
+      // 41 松岛满：双马尾猫耳发饰
+      ur_41: () => wrap(`<path d="M58 60 C32 30, 10 38, 16 62 C22 80, 44 76, 58 64 Z" fill="#fde047" stroke="#fff" stroke-width="2"/>
+        <path d="M62 60 C88 30, 110 38, 104 62 C98 80, 76 76, 62 64 Z" fill="#fb923c" stroke="#fff" stroke-width="2"/>
+        <circle cx="60" cy="60" r="14" fill="#ef4444" stroke="#fff" stroke-width="2.2"/>
+        <polygon points="60,48 63,56 71,56 64,61 67,69 60,64 53,69 56,61 49,56 57,56" fill="#fef08a"/>
+        ${spark(28,28,7,"#fef08a")}${spark(92,28,7,"#fbcfe8")}`, "#facc15", "#ef4444"),
+      // 42 周防天音：爱心便当
+      ur_42: () => wrap(`<rect x="18" y="32" width="84" height="62" rx="14" fill="#f87171" stroke="#fff" stroke-width="2.6"/>
+        <rect x="26" y="40" width="68" height="46" rx="10" fill="#fef3c7"/>
+        <circle cx="46" cy="63" r="15" fill="#fff"/>
+        <path d="M60 66 C48 52, 60 44, 64 52 C68 44, 80 52, 68 66 L64 71 Z" fill="#ef4444"/>
+        <circle cx="76" cy="69" r="9" fill="#4ade80"/><circle cx="78" cy="51" r="7" fill="#fbbf24"/>
+        ${spark(22,22,7,"#fef08a")}${spark(98,22,6,"#fda4af")}`, "#f87171", "#fde68a"),
+      // 43 龙宫礼奈：夏日遮阳帽
+      ur_43: () => wrap(`<ellipse cx="60" cy="72" rx="48" ry="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.4"/>
+        <path d="M30 70 C30 28, 90 28, 90 70 Z" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.4"/>
+        <path d="M30 62 Q60 72 90 62 L90 52 Q60 62 30 52 Z" fill="#f43f5e" stroke="#fff" stroke-width="1.2"/>
+        <circle cx="82" cy="58" r="7" fill="#fb7185" stroke="#fff" stroke-width="1.5"/>
+        ${spark(24,34,7,"#bae6fd")}${spark(96,30,7,"#fef08a")}`, "#f59e0b", "#f43f5e"),
+      // 44 贝阿朵莉切：黄金蝴蝶
+      ur_44: () => wrap(`<defs><linearGradient id="__ID__gd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient></defs>
+        <path d="M58 58 C34 10, 6 24, 16 60 C24 72, 46 72, 58 62 Z" fill="url(#__ID__gd)" stroke="#fff" stroke-width="2"/>
+        <path d="M62 58 C86 10, 114 24, 104 60 C96 72, 74 72, 62 62 Z" fill="url(#__ID__gd)" stroke="#fff" stroke-width="2"/>
+        <path d="M58 64 C32 68, 20 96, 42 102 C50 100, 56 80, 58 68 Z" fill="url(#__ID__gd)" stroke="#fff" stroke-width="1.6"/>
+        <path d="M62 64 C88 68, 100 96, 78 102 C70 100, 64 80, 62 68 Z" fill="url(#__ID__gd)" stroke="#fff" stroke-width="1.6"/>
+        <rect x="57" y="38" width="6" height="40" rx="3" fill="#451a03" stroke="#fef08a" stroke-width="1"/>
+        <circle cx="32" cy="44" r="5" fill="#fff" opacity="0.6"/><circle cx="88" cy="44" r="5" fill="#fff" opacity="0.6"/>
+        ${spark(60,16,9,"#fef08a")}${spark(24,90,6,"#f59e0b")}${spark(96,90,6,"#fde68a")}`, "#f59e0b", "#fef9c3"),
+      // 45 纱世里：珊瑚红蝴蝶结
+      ur_45: () => wrap(`<path d="M58 58 C30 24, 8 36, 18 64 C28 76, 48 72, 58 62 Z" fill="#fb7185" stroke="#fff" stroke-width="2.2"/>
+        <path d="M62 58 C90 24, 112 36, 102 64 C92 76, 72 72, 62 62 Z" fill="#f43f5e" stroke="#fff" stroke-width="2.2"/>
+        <path d="M54 64 L36 98 L50 92 L58 66 Z" fill="#fb7185" stroke="#fff" stroke-width="1.6"/>
+        <path d="M66 64 L84 98 L70 92 L62 66 Z" fill="#f43f5e" stroke="#fff" stroke-width="1.6"/>
+        <circle cx="60" cy="60" r="11" fill="#e11d48" stroke="#fff" stroke-width="2.2"/>
+        ${spark(26,26,7,"#bae6fd")}${spark(96,28,7,"#fef08a")}`, "#fb7185", "#fde047"),
+      // 46 优里：乌龙茶杯与书卷
+      ur_46: () => wrap(`<path d="M84 52 C102 52, 102 78, 82 78" fill="none" stroke="#c4b5fd" stroke-width="5.5"/>
+        <path d="M26 44 L86 44 L80 86 Q76 96 66 96 L46 96 Q36 96 32 86 Z" fill="#4c1d95" stroke="#e9d5ff" stroke-width="2.2"/>
+        <ellipse cx="56" cy="44" rx="30" ry="8" fill="#b45309" stroke="#e9d5ff" stroke-width="1.8"/>
+        <ellipse cx="56" cy="96" rx="34" ry="7" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.8"/>
+        <path d="M46 30 Q42 20 48 12 M64 28 Q60 18 66 10" fill="none" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round"/>
+        ${spark(24,28,6,"#f5d0fe")}`, "#7c3aed", "#e9d5ff"),
+      // 47 夏树：猫咪纸杯蛋糕
+      ur_47: () => wrap(`<polygon points="34,62 86,62 78,100 42,100" fill="#f9a8d4" stroke="#fff" stroke-width="2"/>
+        <line x1="48" y1="62" x2="50" y2="100" stroke="#ec4899" stroke-width="1.6"/>
+        <line x1="60" y1="62" x2="60" y2="100" stroke="#ec4899" stroke-width="1.6"/>
+        <line x1="72" y1="62" x2="70" y2="100" stroke="#ec4899" stroke-width="1.6"/>
+        <path d="M26 62 C24 38, 42 28, 60 28 C78 28, 96 38, 94 62 Z" fill="#fff5f7" stroke="#f472b6" stroke-width="2.2"/>
+        <polygon points="38,34 42,14 54,30" fill="#fff5f7" stroke="#f472b6" stroke-width="2"/>
+        <polygon points="82,34 78,14 66,30" fill="#fff5f7" stroke="#f472b6" stroke-width="2"/>
+        <circle cx="50" cy="48" r="3" fill="#831843"/><circle cx="70" cy="48" r="3" fill="#831843"/>
+        <path d="M56 54 Q60 58 64 54" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/>
+        ${spark(24,24,6,"#fbcfe8")}${spark(96,24,7,"#fde047")}`, "#f472b6", "#fff5f7"),
+      // 48 宫村宫子：教堂钟声
+      ur_48: () => wrap(`<defs><linearGradient id="__ID__b" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="55%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#92400e"/></linearGradient></defs>
+        <path d="M60 16 L60 26" stroke="#fde68a" stroke-width="4"/>
+        <path d="M26 84 C32 70, 34 26, 60 26 C86 26, 88 70, 94 84 Z" fill="url(#__ID__b)" stroke="#fff" stroke-width="2.2"/>
+        <ellipse cx="60" cy="84" rx="34" ry="8" fill="#b45309" stroke="#fde68a" stroke-width="2"/>
+        <circle cx="60" cy="92" r="8" fill="#fef08a" stroke="#92400e" stroke-width="1.5"/>
+        ${spark(26,34,7,"#bae6fd")}${spark(94,34,7,"#fef08a")}`, "#f59e0b", "#bae6fd"),
+      // 49 新藤千寻：十三小时日记
+      ur_49: () => wrap(`<rect x="28" y="18" width="64" height="84" rx="8" fill="#fbcfe8" stroke="#fff" stroke-width="2.4"/>
+        <rect x="28" y="18" width="12" height="84" rx="4" fill="#db2777"/>
+        <circle cx="66" cy="54" r="14" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+        <line x1="66" y1="54" x2="66" y2="44" stroke="#be185d" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="66" y1="54" x2="74" y2="57" stroke="#be185d" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="48" y1="78" x2="82" y2="78" stroke="#be185d" stroke-width="2" opacity="0.5"/>
+        <line x1="48" y1="86" x2="74" y2="86" stroke="#be185d" stroke-width="2" opacity="0.4"/>
+        ${spark(24,26,6,"#fde68a")}${spark(98,26,7,"#fff")}`, "#ec4899", "#fef08a"),
+      // 50 远野美凪：米券与星空纸飞机
+      ur_50: () => wrap(`<defs><linearGradient id="__ID__pl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="60%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient></defs>
+        <path d="M16 58 Q46 86 96 42" fill="none" stroke="#fde68a" stroke-width="2" stroke-dasharray="4 4" opacity="0.8"/>
+        <polygon points="104,26 16,58 50,70" fill="url(#__ID__pl)" stroke="#38bdf8" stroke-width="2"/>
+        <polygon points="104,26 50,70 58,96" fill="#93c5fd" stroke="#fff" stroke-width="1.6"/>
+        <polygon points="104,26 58,96 72,74" fill="#1d4ed8" opacity="0.45"/>
+        ${spark(26,26,8,"#fef08a")}${spark(88,88,7,"#bae6fd")}${spark(42,20,6,"#fff")}`, "#38bdf8", "#fef08a"),
+    };
+
+    // 6 款精致 SSR 鎏金星印（按 ID 稳定哈希挑选，告别千篇一律的 🌟 emoji）
+    const SSR_SEAL_NAMES = ["鎏金星芒印", "樱翼光轮徽", "新月琥珀章", "蔷薇棱镜坠", "星轨音律印", "流金书签徽"];
+    const SSR_SVGS = [
+      // 0: 鎏金八芒星罗盘
+      () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff8d6"/><stop offset="48%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient></defs>
+        <circle cx="60" cy="60" r="42" fill="none" stroke="url(#__ID__g)" stroke-width="3"/>
+        <circle cx="60" cy="60" r="32" fill="none" stroke="#fde68a" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <polygon points="60,12 69,48 108,60 69,72 60,108 51,72 12,60 51,48" fill="url(#__ID__g)" stroke="#fff" stroke-width="1.8"/>
+        <circle cx="60" cy="60" r="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+        ${spark(24,24,6,"#fef08a")}${spark(96,96,6,"#fff")}`, "#f59e0b", "#fef08a"),
+      // 1: 双翼樱金纹章
+      () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#d97706"/></linearGradient></defs>
+        <path d="M56 62 C30 28, 10 38, 16 62 C26 60, 32 70, 28 80 C42 78, 50 70, 56 68 Z" fill="url(#__ID__g)" stroke="#fff" stroke-width="1.6"/>
+        <path d="M64 62 C90 28, 110 38, 104 62 C94 60, 88 70, 92 80 C78 78, 70 70, 64 68 Z" fill="url(#__ID__g)" stroke="#fff" stroke-width="1.6"/>
+        <g transform="translate(60,60) scale(0.55)">${[0,1,2,3,4].map(i=>`<ellipse cx="0" cy="-26" rx="10" ry="20" fill="#fbcfe8" stroke="#f59e0b" stroke-width="2" transform="rotate(${i*72})"/>`).join('')}</g>
+        <circle cx="60" cy="60" r="7" fill="#fef08a" stroke="#b45309" stroke-width="1.8"/>
+        ${spark(60,18,7,"#fef08a")}`, "#f59e0b", "#fbcfe8"),
+      // 2: 新月琥珀章
+      () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="100%" stop-color="#ea580c"/></linearGradient></defs>
+        <circle cx="60" cy="60" r="40" fill="none" stroke="#fde68a" stroke-width="1.8"/>
+        <path d="M72 22 A36 36 0 1 0 94 82 A28 28 0 1 1 72 22 Z" fill="url(#__ID__g)" stroke="#fff" stroke-width="1.8"/>
+        <polygon points="74,40 78,50 88,52 80,59 82,69 74,64 66,69 68,59 60,52 70,50" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.4"/>
+        ${spark(28,32,6,"#fde68a")}`, "#f59e0b", "#ea580c"),
+      // 3: 蔷薇棱镜坠
+      () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef08a"/><stop offset="55%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient></defs>
+        <circle cx="60" cy="20" r="8" fill="none" stroke="#fde68a" stroke-width="2.6"/>
+        <polygon points="60,28 92,62 60,104 28,62" fill="url(#__ID__g)" stroke="#fff" stroke-width="2"/>
+        <polygon points="60,38 78,62 60,92 42,62" fill="#fffbeb" opacity="0.55"/>
+        <polygon points="60,46 70,62 60,80 50,62" fill="#fb7185" opacity="0.88"/>
+        ${spark(26,34,7,"#fde047")}${spark(94,88,6,"#fff")}`, "#f59e0b", "#fb7185"),
+      // 4: 星轨音律印
+      () => wrap(`<circle cx="60" cy="60" r="38" fill="none" stroke="#fde68a" stroke-width="2.4"/>
+        <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#f59e0b" stroke-width="2" transform="rotate(-24 60 60)"/>
+        <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#fef08a" stroke-width="1.4" transform="rotate(24 60 60)" opacity="0.8"/>
+        <circle cx="48" cy="72" r="10" fill="#f59e0b" stroke="#fff" stroke-width="1.8"/>
+        <path d="M56 72 L56 34 L84 26 L84 62" fill="none" stroke="#fde68a" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="76" cy="64" r="9" fill="#fbbf24" stroke="#fff" stroke-width="1.8"/>
+        ${spark(26,24,6,"#fef08a")}`, "#fbbf24", "#fef08a"),
+      // 5: 流金书签徽
+      () => wrap(`<defs><linearGradient id="__ID__g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fde68a"/><stop offset="60%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#92400e"/></linearGradient></defs>
+        <path d="M34 18 L86 18 L86 102 L60 82 L34 102 Z" fill="url(#__ID__g)" stroke="#fff" stroke-width="2.2"/>
+        <path d="M44 26 L76 26 L76 84 L60 72 L44 84 Z" fill="none" stroke="#fff8d6" stroke-width="1.4" opacity="0.85"/>
+        <polygon points="60,36 65,49 79,50 68,58 72,71 60,64 48,71 52,58 41,50 55,49" fill="#fffbeb"/>
+        ${spark(96,34,7,"#fef08a")}`, "#f59e0b", "#fffbeb"),
+    ];
+
+    function hashIdx(str, mod) {
+      let h = 2166136261;
+      const s = String(str || "");
+      for (let i = 0; i < s.length; i++) {
+        h ^= s.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0) % mod;
+    }
+
+    function getMeta(card) {
+      if (!card) return { svg: "", label: "樱落星印", accent: "#f59e0b" };
+      if (card.rarity === "MR") {
+        const fn = MR_SVGS[card.id] || MR_SVGS.mr_01;
+        return { svg: fn(), label: card.keepsake || `${card.themeName} · 典藏圣物`, accent: "#38bdf8" };
+      }
+      if (card.rarity === "UR") {
+        const fn = UR_SVG_BUILDERS[card.id] || SSR_SVGS[hashIdx(card.id, SSR_SVGS.length)];
+        return { svg: fn(), label: card.keepsake || "命运信物", accent: "#ec4899" };
+      }
+      if (card.rarity === "SSR") {
+        const idx = hashIdx(card.id, SSR_SVGS.length);
+        return { svg: SSR_SVGS[idx](), label: SSR_SEAL_NAMES[idx], accent: "#f59e0b" };
+      }
+      return { svg: "", label: "", accent: "#a855f7" };
+    }
+
+    return { getMeta };
+  })();
+
+  // ==================== 升级版 Web Audio 音效引擎（算法混响总线 + 速度感应撕纸 + 升阶碎裂 + 连翻音阶） ====================
   const SFX = (() => {
     let ctx = null;
+    let reverbNode = null;
+    let masterWet = null;
+
+    function buildReverb(c) {
+      const len = Math.floor(c.sampleRate * 1.35);
+      const ir = c.createBuffer(2, len, c.sampleRate);
+      for (let ch = 0; ch < 2; ch++) {
+        const data = ir.getChannelData(ch);
+        for (let i = 0; i < len; i++) {
+          const decay = Math.pow(1 - i / len, 2.6);
+          data[i] = (Math.random() * 2 - 1) * decay * 0.45;
+        }
+      }
+      const conv = c.createConvolver();
+      conv.buffer = ir;
+      const wet = c.createGain();
+      wet.gain.value = 0.24;
+      conv.connect(wet);
+      wet.connect(c.destination);
+      reverbNode = conv;
+      masterWet = wet;
+    }
+
     function getCtx() {
       if (!state || state.soundEnabled === false) return null;
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
-      if (!ctx) ctx = new AC();
+      if (!ctx) {
+        ctx = new AC();
+        try { buildReverb(ctx); } catch {}
+      }
       if (ctx.state === "suspended") ctx.resume().catch(() => {});
       return ctx;
     }
 
-    function tone(freq, startOffset, dur, { type = "sine", vol = 0.12, endFreq = null } = {}) {
+    function tone(freq, startOffset, dur, { type = "sine", vol = 0.11, endFreq = null, wet = false } = {}) {
       const c = getCtx();
       if (!c) return;
       const now = c.currentTime + startOffset;
@@ -1586,20 +2797,20 @@
         osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), now + dur);
       }
       gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.linearRampToValueAtTime(vol, now + Math.min(0.025, dur * 0.25));
+      gain.gain.linearRampToValueAtTime(vol, now + Math.min(0.018, dur * 0.22));
       gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
       osc.connect(gain);
       gain.connect(c.destination);
+      if (wet && reverbNode) gain.connect(reverbNode);
       osc.start(now);
-      osc.stop(now + dur + 0.03);
+      osc.stop(now + dur + 0.04);
     }
 
-    function noiseBurst(startOffset, dur, vol = 0.04, cutoff = 1800) {
+    function noiseBurst(startOffset, dur, vol = 0.04, cutoff = 1800, q = 1.1) {
       const c = getCtx();
       if (!c) return;
-      const sampleRate = c.sampleRate;
-      const frames = Math.max(1, Math.floor(sampleRate * dur));
-      const buf = c.createBuffer(1, frames, sampleRate);
+      const frames = Math.max(1, Math.floor(c.sampleRate * dur));
+      const buf = c.createBuffer(1, frames, c.sampleRate);
       const data = buf.getChannelData(0);
       for (let i = 0; i < frames; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / frames);
       const src = c.createBufferSource();
@@ -1607,6 +2818,7 @@
       const filter = c.createBiquadFilter();
       filter.type = "bandpass";
       filter.frequency.value = cutoff;
+      filter.Q.value = q;
       const gain = c.createGain();
       const now = c.currentTime + startOffset;
       gain.gain.setValueAtTime(vol, now);
@@ -1619,90 +2831,107 @@
 
     return {
       click() {
-        tone(680, 0, 0.06, { type: "triangle", vol: 0.06, endFreq: 860 });
+        tone(720, 0, 0.055, { type: "triangle", vol: 0.06, endFreq: 920 });
       },
       summon(isTen) {
-        noiseBurst(0, 0.16, 0.05, 1600);
+        noiseBurst(0, 0.18, 0.055, 1650);
         const notes = isTen ? [523.25, 659.25, 783.99, 1046.5, 1318.5] : [523.25, 659.25, 987.77];
-        notes.forEach((f, i) => tone(f, i * 0.055, 0.24, { type: "sine", vol: 0.09 }));
+        notes.forEach((f, i) => tone(f, i * 0.05, 0.34, { type: "sine", vol: 0.085, wet: true }));
       },
-      flip(rarity) {
-        noiseBurst(0, 0.08, 0.04, 2200);
+      flip(rarity, combo = 0) {
+        noiseBurst(0, 0.075, 0.045, 2400, 1.4);
+        const pitchMult = rarity === "N" || rarity === "R" ? Math.pow(1.05946, Math.min(combo, 7)) : 1;
         if (rarity === "N") {
-          tone(520, 0, 0.09, { type: "sine", vol: 0.06, endFreq: 600 });
+          tone(520 * pitchMult, 0, 0.09, { type: "sine", vol: 0.06, endFreq: 620 * pitchMult });
         } else if (rarity === "R") {
-          tone(587.33, 0, 0.12, { type: "sine", vol: 0.08 });
-          tone(880, 0.05, 0.16, { type: "sine", vol: 0.07 });
+          tone(587.33 * pitchMult, 0, 0.14, { type: "sine", vol: 0.08, wet: true });
+          tone(880 * pitchMult, 0.045, 0.18, { type: "sine", vol: 0.065, wet: true });
         } else if (rarity === "SR") {
-          [587.33, 739.99, 880, 1174.66].forEach((f, i) => tone(f, i * 0.045, 0.26, { type: "triangle", vol: 0.08 }));
+          [587.33, 739.99, 880, 1174.66].forEach((f, i) => tone(f, i * 0.042, 0.32, { type: "triangle", vol: 0.08, wet: true }));
         } else if (rarity === "SSR") {
           [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98].forEach((f, i) =>
-            tone(f, i * 0.05, 0.42, { type: "triangle", vol: 0.10 })
+            tone(f, i * 0.045, 0.52, { type: "triangle", vol: 0.095, wet: true })
           );
         } else if (rarity === "UR") {
           [440, 554.37, 659.25, 880, 1108.73, 1318.51, 1760].forEach((f, i) =>
-            tone(f, i * 0.055, 0.55, { type: "sine", vol: 0.11 })
+            tone(f, i * 0.048, 0.68, { type: "sine", vol: 0.10, wet: true })
           );
         } else if (rarity === "MR") {
           [523.25, 659.25, 783.99, 987.77, 1046.5, 1318.5, 1567.98, 2093].forEach((f, i) =>
-            tone(f, i * 0.055, 0.72, { type: "triangle", vol: 0.11 })
+            tone(f, i * 0.05, 0.85, { type: "triangle", vol: 0.105, wet: true })
           );
         }
       },
       theaterCue(rarity) {
         if (rarity === "SSR") {
-          // 沉稳金光蓄力 + 清脆金铃
-          tone(146.83, 0, 0.45, { type: "sine", vol: 0.12, endFreq: 196 });
+          tone(130.81, 0, 0.55, { type: "sine", vol: 0.14, endFreq: 196 });
           [659.25, 783.99, 1046.5, 1318.5].forEach((f, i) =>
-            tone(f, 0.12 + i * 0.07, 0.5, { type: "triangle", vol: 0.10 })
+            tone(f, 0.14 + i * 0.075, 0.68, { type: "triangle", vol: 0.095, wet: true })
           );
         } else if (rarity === "UR") {
-          // 黑屏低沉落幕 + 空灵信物钟鸣
-          tone(110, 0, 0.7, { type: "sine", vol: 0.15, endFreq: 73.42 });
+          tone(98.0, 0, 0.78, { type: "sine", vol: 0.17, endFreq: 65.41 });
+          tone(293.66, 0.08, 0.5, { type: "sine", vol: 0.06, endFreq: 440, wet: true });
           [587.33, 880, 1174.66, 1318.51, 1760].forEach((f, i) =>
-            tone(f, 0.18 + i * 0.09, 0.65, { type: "sine", vol: 0.10 })
+            tone(f, 0.18 + i * 0.09, 0.85, { type: "sine", vol: 0.095, wet: true })
           );
         } else if (rarity === "MR") {
-          // 典藏华彩：低频共鸣 + 竖琴琶音 + 高音星辉
-          tone(130.81, 0, 0.85, { type: "sine", vol: 0.16, endFreq: 196 });
+          tone(110, 0, 0.92, { type: "sine", vol: 0.18, endFreq: 164.81 });
+          noiseBurst(0.05, 0.28, 0.04, 3400, 2.2);
           [523.25, 659.25, 783.99, 1046.5, 1174.66, 1318.5, 1567.98, 2093].forEach((f, i) =>
-            tone(f, 0.12 + i * 0.07, 0.85, { type: "triangle", vol: 0.11 })
+            tone(f, 0.12 + i * 0.068, 1.05, { type: "triangle", vol: 0.105, wet: true })
           );
         }
       },
+      theaterReveal(rarity) {
+        // 第二幕破光揭幕震撼和弦 + 低频 Drop + 晶铃泛音
+        noiseBurst(0, 0.26, 0.085, 2900, 1.0);
+        tone(rarity === "MR" ? 82.4 : 110, 0, 0.48, { type: "sine", vol: 0.18, endFreq: 48 });
+        const chord = rarity === "MR"
+          ? [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98, 2093, 2637]
+          : rarity === "UR"
+            ? [440, 659.25, 880, 1108.73, 1318.51, 1760]
+            : [523.25, 659.25, 783.99, 1046.5, 1567.98];
+        chord.forEach((f, i) => tone(f, 0.02 + i * 0.032, 0.78, { type: i % 2 ? "sine" : "triangle", vol: 0.085, wet: true }));
+      },
+      ripUpgradeCrack() {
+        // 升阶碎裂觉醒脆响
+        noiseBurst(0, 0.16, 0.1, 4200, 2.5);
+        [1046.5, 1318.5, 1567.98, 2093].forEach((f, i) =>
+          tone(f, i * 0.026, 0.36, { type: "triangle", vol: 0.09, wet: true })
+        );
+      },
       coin() {
-        tone(987.77, 0, 0.10, { type: "sine", vol: 0.09 });
-        tone(1318.51, 0.07, 0.22, { type: "sine", vol: 0.10 });
+        tone(987.77, 0, 0.10, { type: "sine", vol: 0.09, wet: true });
+        tone(1318.51, 0.065, 0.26, { type: "sine", vol: 0.095, wet: true });
       },
       heart() {
-        tone(659.25, 0, 0.11, { type: "sine", vol: 0.08, endFreq: 880 });
-        tone(987.77, 0.07, 0.16, { type: "sine", vol: 0.07 });
+        tone(659.25, 0, 0.12, { type: "sine", vol: 0.08, endFreq: 880, wet: true });
+        tone(987.77, 0.07, 0.18, { type: "sine", vol: 0.07, wet: true });
       },
-      ripTick(progress) {
-        // 铝箔袋撕拉摩擦的清脆颗粒声，音高随撕开进度升高
-        const cutoff = 1800 + progress * 2600;
-        noiseBurst(0, 0.055, 0.075, cutoff);
-        tone(340 + progress * 480, 0, 0.045, { type: "triangle", vol: 0.045, endFreq: 420 + progress * 560 });
+      ripTick(progress, speed = 1) {
+        const boost = Math.min(1.6, 0.75 + speed * 0.35);
+        const cutoff = 1750 + progress * 2900 + speed * 500;
+        noiseBurst(0, 0.06, Math.min(0.11, 0.065 * boost), cutoff, 1.5);
+        tone(340 + progress * 520, 0, 0.048, { type: "triangle", vol: 0.045, endFreq: 440 + progress * 600 });
       },
       ripBurst(topTier) {
-        // 封条彻底撕断时的空气爆裂 + 罕度提示和弦
-        noiseBurst(0, 0.24, 0.12, 2600);
-        tone(180, 0, 0.22, { type: "sine", vol: 0.16, endFreq: 68 });
+        noiseBurst(0, 0.28, 0.13, 2800, 0.9);
+        tone(185, 0, 0.28, { type: "sine", vol: 0.17, endFreq: 58 });
         if (topTier === "MR") {
           [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98, 2093].forEach((f, i) =>
-            tone(f, 0.04 + i * 0.045, 0.55, { type: "triangle", vol: 0.11 })
+            tone(f, 0.04 + i * 0.042, 0.65, { type: "triangle", vol: 0.105, wet: true })
           );
         } else if (topTier === "UR") {
           [440, 659.25, 880, 1108.73, 1318.5, 1760].forEach((f, i) =>
-            tone(f, 0.04 + i * 0.045, 0.45, { type: "sine", vol: 0.10 })
+            tone(f, 0.04 + i * 0.042, 0.54, { type: "sine", vol: 0.095, wet: true })
           );
         } else if (topTier === "SSR") {
           [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) =>
-            tone(f, 0.04 + i * 0.045, 0.36, { type: "triangle", vol: 0.10 })
+            tone(f, 0.04 + i * 0.04, 0.44, { type: "triangle", vol: 0.095, wet: true })
           );
         } else {
           [523.25, 783.99, 1046.5].forEach((f, i) =>
-            tone(f, 0.04 + i * 0.04, 0.24, { type: "sine", vol: 0.08 })
+            tone(f, 0.04 + i * 0.036, 0.28, { type: "sine", vol: 0.08, wet: true })
           );
         }
       }
@@ -1852,7 +3081,35 @@
       if (!rafId) rafId = requestAnimationFrame(loop);
     }
 
-    return { burst };
+    function shockwave(x, y, tier = "SSR") {
+      const colMap = { N: "#e2e8f0", R: "#38bdf8", SR: "#c084fc", SSR: "#fde047", UR: "#f472b6", MR: "#38bdf8" };
+      const el = document.createElement("div");
+      el.className = "shockwave-ring";
+      el.style.left = `${x}px`;
+      el.style.top = `${y}px`;
+      el.style.setProperty("--sw-color", colMap[tier] || "#fde047");
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 650);
+    }
+
+    let efTimer = null;
+    function edgeFlash(tier = "SSR") {
+      const ef = document.getElementById("edgeFlash");
+      if (!ef) return;
+      const map = {
+        SR: "rgba(168,85,247,0.6)",
+        SSR: "rgba(251,191,36,0.78)",
+        UR: "rgba(236,72,153,0.85)",
+        MR: "rgba(56,189,248,0.9)"
+      };
+      if (!map[tier]) return;
+      ef.style.setProperty("--ef-color", map[tier]);
+      ef.classList.add("pulse");
+      clearTimeout(efTimer);
+      efTimer = setTimeout(() => ef.classList.remove("pulse"), 140);
+    }
+
+    return { burst, shockwave, edgeFlash };
   })();
 
   let currentBatch = []; // [{ card, isNew, refund, flipped }]
@@ -2176,13 +3433,21 @@
     SFX.summon(count === 10);
     Haptics.tap();
     saveState();
-    renderAll();
+    // 只先更新顶栏星尘，不提前剧透图鉴/MR/UR/奖杯红点！
+    document.getElementById("stardustVal").textContent = state.stardust.toLocaleString();
     openRipPackStage(batch);
   }
 
-  // ==================== 亲手撕卡包交互控制 ====================
+  // ==================== 物理撕卡包交互控制 v9（悬念升阶 + 弹簧回弹 + 速撕缓动 + 锯齿光裂） ====================
   let pendingRipBatch = null;
   let ripCompleted = false;
+  let ripDisguiseTier = "N";
+  let ripTrueTier = "N";
+  let ripUpgraded = false;
+  let ripProgressVal = 0;
+  let ripSpringRaf = null;
+  let swipeFlipActive = false;
+  let flipStreakCount = 0;
 
   function getBatchTopTier(batch) {
     let best = "N";
@@ -2194,36 +3459,77 @@
     return best;
   }
 
+  function pickDisguiseTier(trueTier) {
+    // 65% 概率在撕开前半程隐藏高光品阶，带来“假紫变金/假金变虹”惊艳逆转！
+    if (Math.random() > 0.65) return trueTier;
+    if (trueTier === "MR") return Math.random() < 0.55 ? "UR" : "SSR";
+    if (trueTier === "UR") return Math.random() < 0.6 ? "SSR" : "SR";
+    if (trueTier === "SSR") return "SR";
+    return trueTier;
+  }
+
+  function triggerUpgradeFlash(arena, newTier) {
+    if (ripUpgraded || ripDisguiseTier === newTier) return;
+    ripUpgraded = true;
+    arena.setAttribute("data-tier", newTier);
+    const banner = document.getElementById("ripUpgradeBanner");
+    if (banner) {
+      const txt = newTier === "MR" ? "👑 华彩觉醒 · 虹光降临！"
+        : newTier === "UR" ? "✨ 命运升阶 · 紫虹突破！"
+        : "✦ 金光破茧 · SSR 觉醒！";
+      banner.textContent = txt;
+      banner.classList.remove("pop");
+      void banner.offsetWidth;
+      banner.classList.add("pop");
+    }
+    SFX.ripUpgradeCrack();
+    Haptics.ripBurst(newTier);
+    const rect = arena.getBoundingClientRect();
+    FX.shockwave(rect.left + rect.width / 2, rect.top + rect.height * 0.18, newTier);
+    FX.burst(rect.left + rect.width / 2, rect.top + rect.height * 0.18, newTier, 34, 9.5);
+    FX.edgeFlash(newTier);
+  }
+
   function openRipPackStage(batch) {
     pendingRipBatch = batch;
     ripCompleted = false;
-    const topTier = getBatchTopTier(batch);
+    ripUpgraded = false;
+    ripProgressVal = 0;
+    if (ripSpringRaf) { cancelAnimationFrame(ripSpringRaf); ripSpringRaf = null; }
+
+    ripTrueTier = getBatchTopTier(batch);
+    ripDisguiseTier = pickDisguiseTier(ripTrueTier);
+
     const ov = document.getElementById("ripOverlay");
     const arena = document.getElementById("ripPackArena");
+    const body = document.getElementById("ripPackBody");
     const foil = document.getElementById("ripTopFoil");
     const seam = document.getElementById("ripSeamGlow");
     const handle = document.getElementById("ripHandle");
     const fill = document.getElementById("ripProgressFill");
     const aura = document.getElementById("ripAura");
+    const banner = document.getElementById("ripUpgradeBanner");
 
     arena.className = "rip-pack-arena";
-    arena.setAttribute("data-tier", topTier);
+    arena.setAttribute("data-tier", "N"); // 前 38% 统一保持神秘樱粉微光，不提前剧透
+    body.style.transform = "";
     foil.className = "rip-top-foil";
     foil.style.transform = "";
     foil.style.opacity = "";
     seam.style.width = "0%";
     seam.style.opacity = "0";
     handle.className = "rip-handle";
-    handle.style.left = "6px";
+    handle.style.left = "14px";
     fill.style.width = "0%";
-    aura.style.opacity = "0.45";
+    aura.style.opacity = "0.42";
+    if (banner) banner.classList.remove("pop");
 
     const isTen = batch.length === 10;
     document.getElementById("ripTitle").textContent = isTen
-      ? "🌸 十连典藏卡包 · 滑动撕开封条"
-      : "🎴 单抽命运卡包 · 滑动撕开封条";
+      ? "🌸 十连典藏卡包 · 划开铝箔封条"
+      : "🎴 单抽命运卡包 · 划开铝箔封条";
     document.getElementById("ripHint").textContent =
-      "从左向右划过顶部虚线，撕开铝箔感受透光与震动！";
+      "在顶部封条任意位置向右滑动撕开，小心别错过觉醒逆转瞬间！";
 
     ov.classList.add("show");
   }
@@ -2231,9 +3537,10 @@
   function finishRipPack() {
     if (ripCompleted || !pendingRipBatch) return;
     ripCompleted = true;
+    if (ripSpringRaf) { cancelAnimationFrame(ripSpringRaf); ripSpringRaf = null; }
 
     const batch = pendingRipBatch;
-    const topTier = getBatchTopTier(batch);
+    const topTier = ripTrueTier;
     const ov = document.getElementById("ripOverlay");
     const arena = document.getElementById("ripPackArena");
     const foil = document.getElementById("ripTopFoil");
@@ -2241,30 +3548,41 @@
     const fill = document.getElementById("ripProgressFill");
     const flash = document.getElementById("ripFlash");
 
+    // 如果还处于伪装色，则在扯飞瞬间触发压轴升阶惊爆！
+    if (arena.getAttribute("data-tier") !== topTier && ["SSR", "UR", "MR"].includes(topTier)) {
+      triggerUpgradeFlash(arena, topTier);
+    } else {
+      arena.setAttribute("data-tier", topTier);
+    }
+
+    arena.classList.remove("is-tearing-light");
+    arena.classList.add("stack-peek");
     fill.style.width = "100%";
-    seam.style.width = "94%";
+    seam.style.width = "95%";
     seam.style.opacity = "1";
     foil.classList.remove("tearing");
     foil.classList.add("ripped-off");
 
     SFX.ripBurst(topTier);
     Haptics.ripBurst(topTier);
+    FX.edgeFlash(topTier);
 
     const rect = arena.getBoundingClientRect();
     const cx = rect.left + rect.width / 2;
-    const cy = rect.top + rect.height * 0.22;
-    const pCount = topTier === "MR" ? 85 : topTier === "UR" ? 65 : topTier === "SSR" ? 50 : 32;
-    FX.burst(cx, cy, topTier, pCount, topTier === "MR" ? 13 : 10);
+    const cy = rect.top + rect.height * 0.2;
+    const pCount = topTier === "MR" ? 96 : topTier === "UR" ? 72 : topTier === "SSR" ? 56 : 34;
+    FX.shockwave(cx, cy, topTier);
+    FX.burst(cx, cy, topTier, pCount, topTier === "MR" ? 13.5 : 10.5);
 
     flash.classList.add("burst");
-    setTimeout(() => flash.classList.remove("burst"), 160);
-    setTimeout(() => arena.classList.add("bursting"), 140);
+    setTimeout(() => flash.classList.remove("burst"), 150);
+    setTimeout(() => arena.classList.add("bursting"), 155);
 
     setTimeout(() => {
       ov.classList.remove("show");
-      arena.classList.remove("bursting");
+      arena.className = "rip-pack-arena";
       openGachaFlipModal(batch);
-    }, 460);
+    }, 520);
   }
 
   function setupRipInteractions() {
@@ -2279,52 +3597,100 @@
 
     let dragging = false;
     let startX = 0;
-    let progress = 0;
+    let lastClientX = 0;
+    let lastMoveTs = 0;
     let lastTickBucket = 0;
-    let zoneWidth = 240;
+    let zoneWidth = 260;
 
-    function applyProgress(p) {
-      progress = Math.max(0, Math.min(1, p));
-      const pct = (progress * 100).toFixed(1);
-      fill.style.width = `${pct}%`;
-      handle.style.left = `${6 + progress * (zoneWidth - 56)}px`;
-      seam.style.width = `${Math.min(94, progress * 98)}%`;
-      seam.style.opacity = String(Math.min(1, progress * 1.4));
-      aura.style.opacity = String(0.45 + progress * 0.55);
+    function applyProgress(p, speed = 1) {
+      ripProgressVal = Math.max(0, Math.min(1, p));
+      const pr = ripProgressVal;
+      fill.style.width = `${(pr * 100).toFixed(1)}%`;
+      handle.style.left = `${14 + pr * Math.max(120, zoneWidth - 74)}px`;
+      seam.style.width = `${Math.min(95, pr * 100)}%`;
+      seam.style.opacity = String(Math.min(1, pr * 1.45));
+      aura.style.opacity = String(0.42 + pr * 0.58);
 
-      // 物理撕拉变形：顶部封条向右上掀起，包身轻微紧绷晃动
-      const liftY = -progress * 28;
-      const rot = progress * 16;
-      const shiftX = progress * 18;
-      foil.style.transform = `translate(${shiftX.toFixed(1)}px, ${liftY.toFixed(1)}px) rotate(${rot.toFixed(1)}deg)`;
-      const jitter = Math.sin(progress * 45) * (progress * 2.2);
-      body.style.transform = `scale(${(1 + progress * 0.04).toFixed(3)}) rotate(${(jitter * 0.5).toFixed(2)}deg)`;
+      // 阶梯揭露色光：0~34% 樱粉神秘 → 34%~64% 显露伪装色 → 64%+ 触发觉醒升阶！
+      if (pr >= 0.34 && pr < 0.64) {
+        arena.setAttribute("data-tier", ripDisguiseTier);
+        arena.classList.add("stack-peek");
+      } else if (pr < 0.34) {
+        arena.setAttribute("data-tier", "N");
+        arena.classList.remove("stack-peek");
+      }
+      if (pr >= 0.64 && ripTrueTier !== ripDisguiseTier && ["SSR", "UR", "MR"].includes(ripTrueTier)) {
+        triggerUpgradeFlash(arena, ripTrueTier);
+      } else if (pr >= 0.64) {
+        arena.setAttribute("data-tier", ripTrueTier);
+      }
+      arena.classList.toggle("is-tearing-light", pr > 0.52 && pr < 0.9);
 
-      // 每撕开 8% 触发一次颗粒撕纸声 + 细微震动
-      const bucket = Math.floor(progress * 12);
-      if (bucket > lastTickBucket) {
+      // 物理卷边掀开变形（随撕拉进度向右上方卷起 + 轻微阻力微震）
+      const liftY = -pr * 34;
+      const rot = pr * 21;
+      const shiftX = pr * 26;
+      const skew = -pr * 8;
+      foil.style.transform = `translate(${shiftX.toFixed(1)}px, ${liftY.toFixed(1)}px) rotate(${rot.toFixed(1)}deg) skewX(${skew.toFixed(1)}deg)`;
+      const jitter = Math.sin(pr * 52) * (pr * 2.5);
+      body.style.transform = `scale(${(1 + pr * 0.045).toFixed(3)}) rotate(${(jitter * 0.45).toFixed(2)}deg)`;
+
+      // 每撕开 7% 触发一次速度感应铝箔颗粒声 + 火花粒子
+      const bucket = Math.floor(pr * 14);
+      if (bucket > lastTickBucket && dragging) {
         lastTickBucket = bucket;
-        SFX.ripTick(progress);
+        SFX.ripTick(pr, speed);
         Haptics.ripStep();
         const r = zone.getBoundingClientRect();
         const tier = arena.getAttribute("data-tier") || "N";
-        FX.burst(r.left + 20 + progress * (r.width - 40), r.top + r.height * 0.5, tier, 5, 4.2);
+        FX.burst(r.left + 26 + pr * (r.width - 52), r.top + r.height * 0.52, tier, Math.min(11, 5 + Math.round(speed * 2)), 4.6 + speed);
       }
 
-      if (progress >= 0.88) {
+      if (pr >= 0.86) {
         dragging = false;
         body.style.transform = "";
         finishRipPack();
       }
     }
 
+    function springBack() {
+      const startVal = ripProgressVal;
+      const startTs = performance.now();
+      const dur = 280;
+      const step = now => {
+        if (dragging || ripCompleted) return;
+        const t = Math.min(1, (now - startTs) / dur);
+        // 阻尼弹性回弹
+        const ease = 1 - Math.pow(1 - t, 3) * Math.cos(t * Math.PI * 1.4);
+        const cur = Math.max(0, startVal * (1 - ease));
+        applyProgress(cur, 0.2);
+        if (t < 1) {
+          ripSpringRaf = requestAnimationFrame(step);
+        } else {
+          ripSpringRaf = null;
+          ripProgressVal = 0;
+          lastTickBucket = 0;
+          body.style.transform = "";
+          foil.style.transform = "";
+          seam.style.opacity = "0";
+          arena.classList.remove("is-tearing-light", "stack-peek");
+        }
+      };
+      if (ripSpringRaf) cancelAnimationFrame(ripSpringRaf);
+      ripSpringRaf = requestAnimationFrame(step);
+    }
+
     function onStart(clientX) {
       if (ripCompleted) return;
+      if (ripSpringRaf) { cancelAnimationFrame(ripSpringRaf); ripSpringRaf = null; }
       dragging = true;
       const rect = zone.getBoundingClientRect();
-      zoneWidth = Math.max(180, rect.width);
-      startX = clientX - progress * (zoneWidth - 56);
-      lastTickBucket = Math.floor(progress * 12);
+      zoneWidth = Math.max(200, rect.width);
+      // 任意位置起手都能自然向右划撕
+      startX = clientX - ripProgressVal * Math.max(140, zoneWidth - 74);
+      lastClientX = clientX;
+      lastMoveTs = performance.now();
+      lastTickBucket = Math.floor(ripProgressVal * 14);
       foil.classList.add("tearing");
       handle.classList.add("dragging");
       SFX.click();
@@ -2333,8 +3699,13 @@
 
     function onMove(clientX) {
       if (!dragging || ripCompleted) return;
+      const now = performance.now();
+      const dt = Math.max(8, now - lastMoveTs);
+      const speed = Math.abs(clientX - lastClientX) / dt;
+      lastClientX = clientX;
+      lastMoveTs = now;
       const delta = clientX - startX;
-      applyProgress(delta / Math.max(140, zoneWidth - 56));
+      applyProgress(delta / Math.max(135, zoneWidth - 74), speed);
     }
 
     function onEnd() {
@@ -2343,18 +3714,10 @@
       foil.classList.remove("tearing");
       handle.classList.remove("dragging");
       body.style.transform = "";
-      if (progress >= 0.68) {
+      if (ripProgressVal >= 0.62) {
         finishRipPack();
       } else {
-        // 没撕够则弹性回弹
-        progress = 0;
-        lastTickBucket = 0;
-        foil.style.transform = "";
-        seam.style.width = "0%";
-        seam.style.opacity = "0";
-        handle.style.left = "6px";
-        fill.style.width = "0%";
-        aura.style.opacity = "0.45";
+        springBack();
       }
     }
 
@@ -2371,20 +3734,56 @@
     zone.addEventListener("pointerup", onEnd);
     zone.addEventListener("pointercancel", onEnd);
 
+    // 丝滑缓动「一键速撕」
     document.getElementById("quickRipBtn").addEventListener("click", () => {
       if (ripCompleted) return;
-      // 快速自动滑完撕开，同样保留撕拉与爆裂爽感
-      let step = 0;
-      const iv = setInterval(() => {
-        step += 1;
-        applyProgress(step / 6);
-        if (step >= 6 || ripCompleted) clearInterval(iv);
-      }, 36);
+      if (ripSpringRaf) { cancelAnimationFrame(ripSpringRaf); ripSpringRaf = null; }
+      dragging = true;
+      foil.classList.add("tearing");
+      const startTs = performance.now();
+      const dur = 390;
+      const anim = now => {
+        if (ripCompleted) return;
+        const t = Math.min(1, (now - startTs) / dur);
+        const eased = 1 - Math.pow(1 - t, 2.2);
+        applyProgress(eased * 0.9, 1.5);
+        if (t < 1 && !ripCompleted) {
+          requestAnimationFrame(anim);
+        }
+      };
+      requestAnimationFrame(anim);
     });
   }
 
+  // ==================== 出货进度汇总条（随翻牌逐张点亮） ====================
+  function renderBatchSummaryBar(bumpTier = "") {
+    const bar = document.getElementById("batchSummaryBar");
+    if (!bar) return;
+    const flipped = currentBatch.filter(x => x.flipped);
+    const total = currentBatch.length;
+    const counts = { MR: 0, UR: 0, SSR: 0, SR: 0, R: 0, N: 0 };
+    let newCnt = 0;
+    let dustSum = 0;
+    for (const it of flipped) {
+      counts[it.card.rarity] = (counts[it.card.rarity] || 0) + 1;
+      if (it.isNew) newCnt += 1;
+      dustSum += it.refund || 0;
+    }
+    const pills = [`<span class="bs-pill">已翻 ${flipped.length}/${total}</span>`];
+    for (const r of ["MR", "UR", "SSR", "SR", "R", "N"]) {
+      if (counts[r] > 0) {
+        pills.push(`<span class="bs-pill ${r} ${bumpTier === r ? "bump" : ""}">${r} ×${counts[r]}</span>`);
+      }
+    }
+    if (newCnt > 0) pills.push(`<span class="bs-pill new">NEW ×${newCnt}</span>`);
+    if (dustSum > 0) pills.push(`<span class="bs-pill dust">返还 +${dustSum}✨</span>`);
+    bar.innerHTML = pills.join("");
+  }
+
+  // ==================== 翻牌弹窗（3D磁吸倾斜 + 一滑连翻 + 全息闪箔 + 专属信物角标） ====================
   function openGachaFlipModal(batch) {
     currentBatch = batch;
+    flipStreakCount = 0;
     const grid = document.getElementById("flipGrid");
     grid.className = batch.length === 1 ? "flip-grid single" : "flip-grid";
     grid.innerHTML = batch.map((item, idx) => {
@@ -2394,12 +3793,14 @@
       const lv = (state.owned[item.card.id] && state.owned[item.card.id].level) || 1;
       const imgUrl = getCardImageUrl(item.card);
       const fallbackUrl = makeSvgPlaceholder(item.card.name, r);
+      const ksMeta = ["SSR", "UR", "MR"].includes(r) ? KeepsakeSVG.getMeta(item.card) : null;
       return `
-        <div class="flip-slot ${glowClass}" data-idx="${idx}" style="--deal-delay:${idx * 55}ms">
+        <div class="flip-slot ${glowClass}" data-idx="${idx}" style="--deal-delay:${idx * 48}ms">
           <div class="flip-inner">
             <div class="flip-face flip-back ${hintClass}">
               <img class="pack-cover-img" src="${PACK_COVER_URL}" alt="卡背"
                    onerror="this.style.display='none'" />
+              <div class="holo-glare"></div>
             </div>
             <div class="flip-face flip-front r-${r}">
               <div class="flip-front-art">
@@ -2407,6 +3808,8 @@
                 ${item.isNew ? `<span class="new-badge">NEW</span>` : `<span class="own-badge">+${item.refund}✨</span>`}
                 <img src="${imgUrl}" referrerpolicy="no-referrer" alt="${escapeHtml(item.card.name)}"
                      onerror="this.onerror=null;this.src='${fallbackUrl}'" />
+                ${ksMeta && ksMeta.svg ? `<div class="card-ks-corner" title="${escapeHtml(ksMeta.label)}">${ksMeta.svg}</div>` : ""}
+                <div class="holo-glare"></div>
               </div>
               <div class="flip-front-meta">
                 <div class="flip-front-name">${escapeHtml(item.card.name)}</div>
@@ -2421,54 +3824,264 @@
       `;
     }).join("");
 
+    renderBatchSummaryBar();
+
+    // 3D 磁吸倾斜与全息高光 + 点击翻牌/看详情 + 一滑连翻
     grid.querySelectorAll(".flip-slot").forEach(el => {
-      el.addEventListener("click", () => flipOneCard(Number(el.dataset.idx), true));
+      const idx = Number(el.dataset.idx);
+      el.addEventListener("pointermove", e => {
+        const rect = el.getBoundingClientRect();
+        const px = (e.clientX - rect.left) / rect.width;
+        const py = (e.clientY - rect.top) / rect.height;
+        el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+        el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+        el.style.setProperty("--tilt-y", `${((px - 0.5) * 18).toFixed(1)}deg`);
+        el.style.setProperty("--tilt-x", `${((0.5 - py) * 14).toFixed(1)}deg`);
+        el.style.setProperty("--tilt-y-f", `${((px - 0.5) * 10).toFixed(1)}deg`);
+      });
+      el.addEventListener("pointerleave", () => {
+        el.style.setProperty("--tilt-y", "0deg");
+        el.style.setProperty("--tilt-x", "0deg");
+        el.style.setProperty("--tilt-y-f", "0deg");
+      });
+      el.addEventListener("click", () => {
+        const it = currentBatch[idx];
+        if (!it) return;
+        if (it.flipped) {
+          if (!isRevealBusy) openDetailModal(it.card.id);
+        } else {
+          flipOneCard(idx, true);
+        }
+      });
     });
+
+    // 一滑连翻手势绑定（在 grid 上按住划过即可连续翻牌！）
+    grid.onpointerdown = e => {
+      if (e.target.closest("button")) return;
+      swipeFlipActive = true;
+      flipStreakCount = 0;
+    };
+    grid.onpointermove = e => {
+      if (!swipeFlipActive || isRevealBusy) return;
+      const hit = document.elementFromPoint(e.clientX, e.clientY);
+      const slot = hit && hit.closest("#flipGrid .flip-slot");
+      if (!slot) return;
+      const idx = Number(slot.dataset.idx);
+      const it = currentBatch[idx];
+      if (!it || it.flipped) return;
+      const isSpecial = ["SSR", "UR", "MR"].includes(it.card.rarity);
+      if (isSpecial) {
+        // 遇到高阶稀有自动停住滑动，触发震撼二段式信物剧场
+        swipeFlipActive = false;
+        flipOneCard(idx, true);
+      } else {
+        flipStreakCount += 1;
+        revealCardDom(idx, flipStreakCount);
+      }
+    };
+    if (!window._sakuraSwipeEndBound) {
+      window._sakuraSwipeEndBound = true;
+      const endSwipe = () => { swipeFlipActive = false; };
+      window.addEventListener("pointerup", endSwipe);
+      window.addEventListener("pointercancel", endSwipe);
+    }
 
     document.getElementById("gachaOverlay").classList.add("show");
   }
 
-  function playTheaterWaitClick(card, showSkipQueue = false) {
+  // ==================== 二段式华彩信物剧场粒子引擎 ====================
+  const TheaterFX = (() => {
+    let raf = null;
+    let parts = [];
+    let running = false;
+    let activeTier = "SSR";
+
+    const PAL = {
+      SSR: ["#fef08a", "#fbbf24", "#fde68a", "#ffffff"],
+      UR: ["#f9a8d4", "#ec4899", "#c084fc", "#fde047", "#ffffff"],
+      MR: ["#fde047", "#f472b6", "#38bdf8", "#a855f7", "#6ee7b7", "#ffffff"]
+    };
+
+    function spawnAmbient(w, h) {
+      const cols = PAL[activeTier] || PAL.SSR;
+      parts.push({
+        x: Math.random() * w,
+        y: h + 16,
+        vx: (Math.random() - 0.5) * 0.9,
+        vy: -(0.7 + Math.random() * 1.8),
+        sz: 2 + Math.random() * 4.5,
+        a: 0.35 + Math.random() * 0.65,
+        decay: 0.002 + Math.random() * 0.004,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.06,
+        col: cols[Math.floor(Math.random() * cols.length)],
+        star: Math.random() < 0.5
+      });
+    }
+
+    function burstCenter(tier) {
+      const canvas = document.getElementById("theaterCanvas");
+      if (!canvas) return;
+      const cx = canvas.width / 2;
+      const cy = canvas.height * 0.43;
+      const cols = PAL[tier] || PAL.SSR;
+      const n = tier === "MR" ? 80 : tier === "UR" ? 60 : 42;
+      for (let i = 0; i < n; i++) {
+        const ang = Math.random() * Math.PI * 2;
+        const spd = 2.4 + Math.random() * 9.5;
+        parts.push({
+          x: cx, y: cy,
+          vx: Math.cos(ang) * spd,
+          vy: Math.sin(ang) * spd,
+          sz: 2.5 + Math.random() * 5.8,
+          a: 1, decay: 0.011 + Math.random() * 0.013,
+          rot: Math.random() * Math.PI * 2,
+          vr: (Math.random() - 0.5) * 0.18,
+          col: cols[Math.floor(Math.random() * cols.length)],
+          star: Math.random() < 0.55
+        });
+      }
+    }
+
+    function loop() {
+      if (!running) return;
+      const canvas = document.getElementById("theaterCanvas");
+      if (!canvas) { running = false; return; }
+      const w = canvas.width = window.innerWidth;
+      const h = canvas.height = window.innerHeight;
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, w, h);
+
+      if (parts.length < 55) spawnAmbient(w, h);
+      const next = [];
+      for (const p of parts) {
+        p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.a -= p.decay;
+        if (p.a <= 0 || p.y < -30) continue;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(1, p.a));
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.col;
+        if (p.star) {
+          ctx.beginPath();
+          for (let k = 0; k < 4; k++) {
+            const a = k * Math.PI / 2;
+            ctx.lineTo(Math.cos(a) * p.sz * 1.4, Math.sin(a) * p.sz * 1.4);
+            ctx.lineTo(Math.cos(a + Math.PI / 4) * p.sz * 0.42, Math.sin(a + Math.PI / 4) * p.sz * 0.42);
+          }
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.beginPath();
+          ctx.ellipse(0, 0, p.sz, p.sz * 0.52, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+        next.push(p);
+      }
+      parts = next;
+      raf = requestAnimationFrame(loop);
+    }
+
+    return {
+      start(tier) {
+        activeTier = tier;
+        parts = [];
+        running = true;
+        if (raf) cancelAnimationFrame(raf);
+        burstCenter(tier);
+        loop();
+      },
+      burst(tier) { burstCenter(tier); },
+      stop() {
+        running = false;
+        if (raf) { cancelAnimationFrame(raf); raf = null; }
+        const canvas = document.getElementById("theaterCanvas");
+        if (canvas) canvas.getContext("2d").clearRect(0, 0, canvas.width, canvas.height);
+      }
+    };
+  })();
+
+  function playTheaterWaitClick(card, showSkipQueue = false, isNew = false) {
     return new Promise(resolve => {
       const ov = document.getElementById("theaterOverlay");
       const skipBtn = document.getElementById("theaterSkipQueueBtn");
+      const tFlash = document.getElementById("theaterFlash");
       const r = card.rarity;
       const cls = r === "MR" ? "mr-theater" : r === "UR" ? "ur-theater" : "ssr-theater";
+      const ksMeta = KeepsakeSVG.getMeta(card);
 
       ov.className = `show ${cls}`;
       skipBtn.style.display = showSkipQueue ? "inline-flex" : "none";
 
+      // 第一幕：填充专属高精 SVG 信物与铭文
+      document.getElementById("theaterKeepsakeArt").innerHTML = ksMeta.svg;
       if (r === "MR") {
         document.getElementById("theaterTag").textContent = "👑 MR · 盛夏华彩典藏降临";
-        document.getElementById("theaterEmblem").textContent = card.emblem || "👑";
-        document.getElementById("theaterQuote").textContent = `「${card.quote}」`;
-        document.getElementById("theaterName").textContent = `${card.name} · ${card.work}`;
+        document.getElementById("theaterKsTitle").textContent = `典藏圣物 · ${ksMeta.label}`;
       } else if (r === "UR") {
-        document.getElementById("theaterTag").textContent = `✨ UR · 命运信物「${card.keepsake || "星光信物"}」`;
-        document.getElementById("theaterEmblem").textContent = card.emblem || "💎";
-        document.getElementById("theaterQuote").textContent = `「${card.quote}」`;
-        document.getElementById("theaterName").textContent = `${card.name} · ${card.work}`;
+        document.getElementById("theaterTag").textContent = `✨ UR · 命运信物契约`;
+        document.getElementById("theaterKsTitle").textContent = `命运信物 · ${ksMeta.label}`;
       } else {
-        document.getElementById("theaterTag").textContent = "✦ SSR · 金光闪耀邂逅";
-        document.getElementById("theaterEmblem").textContent = "🌟";
-        document.getElementById("theaterQuote").textContent = `「${card.quote}」`;
-        document.getElementById("theaterName").textContent = `${card.name} · ${card.work}`;
+        document.getElementById("theaterTag").textContent = `✦ SSR · 金辉星印邂逅`;
+        document.getElementById("theaterKsTitle").textContent = `星辉圣印 · ${ksMeta.label}`;
       }
 
+      const fullQuote = `「${card.quote}」`;
+      const qEl = document.getElementById("theaterQuote");
+      qEl.textContent = "";
+      document.getElementById("theaterName").textContent = r === "SSR"
+        ? `${card.work} · ${card.studio || "樱落千缘"}`
+        : `??? · ${card.work}`;
+
+      // 填充第二幕立绘揭幕内容（预加载图片）
+      const pImg = document.getElementById("theaterPortraitImg");
+      const imgUrl = getCardImageUrl(card);
+      const fbUrl = makeSvgPlaceholder(card.name, r);
+      pImg.onerror = () => { pImg.onerror = null; pImg.src = fbUrl; };
+      pImg.src = imgUrl;
+      pImg.alt = card.name;
+      document.getElementById("theaterRevealTag").textContent =
+        r === "MR" ? `👑 MR · 盛夏典藏${isNew ? " · NEW" : ""}`
+        : r === "UR" ? `✨ UR · 经典女主${isNew ? " · NEW" : ""}`
+        : `✦ SSR · 金辉邂逅${isNew ? " · NEW" : ""}`;
+      document.getElementById("theaterPortraitKs").innerHTML = ksMeta.svg;
+      document.getElementById("theaterRevealName").textContent = card.name;
+      document.getElementById("theaterRevealMeta").textContent = `${card.work} · ${card.studio || "名社精选"} · ${card.year || ""}`;
+      const thPill = document.getElementById("theaterRevealThemePill");
+      if (r === "MR" && card.themeName) {
+        thPill.style.display = "inline-flex";
+        thPill.textContent = isNew ? `🎨 已解锁专属典藏主题「${card.themeName}」` : `🎨 专属主题「${card.themeName}」`;
+      } else {
+        thPill.style.display = "none";
+      }
+
+      // 逐字打字机浮现台词
+      let charIdx = 0;
+      const typeTimer = setInterval(() => {
+        charIdx += 1;
+        qEl.textContent = fullQuote.slice(0, charIdx);
+        if (charIdx >= fullQuote.length) clearInterval(typeTimer);
+      }, 28);
+
+      TheaterFX.start(r);
       SFX.theaterCue(r);
       Haptics.theater(r);
-      FX.burst(window.innerWidth / 2, window.innerHeight * 0.44, r, r === "MR" ? 65 : r === "UR" ? 45 : 30, 9.5);
+      FX.edgeFlash(r);
 
-      // 极短防误触保护（SSR 380ms / UR 520ms / MR 620ms），之后严格等待玩家点击任意位置才进入下一步
+      let phase = 1; // 1 = 信物悬念, 2 = 破光立绘揭幕
       let canProceed = false;
-      const guardMs = r === "MR" ? 620 : r === "UR" ? 520 : 380;
-      const readyTimer = setTimeout(() => {
+      const guardMs = r === "MR" ? 560 : r === "UR" ? 460 : 340;
+      let readyTimer = setTimeout(() => {
         canProceed = true;
         ov.classList.add("ready");
       }, guardMs);
 
-      const closeAndContinue = () => {
+      const finishAll = () => {
+        clearInterval(typeTimer);
         clearTimeout(readyTimer);
+        window.removeEventListener("keydown", onKey);
+        TheaterFX.stop();
         ov.className = "";
         skipBtn.style.display = "none";
         ov.onclick = null;
@@ -2477,37 +4090,73 @@
         resolve();
       };
 
-      ov.onclick = () => {
+      const advance = () => {
         if (!canProceed) return;
-        closeAndContinue();
+        if (phase === 1) {
+          // 进入第二幕：破光揭幕，震撼登场！
+          clearInterval(typeTimer);
+          qEl.textContent = fullQuote;
+          phase = 2;
+          canProceed = false;
+          ov.classList.remove("ready");
+          ov.classList.add("phase-reveal");
+          tFlash.classList.add("burst");
+          setTimeout(() => tFlash.classList.remove("burst"), 160);
+          TheaterFX.burst(r);
+          SFX.theaterReveal(r);
+          Haptics.ripBurst(r);
+          FX.shockwave(window.innerWidth / 2, window.innerHeight * 0.43, r);
+          FX.edgeFlash(r);
+          readyTimer = setTimeout(() => {
+            canProceed = true;
+            ov.classList.add("ready");
+          }, 380);
+        } else {
+          finishAll();
+        }
       };
+
+      const onKey = e => {
+        if (e.code === "Space" || e.code === "Enter") {
+          e.preventDefault();
+          advance();
+        }
+      };
+      window.addEventListener("keydown", onKey);
+
+      ov.onclick = advance;
       skipBtn.onclick = e => {
         e.stopPropagation();
         cancelAutoQueue = true;
-        closeAndContinue();
+        finishAll();
       };
     });
   }
 
-  function revealCardDom(idx) {
+  function revealCardDom(idx, combo = 0) {
     const item = currentBatch[idx];
     if (!item || item.flipped) return;
     const slot = document.querySelector(`#flipGrid .flip-slot[data-idx="${idx}"]`);
     if (!slot) return;
     item.flipped = true;
     slot.classList.add("flipped");
-    SFX.flip(item.card.rarity);
-    Haptics.flip(item.card.rarity);
-    const sRect = slot.getBoundingClientRect();
     const rTier = item.card.rarity;
+    SFX.flip(rTier, combo);
+    Haptics.flip(rTier);
+    const sRect = slot.getBoundingClientRect();
+    const cx = sRect.left + sRect.width / 2;
+    const cy = sRect.top + sRect.height / 2;
     if (["SR", "SSR", "UR", "MR"].includes(rTier)) {
-      const cnt = rTier === "MR" ? 48 : rTier === "UR" ? 36 : rTier === "SSR" ? 26 : 14;
-      FX.burst(sRect.left + sRect.width / 2, sRect.top + sRect.height / 2, rTier, cnt, rTier === "MR" ? 10 : 7.5);
+      const cnt = rTier === "MR" ? 56 : rTier === "UR" ? 42 : rTier === "SSR" ? 30 : 16;
+      FX.shockwave(cx, cy, rTier);
+      FX.burst(cx, cy, rTier, cnt, rTier === "MR" ? 10.5 : 8);
+      if (["SSR", "UR", "MR"].includes(rTier)) FX.edgeFlash(rTier);
     }
     state.stats.cardsFlipped += 1;
     saveState();
+    renderBatchSummaryBar(rTier);
     updateTopbarAndStats();
-    if (item.card.rarity === "MR" && item.isNew) {
+    if (rTier === "MR" && item.isNew) {
       showToast(`🎉 解锁 MR「${item.card.name}」与专属主题「${item.card.themeName}」！`);
     }
   }
@@ -2518,7 +4167,7 @@
     const isSpecial = ["SSR", "UR", "MR"].includes(item.card.rarity);
     if (withTheater && isSpecial) {
       isRevealBusy = true;
-      await playTheaterWaitClick(item.card, false);
+      await playTheaterWaitClick(item.card, false, item.isNew);
       revealCardDom(idx);
       isRevealBusy = false;
     } else {
@@ -2534,24 +4183,28 @@
     state.stats.flipAllUses += 1;
     isRevealBusy = true;
     cancelAutoQueue = false;
+    let streak = 0;
 
     for (let i = 0; i < unflipped.length; i++) {
       const { it, idx } = unflipped[i];
       if (it.flipped) continue;
       const isSpecial = ["SSR", "UR", "MR"].includes(it.card.rarity);
       if (isSpecial && !cancelAutoQueue) {
-        const hasMoreAfter = unflipped.slice(i + 1).some(x => ["SSR", "UR", "MR"].includes(x.it.card.rarity));
-        await playTheaterWaitClick(it.card, hasMoreAfter);
+        const hasMoreAfter = unflipped.slice(i + 1).some(x => ["SSR", "UR", "MR"].includes(x.it.rarity));
+        await playTheaterWaitClick(it.card, hasMoreAfter, it.isNew);
         revealCardDom(idx);
-        await new Promise(r => setTimeout(r, 140));
+        streak = 0;
+        await new Promise(r => setTimeout(r, 150));
       } else {
-        revealCardDom(idx);
-        await new Promise(r => setTimeout(r, 65));
+        streak += 1;
+        revealCardDom(idx, streak);
+        await new Promise(r => setTimeout(r, 62));
       }
     }
 
     isRevealBusy = false;
     cancelAutoQueue = false;
+    renderAll();
   }
 
   // ==================== 看板娘渲染与 3D 浮雕互动 ====================
@@ -2585,6 +4238,8 @@
       plaqueTop.textContent = "👑 典藏立体画框 · 看板娘";
       plaqueBot.textContent = "SAKURA · COLLECTION GALLERY";
       outfitBtn.style.display = "none";
+      const ksB = document.getElementById("mascotKeepsakeBadge");
+      if (ksB) ksB.classList.remove("show");
       return;
     }
 
@@ -2598,6 +4253,17 @@
     plaqueTop.textContent = `${card.rarity === "MR" ? "👑 MR 盛夏典藏" : card.rarity === "UR" ? "💎 UR 经典女主" : `✦ ${card.rarity} 看板娘`} · ${card.studio || "樱落千缘"}`;
     plaqueBot.textContent = `${card.name} · ${card.rarity} EDITION`;
     outfitBtn.style.display = (card.rarity === "MR" && card.regularImage) ? "inline-flex" : "none";
+    const ksB = document.getElementById("mascotKeepsakeBadge");
+    if (ksB) {
+      const km = KeepsakeSVG.getMeta(card);
+      if (km.svg) {
+        ksB.innerHTML = km.svg;
+        ksB.setAttribute("data-tip", `${card.rarity} · ${km.label}`);
+        ksB.classList.add("show");
+      } else {
+        ksB.classList.remove("show");
+      }
+    }
   }
 
   function setupMascotInteractions() {
@@ -2778,14 +4444,12 @@
     }
   }
 
-  function openDetailModal(cardId) {
+  function openDetailModal(cardId, allowPreview = false) {
     const card = CARD_MAP.get(cardId);
     const own = state.owned[cardId];
-    if (!card || !own) return;
+    if (!card || (!own && !allowPreview)) return;
 
-    state.stats.detailViews += 1;
-    saveState();
-    updateTopbarAndStats();
+    if (own) { state.stats.detailViews += 1; saveState(); updateTopbarAndStats(); }
 
     const imgUrl = getCardImageUrl(card);
     const fb = makeSvgPlaceholder(card.name, card.rarity);
@@ -2804,17 +4468,29 @@
         <div style="font-size:13px;color:var(--text-sub)">
           作品：<b>${escapeHtml(card.work)}</b><br>
           社团/标签：${escapeHtml(card.studio || "名社精选")} · ${card.year || 2015}<br>
-          当前等级：<b>Lv.${own.level}</b>（累计获得 ${own.count} 次）
+          ${own ? `当前等级：<b>Lv.${own.level}</b>（累计获得 ${own.count} 次）` : `<span style="color:#d97706;font-weight:700">市场预览 · 尚未拥有</span>`}
         </div>
+        ${(() => {
+          const km = KeepsakeSVG.getMeta(card);
+          if (!km.svg) return "";
+          const tierTxt = card.rarity === "MR" ? "MR · 典藏圣物" : card.rarity === "UR" ? "UR · 命运信物" : "SSR · 星辉圣印";
+          return `
+            <div class="detail-keepsake-box r-${card.rarity}">
+              <div class="detail-ks-icon">${km.svg}</div>
+              <div>
+                <div class="detail-ks-tier">${tierTxt}</div>
+                <div class="detail-ks-name">${escapeHtml(km.label)}</div>
+                <div class="detail-ks-sub">随角色邂逅自动点亮 · 专属典藏徽记</div>
+              </div>
+            </div>`;
+        })()}
         <div style="padding:12px;border-radius:14px;background:var(--accent-soft);font-size:13px;line-height:1.65">
           「${escapeHtml(card.quote)}」
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
-          <button class="btn-primary" id="setDetailMascotBtn" style="padding:10px 16px;font-size:13px" ${isMascot ? "disabled" : ""}>
-            ${isMascot ? "✨ 已是当前看板娘" : "👑 设为首页看板娘"}
-          </button>
-          ${card.rarity === "MR" && card.regularImage ? `<button class="btn-soft" id="detailToggleOutfitBtn" style="padding:10px 14px;font-size:13px">🩱 切换泳装 / 常服</button>` : ""}
-          ${card.rarity === "MR" ? `<button class="btn-soft" id="detailUseThemeBtn" style="padding:10px 14px;font-size:13px">🎨 换上专属主题</button>` : ""}
+          ${own ? `<button class="btn-primary" id="setDetailMascotBtn" style="padding:10px 16px;font-size:13px" ${isMascot ? "disabled" : ""}>${isMascot ? "✨ 已是当前看板娘" : "👑 设为首页看板娘"}</button>` : `<span style="font-size:12px;color:var(--text-sub);align-self:center">直购或抽到后可设为看板娘与换装</span>`}
+          ${own && card.rarity === "MR" && card.regularImage ? `<button class="btn-soft" id="detailToggleOutfitBtn" style="padding:10px 14px;font-size:13px">🩱 切换泳装 / 常服</button>` : ""}
+          ${own && card.rarity === "MR" ? `<button class="btn-soft" id="detailUseThemeBtn" style="padding:10px 14px;font-size:13px">🎨 换上专属主题</button>` : ""}
         </div>
       </div>
     `;
@@ -2984,7 +4660,13 @@
     }).join("");
 
     grid.querySelectorAll("button[data-buy]").forEach(btn => {
-      btn.addEventListener("click", () => buyMarketCard(btn.dataset.buy));
+      btn.addEventListener("click", e => { e.stopPropagation(); buyMarketCard(btn.dataset.buy); });
+    });
+    grid.querySelectorAll(".g-card .g-thumb").forEach(thumb => {
+      thumb.addEventListener("click", () => {
+        const buyBtn = thumb.parentElement.querySelector("button[data-buy]");
+        if (buyBtn) openDetailModal(buyBtn.dataset.buy, true);
+      });
     });
   }
 
@@ -3178,7 +4860,7 @@
     const hBtn = document.getElementById("hapticToggleBtn");
     if (hBtn) hBtn.textContent = state.hapticEnabled === false ? "📴 关震" : "📳 震动";
 
-    const today = new Date().toISOString().slice(0, 10);
+    const today = getLocalDateKey();
     const ckBtn = document.getElementById("dailyCheckinBtn");
     ckBtn.textContent = state.lastCheckinDate === today ? "✅ 今日已签" : "🎁 每日签到 (+1200)";
   }
@@ -3192,6 +4874,7 @@
   }
 
   // ==================== 工具函数与事件绑定 ====================
+  function getLocalDateKey() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
   function escapeHtml(s) {
     return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
   }
@@ -3247,13 +4930,20 @@
     document.getElementById("pullTenBtn").addEventListener("click", () => doPull(10, false));
     document.getElementById("flipAllBtn").addEventListener("click", flipAllCards);
     document.getElementById("pullAgainTenBtn").addEventListener("click", () => {
+      if (isRevealBusy) return;
+      if (state.stardust < 950) {
+        showToast("星尘不足 950，先收下本轮战绩去签到或领奖杯吧～");
+        return;
+      }
       closeModal("gachaOverlay");
+      renderAll();
       doPull(10, false);
     });
     document.getElementById("closeGachaBtn").addEventListener("click", () => {
       if (isRevealBusy) return;
       SFX.click();
       closeModal("gachaOverlay");
+      renderAll();
     });
 
     // 看板娘 & 主题 & 签到
@@ -3268,7 +4958,7 @@
     document.getElementById("openThemeBtn").addEventListener("click", openTheme);
     document.getElementById("openThemeTopBtn").addEventListener("click", openTheme);
     document.getElementById("dailyCheckinBtn").addEventListener("click", () => {
-      const today = new Date().toISOString().slice(0, 10);
+      const today = getLocalDateKey();
       if (state.lastCheckinDate === today) {
         showToast("今天已经签到过了，明天再来领取吧～");
         return;
@@ -3402,6 +5092,22 @@
       showToast("已重置全部游戏进度。");
     });
 
+    const ksBadgeEl = document.getElementById("mascotKeepsakeBadge");
+    if (ksBadgeEl) {
+      ksBadgeEl.addEventListener("click", e => {
+        e.stopPropagation();
+        const c = state.mascotId ? CARD_MAP.get(state.mascotId) : null;
+        if (!c) return;
+        const km = KeepsakeSVG.getMeta(c);
+        if (!km.svg) return;
+        const rect = ksBadgeEl.getBoundingClientRect();
+        SFX.coin();
+        Haptics.tap();
+        FX.shockwave(rect.left + rect.width / 2, rect.top + rect.height / 2, c.rarity);
+        FX.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, c.rarity, 22, 6.8);
+        showToast(`✨ ${c.name}的专属信物「${km.label}」`);
+      });
+    }
     setupMascotInteractions();
     setupRipInteractions();
   }
