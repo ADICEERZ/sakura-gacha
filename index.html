@@ -1282,49 +1282,170 @@
   }
   .detail-art img { object-fit: contain; object-position: center center; }
 
-  /* 看板娘画框专属信物悬浮徽章 */
+  /* 通用信物媒体容器（WebP 高精实拍图 + 离线 SVG 兜底） */
+  .ks-media {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    width: 100%; height: 100%;
+  }
+  .ks-art-img {
+    width: 100%; height: 100%; object-fit: contain; display: block;
+    pointer-events: none; user-select: none; -webkit-user-drag: none;
+  }
+  .ks-svg-fb { width: 100%; height: 100%; }
+
+  /* 看板娘画框专属信物悬浮金属镶边徽章（::before 玻璃穹顶，::after 保留给 data-tip） */
   .mascot-keepsake-badge {
     position: absolute; right: 14px; top: 14px; z-index: 6;
-    width: 60px; height: 60px; border-radius: 50%;
-    background: radial-gradient(circle, rgba(255,255,255,0.22), rgba(20,10,28,0.72));
-    border: 1.5px solid rgba(255, 232, 168, 0.72);
-    box-shadow: 0 6px 18px rgba(0,0,0,0.38), 0 0 18px var(--frame-glow);
-    display: none; align-items: center; justify-content: center; padding: 6px;
+    width: 68px; height: 68px; border-radius: 50%;
+    background: radial-gradient(circle at 38% 30%, rgba(255,255,255,0.16), rgba(24,12,34,0.88) 64%, #0b0511 100%);
+    border: 2px solid rgba(255, 224, 150, 0.82);
+    box-shadow:
+      inset 0 0 0 1px rgba(255,248,214,0.38),
+      inset 0 -6px 12px rgba(0,0,0,0.62),
+      0 8px 22px rgba(0,0,0,0.48),
+      0 0 20px var(--frame-glow);
+    display: none; align-items: center; justify-content: center; padding: 7px;
     backdrop-filter: blur(6px);
     animation: ksFloat 3.6s ease-in-out infinite;
     cursor: pointer;
+    transition: transform .22s cubic-bezier(.22,1.25,.36,1), filter .22s ease, box-shadow .22s ease;
+  }
+  .mascot-keepsake-badge[data-rarity="SSR"] {
+    border-color: rgba(251, 191, 36, 0.92);
+    box-shadow: inset 0 0 0 1px rgba(255,248,214,0.5), inset 0 -6px 12px rgba(0,0,0,0.62), 0 8px 22px rgba(0,0,0,0.48), 0 0 20px rgba(251,191,36,0.46);
+  }
+  .mascot-keepsake-badge[data-rarity="UR"] {
+    border-color: rgba(244, 114, 182, 0.94);
+    box-shadow: inset 0 0 0 1px rgba(252,231,243,0.48), inset 0 -6px 12px rgba(0,0,0,0.62), 0 8px 22px rgba(0,0,0,0.48), 0 0 24px rgba(236,72,153,0.52);
+  }
+  .mascot-keepsake-badge[data-rarity="MR"] {
+    border-color: rgba(125, 211, 252, 0.96);
+    box-shadow: inset 0 0 0 1px rgba(254,240,138,0.55), inset 0 -6px 12px rgba(0,0,0,0.62), 0 8px 24px rgba(0,0,0,0.52), 0 0 26px rgba(56,189,248,0.58), 0 0 14px rgba(236,72,153,0.42);
+  }
+  .mascot-keepsake-badge::before {
+    content: ""; position: absolute; inset: 1px; border-radius: 50%; z-index: 3; pointer-events: none;
+    background:
+      linear-gradient(155deg, rgba(255,255,255,0.42) 0%, rgba(255,255,255,0.12) 26%, transparent 50%),
+      radial-gradient(circle at 50% 108%, rgba(255,232,168,0.22), transparent 52%);
   }
   .mascot-keepsake-badge.show { display: flex; }
-  .mascot-keepsake-badge .keepsake-svg { width: 100%; height: 100%; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
+  .mascot-keepsake-badge:hover { transform: scale(1.07); filter: brightness(1.08); animation-play-state: paused; }
+  .mascot-keepsake-badge .keepsake-svg,
+  .mascot-keepsake-badge .ks-art-img { width: 100%; height: 100%; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.58)); }
   .mascot-keepsake-badge::after {
     content: attr(data-tip);
-    position: absolute; top: 66px; right: 0; white-space: nowrap;
+    position: absolute; top: 74px; right: 0; white-space: nowrap;
     padding: 3px 9px; border-radius: 999px; font-size: 10px; font-weight: 800;
-    background: rgba(20, 10, 28, 0.88); color: #fde68a; border: 1px solid rgba(255,232,168,0.45);
+    background: rgba(20, 10, 28, 0.9); color: #fde68a; border: 1px solid rgba(255,232,168,0.48);
     opacity: 0; transform: translateY(-4px); pointer-events: none; transition: all .18s ease;
   }
   .mascot-keepsake-badge:hover::after { opacity: 1; transform: translateY(0); }
 
-  /* 详情页「命运信物」典藏展台 */
+  /* 详情页「3D 典藏信物展台」博物馆橱窗 + 倾转光影 */
   .detail-keepsake-box {
-    display: flex; align-items: center; gap: 12px;
-    padding: 10px 13px; border-radius: 16px;
-    background: linear-gradient(135deg, #24122e 0%, #140b1d 100%);
-    border: 1.5px solid rgba(251, 191, 36, 0.55);
-    color: #fff8e7; box-shadow: 0 8px 20px rgba(45, 16, 48, 0.22);
+    position: relative; display: flex; align-items: center; gap: 14px;
+    padding: 12px 14px; border-radius: 18px; overflow: hidden;
+    background:
+      radial-gradient(120% 95% at 18% 0%, rgba(251,191,36,0.20), transparent 56%),
+      linear-gradient(135deg, #24122e 0%, #140b1d 55%, #0c0712 100%);
+    border: 1.5px solid rgba(251, 191, 36, 0.62);
+    color: #fff8e7;
+    box-shadow: inset 0 0 0 1px rgba(255,248,214,0.16), 0 12px 28px rgba(24, 8, 30, 0.34);
+    perspective: 900px;
+    --relic-glow: rgba(251, 191, 36, 0.56);
+    --relic-accent: #fbbf24;
   }
-  .detail-keepsake-box.r-UR { border-color: rgba(236, 72, 153, 0.72); background: linear-gradient(135deg, #321238 0%, #130b24 100%); }
-  .detail-keepsake-box.r-MR { border-color: rgba(56, 189, 248, 0.82); background: linear-gradient(135deg, #1b2248 0%, #2d1338 55%, #0c2238 100%); }
+  .detail-keepsake-box.r-UR {
+    border-color: rgba(244, 114, 182, 0.78);
+    background:
+      radial-gradient(120% 95% at 18% 0%, rgba(236,72,153,0.24), transparent 56%),
+      linear-gradient(135deg, #321238 0%, #150b28 58%, #0a0614 100%);
+    --relic-glow: rgba(236, 72, 153, 0.62);
+    --relic-accent: #f472b6;
+  }
+  .detail-keepsake-box.r-MR {
+    border-color: rgba(125, 211, 252, 0.88);
+    background:
+      radial-gradient(110% 95% at 18% 0%, rgba(56,189,248,0.24), transparent 56%),
+      radial-gradient(90% 80% at 92% 100%, rgba(236,72,153,0.20), transparent 55%),
+      linear-gradient(135deg, #1b2248 0%, #2d1338 55%, #0c2238 100%);
+    --relic-glow: rgba(56, 189, 248, 0.68);
+    --relic-accent: #7dd3fc;
+  }
+  .detail-keepsake-box.relic-stage {
+    cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+    transition: box-shadow .22s ease, border-color .22s ease;
+  }
+  .detail-keepsake-box.relic-stage:hover,
+  .detail-keepsake-box.relic-stage:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 1px rgba(255,248,214,0.28), 0 14px 32px rgba(20, 6, 28, 0.44), 0 0 22px var(--relic-glow);
+  }
+  .detail-ks-glare {
+    position: absolute; inset: 0; pointer-events: none; z-index: 3; opacity: 0;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 38%), rgba(255,255,255,0.24), transparent 54%);
+    mix-blend-mode: screen; transition: opacity .22s ease;
+  }
+  .detail-keepsake-box.relic-stage:hover .detail-ks-glare { opacity: 1; }
+  .detail-ks-pedestal-wrap {
+    position: relative; width: 104px; height: 104px; flex-shrink: 0;
+    display: grid; place-items: center; border-radius: 16px;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(255,255,255,0.14), rgba(14,8,22,0.58) 72%, rgba(8,4,14,0.88) 100%);
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: inset 0 0 18px rgba(0,0,0,0.62);
+    transform-style: preserve-3d;
+  }
+  .detail-ks-spot {
+    position: absolute; top: -6px; left: 50%; width: 76px; height: 78px;
+    transform: translateX(-50%); pointer-events: none; z-index: 1;
+    clip-path: polygon(26% 0%, 74% 0%, 100% 100%, 0% 100%);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--relic-accent) 42%, transparent), transparent 90%);
+    filter: blur(5px); opacity: 0.78;
+  }
+  .detail-ks-floor {
+    position: absolute; bottom: 5px; left: 50%; width: 70px; height: 14px;
+    transform: translateX(-50%); border-radius: 50%; pointer-events: none; z-index: 1;
+    background: radial-gradient(ellipse at center, color-mix(in srgb, var(--relic-accent) 55%, transparent) 0%, rgba(0,0,0,0.62) 66%, transparent 100%);
+    filter: blur(2px);
+  }
   .detail-ks-icon {
-    width: 64px; height: 64px; flex-shrink: 0; border-radius: 16px; padding: 5px;
-    background: radial-gradient(circle, rgba(255,255,255,0.16), rgba(255,255,255,0.02));
-    border: 1px solid rgba(255,255,255,0.22);
+    position: relative; z-index: 2; width: 92px; height: 92px;
     display: grid; place-items: center;
+    transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateZ(14px);
+    transition: transform .16s ease-out;
+    will-change: transform;
   }
-  .detail-ks-icon .keepsake-svg { width: 100%; height: 100%; filter: drop-shadow(0 0 10px rgba(253,224,71,0.45)); }
-  .detail-ks-tier { font-size: 10px; font-weight: 900; letter-spacing: 1.2px; color: #fde68a; opacity: 0.9; }
-  .detail-ks-name { font-size: 15px; font-weight: 900; margin-top: 2px; }
-  .detail-ks-sub { font-size: 11px; color: rgba(255,240,250,0.72); margin-top: 2px; }
+  .detail-ks-icon .keepsake-svg,
+  .detail-ks-icon .ks-art-img {
+    width: 100%; height: 100%;
+    filter: drop-shadow(0 8px 14px rgba(0,0,0,0.68)) drop-shadow(0 0 12px var(--relic-glow));
+  }
+  .detail-keepsake-box.is-resonating .detail-ks-icon {
+    animation: relicResonate 0.56s cubic-bezier(.22, 1.32, .36, 1);
+  }
+  @keyframes relicResonate {
+    0% { transform: scale(1) rotate(0deg); filter: brightness(1); }
+    32% { transform: scale(1.16) rotate(-4deg); filter: brightness(1.45); }
+    64% { transform: scale(0.96) rotate(2deg); filter: brightness(1.12); }
+    100% { transform: scale(1) rotate(0deg); filter: brightness(1); }
+  }
+  .detail-ks-info { min-width: 0; flex: 1; position: relative; z-index: 2; }
+  .detail-ks-head-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+  .detail-ks-tier { font-size: 10px; font-weight: 900; letter-spacing: 1.2px; color: #fde68a; opacity: 0.94; }
+  .detail-ks-hint {
+    font-size: 10px; font-weight: 800; color: rgba(255,244,210,0.82);
+    padding: 2px 7px; border-radius: 999px;
+    background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18);
+    white-space: nowrap;
+  }
+  .detail-ks-name { font-size: 15.5px; font-weight: 900; margin-top: 4px; word-break: break-word; }
+  .detail-ks-sub { font-size: 11px; color: rgba(255,240,250,0.74); margin-top: 4px; line-height: 1.48; }
+  @media (max-width: 600px) {
+    .detail-keepsake-box { gap: 11px; padding: 10px 11px; }
+    .detail-ks-pedestal-wrap { width: 88px; height: 88px; }
+    .detail-ks-icon { width: 78px; height: 78px; }
+  }
 
   /* 信物微动效 */
   .keepsake-svg { display: block; overflow: visible; }
@@ -1645,13 +1766,30 @@
   }
   .card-ks-corner {
     position: absolute; right: 5px; bottom: 5px; z-index: 4;
-    width: 26px; height: 26px; border-radius: 50%; padding: 2px;
-    background: radial-gradient(circle, rgba(255,255,255,0.22), rgba(18,8,28,0.72));
-    border: 1px solid rgba(255,232,168,0.8);
-    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    width: 32px; height: 32px; border-radius: 50%; padding: 3px; overflow: hidden;
+    background: radial-gradient(circle at 38% 30%, rgba(255,255,255,0.16), rgba(22,10,32,0.88) 68%, #0a0410 100%);
+    border: 1.5px solid rgba(255,232,168,0.86);
+    box-shadow: inset 0 0 0 1px rgba(255,248,214,0.28), 0 3px 8px rgba(0,0,0,0.52);
     display: grid; place-items: center;
   }
-  .card-ks-corner .keepsake-svg { width: 100%; height: 100%; }
+  .card-ks-corner::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: 3; pointer-events: none;
+    background: linear-gradient(155deg, rgba(255,255,255,0.44) 0%, rgba(255,255,255,0.10) 28%, transparent 54%);
+  }
+  .card-ks-corner.r-SSR {
+    border-color: #fbbf24;
+    box-shadow: inset 0 0 0 1px rgba(255,248,214,0.42), 0 3px 8px rgba(0,0,0,0.52), 0 0 10px rgba(251,191,36,0.45);
+  }
+  .card-ks-corner.r-UR {
+    border-color: #f472b6;
+    box-shadow: inset 0 0 0 1px rgba(252,231,243,0.4), 0 3px 8px rgba(0,0,0,0.52), 0 0 10px rgba(236,72,153,0.52);
+  }
+  .card-ks-corner.r-MR {
+    border-color: #7dd3fc;
+    box-shadow: inset 0 0 0 1px rgba(254,240,138,0.48), 0 3px 9px rgba(0,0,0,0.56), 0 0 12px rgba(56,189,248,0.6), 0 0 8px rgba(236,72,153,0.42);
+  }
+  .card-ks-corner .keepsake-svg,
+  .card-ks-corner .ks-art-img { width: 100%; height: 100%; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.6)); }
   .flip-slot.ssr-glow .flip-back { animation: backPulseSSR 2.2s ease-in-out infinite; }
   .flip-slot.ur-glow .flip-back { animation: backPulseUR 1.8s ease-in-out infinite; }
   .flip-slot.mr-glow .flip-back { animation: backPulseMR 1.4s ease-in-out infinite; }
@@ -1728,7 +1866,7 @@
   }
 
   .theater-ks-stage {
-    position: relative; width: 196px; height: 196px; margin: 4px 0 18px;
+    position: relative; width: 236px; height: 236px; margin: 6px 0 22px;
     display: grid; place-items: center;
     animation: ksSummonIn 0.72s cubic-bezier(.22, 1.28, .36, 1) forwards;
   }
@@ -1737,18 +1875,69 @@
     55% { opacity: 1; transform: scale(1.1) rotate(3deg); filter: brightness(1.25); }
     100% { opacity: 1; transform: scale(1) rotate(0deg); filter: brightness(1); }
   }
+  /* 剧场圣物神坛：顶部锥形体积光束 + 圣印细环 + 悬浮倒影基座 */
+  .theater-ks-beam {
+    position: absolute; top: -110px; left: 50%; width: 280px; height: 340px;
+    transform: translateX(-50%); pointer-events: none; z-index: 0;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 100%, 0% 100%);
+    background: linear-gradient(180deg, var(--th-ray, rgba(253,224,71,0.52)) 0%, color-mix(in srgb, var(--th-acc, #fde68a) 22%, transparent) 52%, transparent 100%);
+    filter: blur(12px); opacity: 0.72;
+    animation: ksBeamBreath 3.4s ease-in-out infinite alternate;
+  }
+  @keyframes ksBeamBreath {
+    from { opacity: 0.48; transform: translateX(-50%) scaleX(0.92); }
+    to { opacity: 0.86; transform: translateX(-50%) scaleX(1.06); }
+  }
+  .theater-ks-ring {
+    position: absolute; inset: -8px; border-radius: 50%; pointer-events: none; z-index: 1;
+    border: 1px solid color-mix(in srgb, var(--th-acc, #fde68a) 45%, transparent);
+    box-shadow: 0 0 22px color-mix(in srgb, var(--th-glow) 55%, transparent), inset 0 0 18px color-mix(in srgb, var(--th-glow) 35%, transparent);
+    background: conic-gradient(from 0deg, transparent 0deg 65deg, color-mix(in srgb, var(--th-acc, #fde68a) 28%, transparent) 90deg, transparent 120deg 245deg, color-mix(in srgb, #fff 24%, transparent) 270deg, transparent 300deg);
+    -webkit-mask: radial-gradient(circle, transparent 62%, #000 66%, #000 98%, transparent 100%);
+    mask: radial-gradient(circle, transparent 62%, #000 66%, #000 98%, transparent 100%);
+    animation: ringSpin 18s linear infinite;
+  }
   .theater-ks-halo {
-    position: absolute; inset: -16px; border-radius: 50%;
+    position: absolute; inset: -18px; border-radius: 50%; z-index: 1;
     background: radial-gradient(circle, var(--th-glow), transparent 66%);
-    filter: blur(18px); opacity: 0.78;
+    filter: blur(20px); opacity: 0.8;
     animation: pulsePop 1.4s ease-in-out infinite alternate;
+  }
+  .theater-ks-pedestal {
+    position: absolute; left: 50%; bottom: -10px; width: 156px; height: 28px;
+    transform: translateX(-50%); border-radius: 50%; pointer-events: none; z-index: 1;
+    background: radial-gradient(ellipse at center, color-mix(in srgb, var(--th-acc, #fde68a) 62%, transparent) 0%, rgba(0,0,0,0.68) 60%, transparent 100%);
+    filter: blur(4px);
+    animation: ksShadowPulse 3.4s ease-in-out infinite;
+  }
+  @keyframes ksShadowPulse {
+    0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.82; }
+    50% { transform: translateX(-50%) scale(0.84); opacity: 0.52; }
   }
   .theater-ks-inner {
     position: relative; z-index: 2; width: 100%; height: 100%;
     animation: ksFloat 3.4s ease-in-out infinite;
     filter: drop-shadow(0 0 22px var(--th-glow));
   }
+  .theater-ks-inner::after {
+    content: ""; position: absolute; inset: -4px; border-radius: 50%;
+    pointer-events: none; z-index: 4; clip-path: circle(50% at 50% 50%);
+    background: linear-gradient(120deg, transparent 36%, rgba(255,255,255,0.42) 48%, rgba(255,248,220,0.62) 50%, rgba(255,255,255,0.18) 54%, transparent 66%);
+    transform: translateX(-125%);
+    mix-blend-mode: screen;
+    animation: ksFacetSweep 3.2s ease-in-out infinite;
+  }
+  @keyframes ksFacetSweep {
+    0% { transform: translateX(-125%); opacity: 0; }
+    18% { opacity: 0.9; }
+    52% { transform: translateX(125%); opacity: 0.9; }
+    54%, 100% { transform: translateX(125%); opacity: 0; }
+  }
   .theater-ks-inner .keepsake-svg { width: 100%; height: 100%; }
+  .theater-ks-inner .ks-art-img {
+    width: 100%; height: 100%;
+    filter: drop-shadow(0 16px 24px rgba(0,0,0,0.72)) drop-shadow(0 0 24px var(--th-glow));
+  }
 
   .theater-ks-title {
     font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #fde68a;
@@ -1790,15 +1979,30 @@
     animation: holoSweep 3.2s ease-in-out infinite;
   }
   .theater-portrait-ks {
-    position: absolute; right: -14px; bottom: -14px; z-index: 6;
-    width: 72px; height: 72px; border-radius: 50%; padding: 7px;
-    background: radial-gradient(circle, rgba(255,255,255,0.24), rgba(18,8,28,0.92));
+    position: absolute; right: -16px; bottom: -16px; z-index: 6;
+    width: 80px; height: 80px; border-radius: 50%; padding: 7px; overflow: hidden;
+    background: radial-gradient(circle at 38% 30%, rgba(255,255,255,0.18), rgba(20,9,30,0.94) 68%, #07030d 100%);
     border: 2px solid #fde68a;
-    box-shadow: 0 8px 22px rgba(0,0,0,0.55), 0 0 22px var(--th-glow);
+    box-shadow:
+      inset 0 0 0 1.5px rgba(255,248,214,0.42),
+      inset 0 -7px 14px rgba(0,0,0,0.68),
+      0 10px 26px rgba(0,0,0,0.62),
+      0 0 24px var(--th-glow);
     display: grid; place-items: center;
     animation: ksFloat 3.2s ease-in-out infinite;
   }
-  .theater-portrait-ks .keepsake-svg { width: 100%; height: 100%; }
+  .theater-portrait-ks::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: 3; pointer-events: none;
+    background: linear-gradient(155deg, rgba(255,255,255,0.44) 0%, rgba(255,255,255,0.10) 28%, transparent 52%);
+  }
+  .theater-portrait-ks::after {
+    content: ""; position: absolute; inset: -30%; pointer-events: none; z-index: 4;
+    background: linear-gradient(122deg, transparent 40%, rgba(255,255,255,0.42) 50%, transparent 60%);
+    transform: translateX(-110%);
+    animation: holoSweep 3.4s ease-in-out infinite;
+  }
+  .theater-portrait-ks .keepsake-svg,
+  .theater-portrait-ks .ks-art-img { width: 100%; height: 100%; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.6)); }
   .theater-reveal-name {
     font-size: 28px; font-weight: 900; letter-spacing: 1px;
     text-shadow: 0 4px 20px rgba(0,0,0,0.7), 0 0 20px var(--th-glow);
@@ -1819,10 +2023,18 @@
 
   /* 移动端小屏微调 */
   @media (max-width: 520px) {
-    .theater-ks-stage { width: 162px; height: 162px; }
+    .theater-ks-stage { width: 190px; height: 190px; }
+    .theater-ks-beam { width: 220px; height: 280px; top: -86px; }
+    .theater-ks-pedestal { width: 126px; height: 22px; }
     .theater-quote { font-size: 16px; }
     .theater-reveal-name { font-size: 23px; }
-    .theater-portrait-ks { width: 60px; height: 60px; right: -8px; bottom: -10px; }
+    .theater-portrait-ks { width: 64px; height: 64px; right: -8px; bottom: -10px; }
+    .mascot-keepsake-badge { width: 56px; height: 56px; padding: 6px; }
+    .mascot-keepsake-badge::after { top: 62px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .theater-ks-beam, .theater-ks-ring, .theater-ks-pedestal,
+    .theater-ks-inner::after, .theater-portrait-ks::after { animation: none !important; }
   }
 
 </style>
@@ -2160,8 +2372,11 @@
   <div class="theater-act1">
     <div class="theater-tag" id="theaterTag">UR · 命运信物</div>
     <div class="theater-ks-stage">
-      <div class="theater-ks-halo"></div>
+      <div class="theater-ks-beam" aria-hidden="true"></div>
+      <div class="theater-ks-ring" aria-hidden="true"></div>
+      <div class="theater-ks-halo" aria-hidden="true"></div>
       <div class="theater-ks-inner" id="theaterKeepsakeArt"></div>
+      <div class="theater-ks-pedestal" aria-hidden="true"></div>
     </div>
     <div class="theater-ks-title" id="theaterKsTitle">KEEPSAKE · 命运信物</div>
     <div class="theater-quote" id="theaterQuote"></div>
@@ -3177,21 +3392,52 @@
       return (h >>> 0) % mod;
     }
 
+    const KEEPSAKE_IMG_BASE = "./assets/keepsakes";
+
+    function escAttr(s) {
+      return String(s || "").replace(/[&<>"']/g, ch => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+      }[ch]));
+    }
+
+    // 使用同级隐藏 SVG 兜底，避免将含引号的 SVG 塞入 onerror 属性引发转义问题
+    function renderMediaHtml(imgUrl, svg, label) {
+      if (!imgUrl) return svg || "";
+      return `<span class="ks-media"><img class="ks-art-img" src="${imgUrl}" referrerpolicy="no-referrer" alt="${escAttr(label || "专属信物")}" decoding="async" draggable="false" onerror="this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='block'" /><span class="ks-svg-fb" style="display:none">${svg || ""}</span></span>`;
+    }
+
     function getMeta(card) {
-      if (!card) return { svg: "", label: "樱落星印", accent: "#f59e0b" };
+      if (!card) return { key: "", imgUrl: "", svg: "", html: "", label: "樱落星印", accent: "#f59e0b" };
       if (card.rarity === "MR") {
-        const fn = MR_SVGS[card.id] || MR_SVGS.mr_01;
-        return { svg: fn(), label: card.keepsake || `${card.themeName} · 典藏圣物`, accent: "#38bdf8" };
+        const key = MR_SVGS[card.id] ? card.id : "mr_01";
+        const svg = MR_SVGS[key]();
+        const label = card.keepsake || `${card.themeName} · 典藏圣物`;
+        const imgUrl = `${KEEPSAKE_IMG_BASE}/${key}.webp`;
+        return { key, imgUrl, svg, html: renderMediaHtml(imgUrl, svg, label), label, accent: "#38bdf8" };
       }
       if (card.rarity === "UR") {
-        const fn = UR_SVG_BUILDERS[card.id] || SSR_SVGS[hashIdx(card.id, SSR_SVGS.length)];
-        return { svg: fn(), label: card.keepsake || "命运信物", accent: "#ec4899" };
+        let key, svg;
+        if (UR_SVG_BUILDERS[card.id]) {
+          key = card.id;
+          svg = UR_SVG_BUILDERS[card.id]();
+        } else {
+          const idx = hashIdx(card.id, SSR_SVGS.length);
+          key = `ssr_${String(idx + 1).padStart(2, "0")}`;
+          svg = SSR_SVGS[idx]();
+        }
+        const label = card.keepsake || "命运信物";
+        const imgUrl = `${KEEPSAKE_IMG_BASE}/${key}.webp`;
+        return { key, imgUrl, svg, html: renderMediaHtml(imgUrl, svg, label), label, accent: "#ec4899" };
       }
       if (card.rarity === "SSR") {
         const idx = hashIdx(card.id, SSR_SVGS.length);
-        return { svg: SSR_SVGS[idx](), label: SSR_SEAL_NAMES[idx], accent: "#f59e0b" };
+        const key = `ssr_${String(idx + 1).padStart(2, "0")}`;
+        const svg = SSR_SVGS[idx]();
+        const label = SSR_SEAL_NAMES[idx];
+        const imgUrl = `${KEEPSAKE_IMG_BASE}/${key}.webp`;
+        return { key, imgUrl, svg, html: renderMediaHtml(imgUrl, svg, label), label, accent: "#f59e0b" };
       }
-      return { svg: "", label: "", accent: "#a855f7" };
+      return { key: "", imgUrl: "", svg: "", html: "", label: "", accent: "#a855f7" };
     }
 
     return { getMeta };
@@ -3759,6 +4005,16 @@
           return rb - ra;
         });
         const seen = new Set();
+        // 高优先级：优先预加载 SSR/UR/MR 的 3D 珠宝信物 WebP，确保剧场第一幕零闪烁登场
+        for (const item of sorted) {
+          const c = item && item.card;
+          if (!c || !["MR", "UR", "SSR"].includes(c.rarity)) continue;
+          const km = KeepsakeSVG.getMeta(c);
+          const ksUrl = km && km.imgUrl ? km.imgUrl.trim() : "";
+          if (!ksUrl || ksUrl.startsWith("data:") || seen.has(ksUrl)) continue;
+          seen.add(ksUrl);
+          preloadOne(ksUrl);
+        }
         for (const item of sorted) {
           const url = getCardImageUrl(item && item.card);
           if (!url || typeof url !== "string") continue;
@@ -4509,7 +4765,7 @@
                 ${item.isNew ? `<span class="new-badge">NEW</span>` : `<span class="own-badge">+${item.refund}✨</span>`}
                 <img src="${imgUrl}" referrerpolicy="no-referrer" alt="${escapeHtml(item.card.name)}"
                      onerror="this.onerror=null;this.src='${fallbackUrl}'" />
-                ${ksMeta && ksMeta.svg ? `<div class="card-ks-corner" title="${escapeHtml(ksMeta.label)}">${ksMeta.svg}</div>` : ""}
+                ${ksMeta && (ksMeta.html || ksMeta.svg) ? `<div class="card-ks-corner r-${r}" title="${escapeHtml(ksMeta.label)}">${ksMeta.html || ksMeta.svg}</div>` : ""}
                 <div class="holo-glare"></div>
               </div>
               <div class="flip-front-meta">
@@ -4715,8 +4971,8 @@
       ov.className = `show ${cls}`;
       skipBtn.style.display = showSkipQueue ? "inline-flex" : "none";
 
-      // 第一幕：填充专属高精 SVG 信物与铭文
-      document.getElementById("theaterKeepsakeArt").innerHTML = ksMeta.svg;
+      // 第一幕：填充专属 3D 珠宝信物（WebP + SVG 兜底）与铭文
+      document.getElementById("theaterKeepsakeArt").innerHTML = ksMeta.html || ksMeta.svg;
       if (r === "MR") {
         document.getElementById("theaterTag").textContent = "👑 MR · 盛夏华彩典藏降临";
         document.getElementById("theaterKsTitle").textContent = `典藏圣物 · ${ksMeta.label}`;
@@ -4747,7 +5003,7 @@
         r === "MR" ? `👑 MR · 盛夏典藏${isNew ? " · NEW" : ""}`
         : r === "UR" ? `✨ UR · 经典女主${isNew ? " · NEW" : ""}`
         : `✦ SSR · 金辉邂逅${isNew ? " · NEW" : ""}`;
-      document.getElementById("theaterPortraitKs").innerHTML = ksMeta.svg;
+      document.getElementById("theaterPortraitKs").innerHTML = ksMeta.html || ksMeta.svg;
       document.getElementById("theaterRevealName").textContent = card.name;
       document.getElementById("theaterRevealMeta").textContent = `${card.work} · ${card.studio || "名社精选"} · ${card.year || ""}`;
       const thPill = document.getElementById("theaterRevealThemePill");
@@ -4964,7 +5220,10 @@
       plaqueBot.textContent = "SAKURA · COLLECTION GALLERY";
       outfitBtn.style.display = "none";
       const ksB = document.getElementById("mascotKeepsakeBadge");
-      if (ksB) ksB.classList.remove("show");
+      if (ksB) {
+        ksB.classList.remove("show");
+        ksB.removeAttribute("data-rarity");
+      }
       return;
     }
 
@@ -4981,12 +5240,14 @@
     const ksB = document.getElementById("mascotKeepsakeBadge");
     if (ksB) {
       const km = KeepsakeSVG.getMeta(card);
-      if (km.svg) {
-        ksB.innerHTML = km.svg;
+      if (km.html || km.svg) {
+        ksB.innerHTML = km.html || km.svg;
         ksB.setAttribute("data-tip", `${card.rarity} · ${km.label}`);
+        ksB.setAttribute("data-rarity", card.rarity);
         ksB.classList.add("show");
       } else {
         ksB.classList.remove("show");
+        ksB.removeAttribute("data-rarity");
       }
     }
   }
@@ -5407,15 +5668,23 @@
         </div>
         ${(() => {
           const km = KeepsakeSVG.getMeta(card);
-          if (!km.svg) return "";
+          if (!km.html && !km.svg) return "";
           const tierTxt = card.rarity === "MR" ? "MR · 典藏圣物" : card.rarity === "UR" ? "UR · 命运信物" : "SSR · 星辉圣印";
           return `
-            <div class="detail-keepsake-box r-${card.rarity}">
-              <div class="detail-ks-icon">${km.svg}</div>
-              <div>
-                <div class="detail-ks-tier">${tierTxt}</div>
+            <div class="detail-keepsake-box relic-stage r-${card.rarity}" id="detailRelicStage" tabindex="0" role="button" aria-label="赏析专属信物：${escapeHtml(km.label)}">
+              <div class="detail-ks-glare" aria-hidden="true"></div>
+              <div class="detail-ks-pedestal-wrap">
+                <div class="detail-ks-spot" aria-hidden="true"></div>
+                <div class="detail-ks-icon">${km.html || km.svg}</div>
+                <div class="detail-ks-floor" aria-hidden="true"></div>
+              </div>
+              <div class="detail-ks-info">
+                <div class="detail-ks-head-row">
+                  <span class="detail-ks-tier">${tierTxt}</span>
+                  <span class="detail-ks-hint">✦ 轻触共鸣</span>
+                </div>
                 <div class="detail-ks-name">${escapeHtml(km.label)}</div>
-                <div class="detail-ks-sub">随角色邂逅自动点亮 · 专属典藏徽记</div>
+                <div class="detail-ks-sub">${own ? "已随邂逅收入典藏展柜 · 移动倾转可赏析切面光泽" : "市场预览 · 邂逅或直购后即可收入典藏展柜"}</div>
               </div>
             </div>`;
         })()}
@@ -5456,6 +5725,50 @@
         document.querySelector("#detailModalBody .detail-art"),
         document.querySelector("#detailModalBody strong")
       );
+    }
+
+    // 详情页 3D 信物展台：指针跟随倾转 + 点击/回车共鸣粒子反馈
+    const relicEl = document.getElementById("detailRelicStage");
+    if (relicEl) {
+      if (window.SakuraCeremony && window.SakuraCeremony.attachTilt) {
+        window.SakuraCeremony.attachTilt(relicEl, { max: 11 });
+      } else {
+        relicEl.addEventListener("pointermove", e => {
+          if (e.pointerType === "touch") return;
+          const rect = relicEl.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const px = (e.clientX - rect.left) / rect.width;
+          const py = (e.clientY - rect.top) / rect.height;
+          relicEl.style.setProperty("--tilt-y", `${((px - 0.5) * 22).toFixed(1)}deg`);
+          relicEl.style.setProperty("--tilt-x", `${((0.5 - py) * 16.5).toFixed(1)}deg`);
+          relicEl.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+          relicEl.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+        });
+        relicEl.addEventListener("pointerleave", () => {
+          relicEl.style.setProperty("--tilt-y", "0deg");
+          relicEl.style.setProperty("--tilt-x", "0deg");
+        });
+      }
+      const triggerResonate = () => {
+        const km = KeepsakeSVG.getMeta(card);
+        const iconEl = relicEl.querySelector(".detail-ks-icon") || relicEl;
+        const rect = iconEl.getBoundingClientRect();
+        relicEl.classList.remove("is-resonating");
+        void relicEl.offsetWidth;
+        relicEl.classList.add("is-resonating");
+        SFX.coin();
+        Haptics.tap();
+        FX.shockwave(rect.left + rect.width / 2, rect.top + rect.height / 2, card.rarity);
+        FX.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, card.rarity, 26, 7.2);
+        showToast(`✨ ${card.name}的专属信物「${km.label}」`);
+      };
+      relicEl.addEventListener("click", triggerResonate);
+      relicEl.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          triggerResonate();
+        }
+      });
     }
 
     document.getElementById("detailOverlay").classList.add("show");
@@ -6090,7 +6403,7 @@
         const c = state.mascotId ? CARD_MAP.get(state.mascotId) : null;
         if (!c) return;
         const km = KeepsakeSVG.getMeta(c);
-        if (!km.svg) return;
+        if (!km.html && !km.svg) return;
         const rect = ksBadgeEl.getBoundingClientRect();
         SFX.coin();
         Haptics.tap();

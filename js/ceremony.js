@@ -379,7 +379,7 @@
               ${item.isNew ? `<span class="new-badge">NEW</span>` : `<span class="own-badge">+${item.refund}✨</span>`}
               <img src="${imgUrl}" referrerpolicy="no-referrer" alt="${H.escapeHtml(item.card.name)}"
                    onerror="this.onerror=null;this.src='${fallbackUrl}'" />
-              ${ksMeta && ksMeta.svg ? `<div class="card-ks-corner" title="${H.escapeHtml(ksMeta.label)}">${ksMeta.svg}</div>` : ""}
+              ${ksMeta && (ksMeta.html || ksMeta.svg) ? `<div class="card-ks-corner r-${r}" title="${H.escapeHtml(ksMeta.label)}">${ksMeta.html || ksMeta.svg}</div>` : ""}
               <div class="holo-glare"></div>
             </div>
             <div class="flip-front-meta">
@@ -704,7 +704,7 @@
   /* 剧场 act1/act2 填充（与经典剧场同一套 DOM，去掉等待点击语义） */
   function fillTheaterAct(card, isNew, r) {
     const ksMeta = H.KeepsakeSVG.getMeta(card);
-    $("theaterKeepsakeArt").innerHTML = ksMeta.svg;
+    $("theaterKeepsakeArt").innerHTML = ksMeta.html || ksMeta.svg;
     if (r === "MR") {
       $("theaterTag").textContent = "👑 MR · 盛夏华彩典藏降临";
       $("theaterKsTitle").textContent = `典藏圣物 · ${ksMeta.label}`;
@@ -724,7 +724,7 @@
     pImg.alt = card.name;
     $("theaterRevealTag").textContent =
       r === "MR" ? `👑 MR · 盛夏典藏${isNew ? " · NEW" : ""}` : `✨ UR · 经典女主${isNew ? " · NEW" : ""}`;
-    $("theaterPortraitKs").innerHTML = ksMeta.svg;
+    $("theaterPortraitKs").innerHTML = ksMeta.html || ksMeta.svg;
     $("theaterRevealName").textContent = card.name;
     $("theaterRevealName").classList.remove("cer-name-streak");
     $("theaterRevealMeta").textContent = `${card.work} · ${card.studio || "名社精选"} · ${card.year || ""}`;
